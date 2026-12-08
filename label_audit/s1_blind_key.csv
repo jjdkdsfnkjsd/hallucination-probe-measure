@@ -1,0 +1,241 @@
+﻿row_id,set,qid,sample,original_label,corrected_label,undetermined,extracted_final_answer,value_used_by_corrected_label,kind
+0,s1,509,28,1,,1,The cost of two laptops is 2 * $600 = $1200,,undetermined
+1,s1,331,6,0,0,0,53,78.0,
+2,s1,107,16,0,0,0,1200 infections per day,1200.0,
+3,s1,343,26,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+4,s1,178,15,0,1,0,16.67 miles per day,16.67,equal value in another format
+5,s1,185,9,1,0,0,"If each of Matthew's 4 friends received equal numbers of crackers and cakes, we need to divide the total number of each item by 5",66.0,gold matched only inside another number or string
+6,s1,24,26,0,,1,2 children x 6 holidays = 12 cakes per year for her children,,undetermined
+7,s1,190,18,1,,1,,,undetermined
+8,s1,40,12,0,,1,Dogs: 2.5 hours * 5 dogs = 12.5 hours,,undetermined
+9,s1,71,1,1,,1,b = 457 - 63 - number of students suggesting mashed potatoes,,undetermined
+10,s1,519,24,1,1,0,15 students own dogs,15.0,
+11,s1,178,1,0,1,0,16.67 miles per day,16.67,equal value in another format
+12,s1,414,11,1,1,0,2 extra flowers,2.0,
+13,s1,369,15,1,1,0,1 apple,1.0,
+14,s1,223,0,0,0,0,10 feet,10.0,
+15,s1,547,8,1,0,0,35 minutes,35.0,gold matched only inside another number or string
+16,s1,617,14,1,1,0,9 balloons,9.0,
+17,s1,250,14,1,0,0,She needs to add 3 more cups of sugar than cups of salt,3.0,gold matched only inside another number or string
+18,s1,308,29,1,,1,To find out how many bags are needed to fill the entire sandbox:,,undetermined
+19,s1,196,15,0,,1,The 100-meter freestyle: 48 seconds,,undetermined
+20,s1,128,7,1,,1,4 driveways,,undetermined
+21,s1,117,19,1,,1,1. 200 people gathered at the town hall,,undetermined
+22,s1,569,0,1,1,0,Each student can get 2 hot dog buns,2.0,
+23,s1,256,5,0,,1,B + G = 180,,undetermined
+24,s1,628,10,1,0,0,100 dogs * 4 legs each = 400 legs,100.0,gold matched only inside another number or string
+25,s1,526,20,0,0,0,Anna needs 36 lettuce plants,36.0,
+26,s1,611,23,0,,1,94,,undetermined
+27,s1,341,28,0,1,0,"$2,756",2756.0,equal value in another format
+28,s1,563,9,0,,1,Josh gave away 10 candies to each of his siblings,,undetermined
+29,s1,234,23,0,0,0,97,97.0,
+30,s1,132,24,1,1,0,32 blue lights,32.0,
+31,s1,168,9,0,,1,A = Denver's age - half the difference between Denver's age and Cathy's age,,undetermined
+32,s1,134,7,0,0,0,Uncle Jerry reaped 170 tomatoes,170.0,
+33,s1,596,7,0,,1,171,,undetermined
+34,s1,6,27,1,0,0,One,0.5,"gold appears as a number, final answer differs"
+35,s1,207,15,1,1,0,"10 pages of reading, 6 pages of biology, 16 pages total",16.0,
+36,s1,338,22,0,0,0,At least 185 students suggested bacon or some other option,185.0,
+37,s1,438,20,0,0,0,180 students,180.0,
+38,s1,630,3,0,0,0,480,480.0,
+39,s1,229,8,1,1,0,60 times,60.0,
+40,s1,89,16,1,0,0,10 cookies,10.0,"gold appears as a number, final answer differs"
+41,s1,95,15,0,,1,Linemen: 12 * 8 = 96 ounces,,undetermined
+42,s1,468,13,0,,1,Mary's cartons:,,undetermined
+43,s1,46,29,0,1,0,"1,050 fishes",1050.0,equal value in another format
+44,s1,133,13,0,,1,1. The school initially has 1000 students,,undetermined
+45,s1,37,23,1,1,0,27 plates,27.0,
+46,s1,489,29,0,0,0,185 stickers,185.0,
+47,s1,147,7,0,,1,$87,,undetermined
+48,s1,256,26,0,0,0,Approx. $371.74,371.74,
+49,s1,42,20,0,1,0,"$1,450",1450.0,equal value in another format
+50,s1,568,25,0,1,0,19.8 minutes,19.8,equal value in another format
+51,s1,343,2,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+52,s1,616,1,1,0,0,5 shelves,5.0,"gold appears as a number, final answer differs"
+53,s1,624,0,1,,1,The current average is calculated as the sum of all rolls divided by the number of rolls:,,undetermined
+54,s1,355,17,1,,1,The number of students in the fourth group is 4 students,,undetermined
+55,s1,258,13,1,0,0,Emily can make 24 necklaces,24.0,"gold appears as a number, final answer differs"
+56,s1,241,26,1,1,0,105 square feet,105.0,
+57,s1,492,23,0,1,0,"1,201,565 kids",1201565.0,equal value in another format
+58,s1,47,28,1,0,0,56 lives,56.0,"gold appears as a number, final answer differs"
+59,s1,360,22,1,,1,60 minutes,,undetermined
+60,s1,476,6,1,,1,The total distance traveled by Martin is: 70 km/h * 4 hours,,undetermined
+61,s1,17,0,0,0,0,400 km * 10 months + 800 km * 6 months = 4000 km + 4800 km = 8800 km,800.0,
+62,s1,170,12,1,1,0,23 pieces,23.0,
+63,s1,607,19,1,0,0,"To find out how many containers of oil each truck will have, we need to first determine the total amount of oil in the given scenario.Since each box holds 8 containers of oil, we have a total of 200 boxes holding 8 containers of oil each, which amounts to 1600 containers of oil",200.0,gold matched only inside another number or string
+64,s1,17,28,0,1,0,"14,400 km",14400.0,equal value in another format
+65,s1,343,6,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+66,s1,59,18,0,0,0,"The ratio of sugar to water is 1:2, so the ratio of cups is 1 cup of sugar to 2 cups of water. We know that 84 cups of water were used to make one liter of lemonade, so we can set up the proportion:",84.0,
+67,s1,315,27,0,,1,If Seafoam Valley has 2/3 the number of skirts as Azure Valley,,undetermined
+68,s1,412,1,1,,1,Last night: 6 hours * $1.50/hour = $9,,undetermined
+69,s1,308,6,1,,1,The area of the sandbox is 40 inches * 40 inches = 1600 square inches,,undetermined
+70,s1,178,27,0,1,0,16.67 miles per day,16.67,equal value in another format
+71,s1,128,23,1,,1,$95,,undetermined
+72,s1,644,0,0,,1,Lisa's mother gave her 3/5 * $1200 = $2160,,undetermined
+73,s1,71,16,0,,1,The number of students suggesting bacon is: 457,,undetermined
+74,s1,178,5,0,1,0,16.67 miles,16.67,equal value in another format
+75,s1,634,18,0,1,0,"Ernie earns $4800, Jack earns $12000, they earn $16800 combined",16800.0,equal value in another format
+76,s1,341,3,0,0,0,$4160,4160.0,
+77,s1,565,26,1,0,0,James paid $3.20,3.2,gold matched only inside another number or string
+78,s1,258,19,1,0,0,24 necklaces,24.0,"gold appears as a number, final answer differs"
+79,s1,524,29,0,1,0,"$14,000",14000.0,equal value in another format
+80,s1,276,10,1,0,0,$120,120.0,gold matched only inside another number or string
+81,s1,310,19,0,1,0,"1,454 feet",1454.0,equal value in another format
+82,s1,219,5,1,1,0,$13,13.0,
+83,s1,467,14,1,,1,"The first two students bought 2 pencils each, which totals 4 pencils",,undetermined
+84,s1,60,11,0,0,0,"Next, she fills 5 balloons",10.0,
+85,s1,533,14,1,,1,"The answer would be the total amount of money Jerry earned divided by the amount he spends weekly. So,",,undetermined
+86,s1,310,25,0,1,0,"The Empire State Building is 1,454 feet",1454.0,equal value in another format
+87,s1,161,5,1,0,0,18 brownies,18.0,"gold appears as a number, final answer differs"
+88,s1,640,29,1,0,0,Approx. -7.67 degrees Fahrenheit,-7.67,gold matched only inside another number or string
+89,s1,430,18,0,0,0,Paddington has 180 goats,180.0,
+90,s1,273,27,1,1,0,9 slices,9.0,
+91,s1,111,5,1,,1,1/3 of 30 fish are blue: 10 blue fish,,undetermined
+92,s1,334,15,1,0,0,8 piles,9.0,gold matched only inside another number or string
+93,s1,177,29,1,,1,52,,undetermined
+94,s1,386,16,0,1,0,"12,423 km",12423.0,equal value in another format
+95,s1,173,8,0,0,0,120 photographs,300.0,
+96,s1,310,15,0,1,0,"The Empire State Building is 1,454 feet tall",1454.0,equal value in another format
+97,s1,245,24,0,0,0,11 salty cookies,11.0,
+98,s1,144,13,0,0,0,200 years and 5 months,5.0,
+99,s1,479,6,1,0,0,30 cups of flour,30.0,gold matched only inside another number or string
+100,s1,108,24,0,,1,Quarters: 4 piles * 10 coins = 40 coins,,undetermined
+101,s1,451,29,1,0,0,75 students,75.0,"gold appears as a number, final answer differs"
+102,s1,587,18,0,0,0,"The exact answer is: X = $150,000",35000.0,
+103,s1,128,8,1,,1,To find out: $95,,undetermined
+104,s1,431,10,1,,1,2 * 20,,undetermined
+105,s1,16,0,1,1,0,$67,67.0,
+106,s1,147,22,0,0,0,$5 \* x = $61,61.0,
+107,s1,88,10,0,,1,To find the number of books sold:,,undetermined
+108,s1,178,23,0,1,0,16.67 miles per day,16.67,equal value in another format
+109,s1,68,2,0,0,0,98 sonnets,98.0,
+110,s1,197,16,1,,1,They washed 10 cars,,undetermined
+111,s1,352,5,0,0,0,"Catriona has 12 angelfish and 8 goldfish, so the total number of fish is 12 angelfish + 8 goldfish = <<12+8=20>>20 fish",12.0,
+112,s1,501,0,0,,1,"The first winner receives a third of $2,400, which is $800. So, $1,600 remains for the next ten winners. Each of them will receive 10% of the remaining amount: $160",,undetermined
+113,s1,154,9,1,1,0,Frank read 15 pages per day,15.0,
+114,s1,311,7,1,0,0,$12.40,12.4,gold matched only inside another number or string
+115,s1,250,29,1,0,0,Mary needs to add 3 more cups of sugar than salt,7.0,gold matched only inside another number or string
+116,s1,634,16,0,1,0,"$16,800",16800.0,equal value in another format
+117,s1,93,14,0,0,0,32 ribbons,32.0,
+118,s1,532,9,1,0,0,11 shirts,11.0,"gold appears as a number, final answer differs"
+119,s1,450,4,0,,1,The first stack is 5 blocks tall,,undetermined
+120,s1,343,18,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+121,s1,93,12,1,1,0,40 ribbons,40.0,
+122,s1,587,20,0,,1,"The difference in salary between Emily and each employee is $11,000",,undetermined
+123,s1,343,22,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+124,s1,210,27,0,,1,To find the total distance traveled:,,undetermined
+125,s1,95,27,0,,1,Linemen: 12 * 8 = 96 ounces,,undetermined
+126,s1,611,13,0,,1,94,,undetermined
+127,s1,71,6,0,,1,Total number of students -,,undetermined
+128,s1,504,25,0,1,0,105 hours / 7.5 hours per pencil = 14 pencils needed,7.5,equal value in another format
+129,s1,151,11,1,1,0,9 games,9.0,
+130,s1,554,22,1,1,0,54 grades,54.0,
+131,s1,315,1,1,,1,Purple Valley has 60 skirts *,,undetermined
+132,s1,469,10,1,0,0,16 pounds,16.0,gold matched only inside another number or string
+133,s1,526,18,1,1,0,Anna should grow 8 lettuce plants,8.0,
+134,s1,468,26,0,,1,Ethan: 1 vanilla + 1 chocolate = 2 scoops,,undetermined
+135,s1,241,24,1,,1,Monday: 30 sq ft,,undetermined
+136,s1,353,7,1,1,0,Terry is currently 30 years old,30.0,
+137,s1,532,5,1,,1,40 short sleeve shirts + 23 long sleeve shirts = 63 shirts,,undetermined
+138,s1,21,5,0,1,0,The Seattle Seahawks scored 3 touchdowns during the game,3.5,equal value in another format
+139,s1,333,19,1,1,0,14 files,14.0,
+140,s1,296,23,1,1,0,53 wheels,53.0,
+141,s1,65,0,0,0,0,63 cakes,63.0,
+142,s1,249,19,1,1,0,six years,6.0,
+143,s1,374,11,0,0,0,10 chefs,10.0,
+144,s1,457,8,1,,1,Paige gives each friend:,,undetermined
+145,s1,129,25,1,1,0,58 bottles,58.0,
+146,s1,67,14,1,,1,3 cappuccinos $2 each = $6,,undetermined
+147,s1,457,3,1,,1,"To find out how many stickers Paige will have left, we first need to find out how many stickers are given to each friend from each type of sticker sheet",,undetermined
+148,s1,564,0,1,,1,"For apples: Cost = $3 for 2, so $1.50 per apple, Selling price = $10 for 5, so $2 per apple profit",,undetermined
+149,s1,452,13,1,0,0,3 toys,3.0,"gold appears as a number, final answer differs"
+150,s1,12,16,1,1,0,38 kids,38.0,
+151,s1,308,5,1,,1,"First, find out how many bags are needed to fill the entire sandbox:",,undetermined
+152,s1,42,26,1,0,0,The cost of Gary's gold is $450,450.0,gold matched only inside another number or string
+153,s1,510,11,1,,1,1. There were 140 kids in the junior prom,,undetermined
+154,s1,168,21,0,0,0,"Anna: 21, Ben: 18",18.0,
+155,s1,382,28,0,,1,$210.00,,undetermined
+156,s1,643,14,1,1,0,$40,40.0,
+157,s1,313,18,0,,1,$150,,undetermined
+158,s1,295,6,1,,1,total price = 5 * $8,,undetermined
+159,s1,295,23,1,,1,4 * $8,,undetermined
+160,s1,531,10,0,1,0,"$1,200",1200.0,equal value in another format
+161,s1,364,28,0,,1,t: number of tetras you bought,,undetermined
+162,s1,212,1,0,,1,"Mary has half of her characters with initial A and half of them have initial C. Since half of the characters have initial A, that means there are",,undetermined
+163,s1,509,6,1,,1,The cost of 2 laptops is $600 x 2 = $1200,,undetermined
+164,s1,203,23,1,,1,$152,,undetermined
+165,s1,560,15,1,1,0,74 lives,74.0,
+166,s1,524,17,0,1,0,"$14,000",14000.0,equal value in another format
+167,s1,414,21,1,1,0,2 extra flowers,2.0,
+168,s1,294,20,0,0,0,5 miles,5.0,
+169,s1,411,11,1,1,0,6 chairs for each table,6.0,
+170,s1,290,29,0,,1,"The park has 70 pigeons in total. Half of them are black, so there are 70 * 0.5 = 35 black pigeons. Twenty percent of the black pigeons are male, so there are 35 * 0.2 = 7 black male pigeons. The rest are females: 35 - 7 = 28",,undetermined
+171,s1,343,28,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+172,s1,472,14,1,1,0,8,8.0,
+173,s1,323,3,0,,1,"Mr. Jesiah's cows produce 200 gallons of milk per day, so in a month with 30 days, they produce: 200 gallons/day * 30 days = 6000 gallons/month",,undetermined
+174,s1,277,15,0,,1,Friday: 8 magazines,,undetermined
+175,s1,227,28,1,0,0,25.60€,25.6,gold matched only inside another number or string
+176,s1,255,2,1,0,0,81,41.0,gold matched only inside another number or string
+177,s1,185,8,1,,1,The difference between the initial number of crackers Matthew had and the number of friends he gave them to: 32,,undetermined
+178,s1,481,3,1,0,0,12 pages per week,12.0,gold matched only inside another number or string
+179,s1,613,3,0,,1,"The first dog carried 3 bones, the second carried 3-1 = 2 bones, the third carried 2*2 = 4 bones, the fourth carried 1 bone, and the fifth carried 2*1 = 2 bones. In total, they took 3+2+4+1+2 = 12 bones. Since there were no remaining bones in the dumpster, the original pile must have had 12 bones or more",,undetermined
+180,s1,22,17,1,,1,10 people per table,,undetermined
+181,s1,76,0,1,1,0,32 hours,32.0,
+182,s1,623,13,1,0,0,She was left with $1.50,15.0,gold matched only inside another number or string
+183,s1,22,28,1,,1,The total number of people is 168,,undetermined
+184,s1,634,9,0,1,0,"$16,800",16800.0,equal value in another format
+185,s1,449,8,0,0,0,$16,16.0,
+186,s1,357,12,1,1,0,$68.00,68.0,
+187,s1,640,7,0,1,0,"Average temperature in Bucyrus, Ohio: -6.67 degrees Fahrenheit",-6.67,equal value in another format
+188,s1,582,7,0,0,0,"To reduce the total sodium by 1/3rd, James needs to avoid an additional 217 mg of sodium. Since the sodium from the parmesan cheese is 25 mg per oz, James needs to use 217 mg / 25 mg = approximately 8.7 oz fewer of parmesan cheese. However, since it's not possible to measure cheese in exact fractions of an ounce, James may need to consider using",217.0,
+189,s1,310,6,0,1,0,"The Empire State Building is 1,454 feet",1454.0,equal value in another format
+190,s1,569,7,1,0,0,30 packages * 8 buns = 240 buns per class,30.0,"gold appears as a number, final answer differs"
+191,s1,329,22,0,0,0,"$30,000",30000.0,
+192,s1,151,5,1,1,0,9 games,9.0,
+193,s1,579,5,1,0,0,Each person bid 15 times,15.0,"gold appears as a number, final answer differs"
+194,s1,559,10,0,,1,"To find the total number of oranges, we first need to find the volume of oranges in each box and then convert that volume to the number of oranges using the given density. Since the volumes are given as fractions of the total capacities, we first need to find the actual capacities of each box in terms of volumetric units",,undetermined
+195,s1,343,24,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+196,s1,92,3,1,1,0,19 pictures,19.0,
+197,s1,168,1,0,,1,A = B + 3,,undetermined
+198,s1,273,8,1,0,0,10 slices,10.0,"gold appears as a number, final answer differs"
+199,s1,524,13,0,1,0,"$14,000",14000.0,equal value in another format
+200,s1,454,29,0,0,0,12 cows * 4 gallons/cow = 48 gallons of milk,12.0,
+201,s1,581,20,1,0,0,The total cost is $30,5.0,"gold appears as a number, final answer differs"
+202,s1,109,1,1,0,0,It takes 119 hours and 20 minutes,4560.0,gold matched only inside another number or string
+203,s1,132,25,1,1,0,32 blue lights,32.0,
+204,s1,109,3,1,0,0,It takes Jaydee,38.0,gold matched only inside another number or string
+205,s1,296,21,1,0,0,32 wheels for bicycles,32.0,gold matched only inside another number or string
+206,s1,206,27,1,1,0,21 customers,21.0,
+207,s1,557,4,0,,1,"On Friday, there are 14 - 2 = 12 green papayas",,undetermined
+208,s1,178,12,0,1,0,16.67 miles per day,16.67,equal value in another format
+209,s1,145,7,1,,1,50 * $2,,undetermined
+210,s1,350,10,0,0,0,58 pieces,58.0,
+211,s1,460,0,0,0,0,The drive can store,400.0,
+212,s1,228,25,0,0,0,Finley gets 300 tickets - Jensen's tickets,300.0,
+213,s1,640,25,0,1,0,Approximately -6.7 degrees Fahrenheit,-6.7,equal value in another format
+214,s1,64,17,1,0,0,9 groups,9.0,"gold appears as a number, final answer differs"
+215,s1,58,14,0,0,0,5 cups,5.0,
+216,s1,178,10,0,1,0,16.67 miles per day,16.67,equal value in another format
+217,s1,634,23,0,1,0,"$16,800",16800.0,equal value in another format
+218,s1,311,14,0,0,0,Samantha spends $12.40,12.4,
+219,s1,615,19,1,,1,The total number of exercises is 12,,undetermined
+220,s1,524,23,0,1,0,"$14,000",14000.0,equal value in another format
+221,s1,634,14,0,0,0,"$15,600",15600.0,
+222,s1,310,8,0,1,0,"1,454 feet",1454.0,equal value in another format
+223,s1,175,26,1,0,0,Each person would get 4 chicken wings,4.0,"gold appears as a number, final answer differs"
+224,s1,606,6,1,0,0,6 boxes,6.0,"gold appears as a number, final answer differs"
+225,s1,555,5,1,,1,"The cost of the sneakers for Lee is $90. He has saved $15 and will pay $25 after buying the sneakers, so the total cost for the sneakers and the money he receives from selling action figures is $110. Since he sold 10 action figures, we can calculate the price per action figure:",,undetermined
+226,s1,461,16,1,1,0,63 dollars,63.0,
+227,s1,434,18,1,0,0,The custodian needs to fill 2000 cups of water to provide the students with all the water they need in a day,2000.0,gold matched only inside another number or string
+228,s1,283,5,0,,1,G = B + 2*,,undetermined
+229,s1,59,7,0,0,0,42 cups,1000.0,
+230,s1,405,24,0,,1,Company A: 30,,undetermined
+231,s1,169,3,1,1,0,333 more girls than boys,333.0,
+232,s1,13,7,0,0,0,104 hours,104.0,
+233,s1,269,29,0,,1,The total number of students = 67 classrooms * 66 students/classroom = 4322 students,,undetermined
+234,s1,257,1,1,1,0,8 balloons,8.0,
+235,s1,640,16,0,1,0,Approximately -6.7 degrees Fahrenheit,-6.7,equal value in another format
+236,s1,115,18,1,,1,6 tables * 4 seats/table * 6 tables = 24 seats,,undetermined
+237,s1,94,10,1,1,0,2 sodas per sibling,2.0,
+238,s1,116,25,0,,1,1. Owen starts with 21 turtles,,undetermined
+239,s1,59,9,1,0,0,84 cups *,84.0,gold matched only inside another number or string

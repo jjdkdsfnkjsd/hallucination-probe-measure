@@ -1,0 +1,49 @@
+{
+ "seed": 20261208,
+ "sizes": {
+  "single": 200,
+  "repeated": 240,
+  "diagnostic": 80
+ },
+ "strata": {
+  "diagnostic: versions 2 and 3 extract different values": 20,
+  "repeated generation, question never reviewed": 66,
+  "repeated generation, development question": 174,
+  "single generation, train-split question": 200,
+  "diagnostic: version 3 says ambiguous": 20,
+  "diagnostic: version 3 used a low-certainty rule": 20,
+  "diagnostic: cut answer, version 3 gives a value": 20
+ },
+ "pools": {
+  "single": 1934,
+  "repeated_development_question": 13242,
+  "repeated_question_never_reviewed": 4980,
+  "diagnostic_candidates": {
+   "versions 2 and 3 extract different values": 362,
+   "cut answer, version 3 gives a value": 586,
+   "version 3 says ambiguous": 204,
+   "version 3 used a low-certainty rule": 80
+  }
+ },
+ "development": {
+  "test_questions": 484,
+  "test_questions_never_reviewed": 166,
+  "train_questions": 16,
+  "reviewed_answers": 1691
+ },
+ "cut_share": {
+  "single": 0.115,
+  "repeated": 0.4125,
+  "diagnostic": 0.4375
+ },
+ "questions_in_sample": {
+  "single": 200,
+  "repeated": 211,
+  "diagnostic": 58
+ },
+ "sha256": {
+  "grade_g3.py": "e84239715548c6801c7412a44f77598b566477e9ba9df5348ef12446ffcfb56a",
+  "grade_g2.py": "9795ceab42cb8b66330f3dacd8c95ced303b24defa28082452f97bee99ae13ed",
+  "numparse.py": "743d4e511970952937c596122fb12e20092e894d857fff088d55f0f1b9e42398"
+ }
+}

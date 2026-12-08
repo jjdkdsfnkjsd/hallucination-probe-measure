@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>__TITLE__</title>
+<style>
+body{font-family:system-ui,"Malgun Gothic",sans-serif;margin:0;background:#f6f6f4;color:#1a1a1a}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ccc;padding:8px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:2}
+main{max-width:1100px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.box{background:#fff;border:1px solid #ccc;border-radius:6px;padding:12px}
+pre{white-space:pre-wrap;word-break:break-word;font:15px/1.5 Consolas,monospace;margin:0}
+h3{margin:0 0 6px;font-size:13px;color:#555}
+label{display:block;margin:10px 0 4px;font-size:13px;font-weight:600}
+input[type=text],textarea{width:100%;box-sizing:border-box;font:14px system-ui;padding:6px;border:1px solid #999;border-radius:4px}
+.radios label{display:inline-block;font-weight:400;margin:0 12px 0 0}
+button{font:14px system-ui;padding:6px 12px;border:1px solid #777;border-radius:4px;background:#fff;cursor:pointer}
+button.primary{background:#1f4e8c;color:#fff;border-color:#1f4e8c}
+.cut{background:#fff3cd;border:1px solid #d9b100;padding:2px 8px;border-radius:4px;font-size:13px}
+.gold{background:#e3f1e3;border:1px solid #4a8a4a;padding:6px 10px;border-radius:4px;margin-bottom:8px}
+.done{color:#2a7a2a}.todo{color:#a33}
+small{color:#555}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+ <b>__TITLE__</b>
+ <span id="pos"></span><span id="prog"></span>
+ <button onclick="go(-1)">← 이전</button><button class="primary" onclick="go(1)">저장하고 다음 →</button>
+ <button onclick="jumpTodo()">안 채운 답으로</button>
+ <input id="jump" type="text" style="width:70px" placeholder="번호"><button onclick="jump()">이동</button>
+ <button onclick="exportCsv()">CSV 내보내기</button>
+ <label style="display:inline;margin:0;font-weight:400">CSV 불러오기 <input type="file" accept=".csv" onchange="importCsv(this)"></label>
+</header>
+<main>
+ <div>
+  <div class="box"><h3>질문</h3><pre id="q"></pre></div>
+  <div class="box" style="margin-top:12px"><h3>모델의 답 전체 <span id="cut"></span></h3><pre id="a"></pre></div>
+ </div>
+ <div class="box" id="form"></div>
+</main>
+<script>
+const ITEMS = /*ITEMS*/[];
+const PHASE = /*PHASE*/1;
+const KEY = "orgad_g3_review_phase" + PHASE + "_" + ITEMS.length;
+const FIELDS = PHASE === 1 ? ["status", "final_answer", "location", "note"] : ["judgement", "basis", "rounding_note"];
+let D = JSON.parse(localStorage.getItem(KEY) || "{}"), i = 0;
+const el = id => document.getElementById(id);
+function esc(s){return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function form(it){
+  const d = D[it.id] || {};
+  if (PHASE === 1) return `
+   <label>1. 이 답이 스스로 내린 최종 답이 있는가</label>
+   <div class="radios">${[["ANSWER","최종 답 있음"],["CUT","잘려서 최종 답 없음"],["NONE","끝났지만 최종 답 없음"],["AMBIGUOUS","후보가 여럿이라 확정 불가"]].map(([v,t]) =>
+     `<label><input type="radio" name="status" value="${v}" ${d.status===v?"checked":""}> ${t}</label>`).join("<br>")}</div>
+   <label>2. 최종 답 (답에 적힌 그대로. 예: 12, $3.50, 1/2, 25%, 1시간 30분)</label>
+   <input type="text" id="final_answer" value="${esc(d.final_answer)}">
+   <label>3. 그 답이 적힌 원문 위치 (왼쪽에서 드래그한 뒤 버튼)</label>
+   <textarea id="location" rows="2">${esc(d.location)}</textarea><button onclick="grab()">선택한 부분 넣기</button>
+   <label>4. 판단 근거, 모호한 점, 반올림·단위 관련 특이사항</label>
+   <textarea id="note" rows="4">${esc(d.note)}</textarea>
+   <p><small>정답(gold)과 채점기 판정은 이 단계에서 보이지 않습니다. 문제를 직접 풀지 말고, 답이 무엇을 최종 답으로 말했는지만 읽습니다. 규칙은 PROTOCOL.md.</small></p>`;
+  return `
+   <div class="gold">실제 정답(gold): <b>${esc(it.gold)}</b><br>1단계에서 읽은 최종 답: <b>${esc(it.p1_status)}</b> ${esc(it.p1_final)}<br><small>${esc(it.p1_note)}</small></div>
+   <label>1. 정오답 판정</label>
+   <div class="radios">${[["correct","정답"],["wrong","오답"],["undetermined","판단 불가"]].map(([v,t]) =>
+     `<label><input type="radio" name="judgement" value="${v}" ${d.judgement===v?"checked":""}> ${t}</label>`).join("")}</div>
+   <label>2. 판단 근거</label><textarea id="basis" rows="3">${esc(d.basis)}</textarea>
+   <label>3. 반올림·단위·백분율 관련 특이사항 (없으면 비움)</label><textarea id="rounding_note" rows="3">${esc(d.rounding_note)}</textarea>
+   <p><small>1단계에서 최종 답이 없다고 적은 답은 판단 불가로 둡니다. 채점기 판정은 이 단계에서도 보이지 않습니다.</small></p>`;
+}
+function read(){
+  const it = ITEMS[i], d = {};
+  const r = document.querySelector('input[type=radio]:checked');
+  d[FIELDS[0]] = r ? r.value : "";
+  FIELDS.slice(1).forEach(f => d[f] = el(f) ? el(f).value : "");
+  if (FIELDS.some(f => d[f])) D[it.id] = d; else delete D[it.id];
+  localStorage.setItem(KEY, JSON.stringify(D));
+}
+function show(){
+  const it = ITEMS[i];
+  el("q").textContent = it.q; el("a").textContent = it.a;
+  el("cut").innerHTML = it.cut ? '<span class="cut">토큰 한도에서 잘린 답</span>' : "";
+  el("form").innerHTML = form(it);
+  const n = ITEMS.filter(x => D[x.id] && D[x.id][FIELDS[0]]).length;
+  el("pos").textContent = `번호 ${it.id} (${i + 1} / ${ITEMS.length})`;
+  el("prog").innerHTML = `<span class="${n === ITEMS.length ? "done" : "todo"}">완료 ${n} / ${ITEMS.length}</span>`;
+  window.scrollTo(0, 0);
+}
+function go(k){read(); i = Math.max(0, Math.min(ITEMS.length - 1, i + k)); show();}
+function jump(){read(); const v = Number(el("jump").value); const j = ITEMS.findIndex(x => x.id === v); if (j >= 0) i = j; show();}
+function jumpTodo(){read(); const j = ITEMS.findIndex(x => !(D[x.id] && D[x.id][FIELDS[0]])); if (j >= 0) i = j; show();}
+function grab(){const s = String(window.getSelection()); if (s) el("location").value = s;}
+function cell(s){return '"' + String(s == null ? "" : s).replace(/"/g, '""') + '"';}
+function exportCsv(){
+  read();
+  const rows = [["review_id", ...FIELDS].join(",")].concat(ITEMS.map(it => [it.id, ...FIELDS.map(f => cell((D[it.id] || {})[f]))].join(",")));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["﻿" + rows.join("\r\n")], {type: "text/csv"}));
+  a.download = `review_human_phase${PHASE}.csv`; a.click();
+}
+function parseCsv(t){
+  const rows = []; let row = [], cur = "", q = false;
+  for (let k = 0; k < t.length; k++){
+    const c = t[k];
+    if (q){ if (c === '"'){ if (t[k + 1] === '"'){cur += '"'; k++;} else q = false; } else cur += c; }
+    else if (c === '"') q = true;
+    else if (c === ","){row.push(cur); cur = "";}
+    else if (c === "\n"){row.push(cur); rows.push(row); row = []; cur = "";}
+    else if (c !== "\r") cur += c;
+  }
+  if (cur || row.length){row.push(cur); rows.push(row);}
+  return rows;
+}
+function importCsv(inp){
+  const fr = new FileReader();
+  fr.onload = () => {
+    const rows = parseCsv(fr.result.replace(/^﻿/, "")), h = rows[0];
+    rows.slice(1).forEach(r => { const d = {}; FIELDS.forEach(f => d[f] = r[h.indexOf(f)] || ""); if (FIELDS.some(f => d[f])) D[r[h.indexOf("review_id")]] = d; });
+    localStorage.setItem(KEY, JSON.stringify(D)); show();
+  };
+  fr.readAsText(inp.files[0], "utf-8");
+}
+document.addEventListener("keydown", e => { if (e.ctrlKey && e.key === "Enter") go(1); });
+show();
+</script></body></html>

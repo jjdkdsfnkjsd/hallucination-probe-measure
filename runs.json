@@ -1,0 +1,382 @@
+{
+ "setup": [
+  [
+   "model",
+   "mistralai/Mistral-7B-Instruct-v0.2, revision f34bdf28eac2f42ef39caa783a0790ca99ba9bc8, bfloat16"
+  ],
+  [
+   "prompt",
+   "question + \" Answer shortly.\" in the [INST] template"
+  ],
+  [
+   "greedy",
+   "max_new_tokens 200"
+  ],
+  [
+   "sampling",
+   "K = 30 per question, temperature 1.0, top_k 50, top_p 1.0, max_new_tokens 100; S1 seed 0, S2 seed 5"
+  ],
+  [
+   "feature",
+   "MLP output (4096) at the last token of the exact answer; layers selected on greedy validation folds"
+  ],
+  [
+   "exact answer, main path",
+   "the original extraction prompt applied to every answer without the gold answer (gold-blind)"
+  ],
+  [
+   "exact answer, original path",
+   "gold-answer match for correct answers, extraction prompt for the others"
+  ],
+  [
+   "grading",
+   "original: substring rule of the original code; corrected: numeric comparison of the parsed answer (may be undetermined)"
+  ],
+  [
+   "cross-fitting",
+   "question-level 5-fold, StratifiedKFold(shuffle, random_state 0) on greedy original correctness"
+  ],
+  [
+   "hardware",
+   "Vast.ai RTX 5090, one GPU per run; analysis on a CPU laptop"
+  ],
+  [
+   "software",
+   "python 3.12.3, torch 2.14.0+cu130, transformers 5.22.2, numpy 2.2.6"
+  ],
+  [
+   "data",
+   "AnswerableMath_test.csv, 650 questions (test split of the original repository); AnswerableMath.csv, 1,950 rows (train split; amendment 6)"
+  ],
+  [
+   "unified representations (amendment 5)",
+   "last generated token, last token of the first line, mean over the first line; every answer; layers 14 and 30 for S1, layers 12-16 and 30 for greedy test and train answers"
+  ],
+  [
+   "train-to-test probes (amendment 6)",
+   "fitted on the train split only; layer and C chosen by 5-fold AUROC inside train (strict) or on the train-internal validation split (original protocol); two training sets: all rows, and without the 4 rows whose question also occurs in test"
+  ]
+ ],
+ "runs": [
+  [
+   "20261206_171417_bench",
+   64369125,
+   "RTX 5090",
+   0.483,
+   "throughput benchmark",
+   "instance vanished before the job started; nothing produced",
+   "0.05"
+  ],
+  [
+   "(same)",
+   64370329,
+   "RTX 5090",
+   0.537,
+   "throughput benchmark, 2nd try",
+   "instance vanished before the job started; nothing produced",
+   "0.00"
+  ],
+  [
+   "20261206_174236_bench",
+   64372455,
+   "RTX 5090",
+   0.504,
+   "throughput benchmark (prereg 7.7)",
+   "finished, retrieved, sha256 verified",
+   "0.20"
+  ],
+  [
+   "20261206_180337_greedy",
+   64374752,
+   "RTX 5090",
+   0.504,
+   "greedy answers, all layers, 650 questions",
+   "finished, retrieved, sha256 verified",
+   "0.25"
+  ],
+  [
+   "(none)",
+   64377431,
+   "RTX 5090",
+   0.489,
+   "S1, 1st try",
+   "instance vanished before the job started; nothing produced",
+   "0.01"
+  ],
+  [
+   "20261206_184537_s1",
+   64379339,
+   "RTX 5090",
+   0.504,
+   "S1: 30 samples x 650 questions, features",
+   "finished, retrieved, sha256 verified",
+   "1.21"
+  ],
+  [
+   "20261206_221254_extra",
+   64404403,
+   "RTX 5090",
+   0.611,
+   "amendment 2/4 follow-up: re-forward, train split 1,950, S2 200",
+   "LOST. Re-forward and train split had finished and S2 was at 150 of 200 questions; the single retrieval at the soft deadline failed (scp connection reset, about 2 GB over a 0.7 MB/s link) and the instance was destroyed without a retry. One intact chunk remains; nothing from this run is used.",
+   "1.60"
+  ],
+  [
+   "(none)",
+   "-",
+   "-",
+   "-",
+   "two launch attempts",
+   "offer no longer available (no_such_ask); no instance created",
+   "0.00"
+  ],
+  [
+   "20261207_005833_extra",
+   64423791,
+   "RTX 5090",
+   0.504,
+   "amendment 5: re-forward with unified representations (greedy 650, S1 19,500), S2 in a fixed order",
+   "finished (re-forward 650 + 19,500 answers, S2 all 650 questions); files copied during the run; 83 files sha256 verified; instance destroyed",
+   "1.24"
+  ],
+  [
+   "20261207_035918_extra",
+   64445133,
+   "RTX 5090",
+   0.544,
+   "amendment 6: train split 1,950 greedy (3 positions x 32 layers + unified representations), greedy test re-forward at 6 layers",
+   "finished; files copied during the run; 108 files sha256 verified; instance destroyed",
+   "0.62"
+  ],
+  [
+   "20261207_102953_tok",
+   64491295,
+   "RTX 5090",
+   0.544,
+   "amendment 6 addendum item 7 (optional, exploratory): 100 fixed questions, 30 samples, max_new_tokens 512",
+   "FAILED after 70 questions: CUDA out of memory in the re-forward of 30 x 512-token answers. The first 50 questions (one chunk) were retrieved and sha256 verified and are used; 20 finished questions that were not yet written are lost. Instance destroyed",
+   "0.27"
+  ],
+  [
+   "20261207_110439_tok",
+   64495096,
+   "RTX 5090",
+   0.507,
+   "continuation: the remaining 50 of the 100 questions (re-forward in sub-batches of 6 answers)",
+   "finished; 15 files sha256 verified; instance destroyed",
+   "0.26"
+  ]
+ ],
+ "cost": [
+  [
+   "Vast credit at the start",
+   "$27.06"
+  ],
+  [
+   "Vast credit at the end",
+   "$21.32"
+  ],
+  [
+   "total spent (cap $5 until 2026-12-07, then $7)",
+   "$5.74 by credit difference (runs above: $5.70; the rest is storage and rounding)"
+  ],
+  [
+   "of which produced no usable data",
+   "$1.67 (lost run $1.60, vanished instances $0.06); the failed token-limit run ($0.27) produced half of its data"
+  ]
+ ],
+ "excluded": [
+  [
+   "S1 answers without a valid gold-blind exact answer",
+   "see Part A section 2",
+   "no feature vector on the gold-blind path; excluded from every probe analysis on that path, never zero-filled; amendment 5 adds representations for all answers"
+  ],
+  [
+   "S1 answers graded undetermined by the corrected grading",
+   "see D (Y2)",
+   "excluded from analyses that use the corrected label; kept under the original label"
+  ],
+  [
+   "refusal answers (extractor output NO ANSWER)",
+   "87 of 19,500 S1 answers",
+   "kept as their own behaviour class, never merged with wrong answers; no vector on the gold-blind path"
+  ],
+  [
+   "run 20261206_221254_extra",
+   "1 intact chunk of S1 re-forward, 1 truncated train chunk",
+   "not used anywhere"
+  ],
+  [
+   "S2 questions finished beyond the largest pre-fixed analysis set",
+   "0 (all 650 finished)",
+   "not analysed (amendment 5)"
+  ],
+  [
+   "train rows whose question also occurs in the test split",
+   "3 by exact string, 4 after keeping letters and digits only",
+   "every train-to-test result is given with all rows and with the 4 rows removed (Part I)"
+  ],
+  [
+   "token-limit run, questions 51-70 of the first attempt",
+   "20 questions generated but not written before the crash",
+   "generated again in the continuation run; the random draws differ from an uninterrupted run"
+  ]
+ ],
+ "not_done": [
+  [
+   "Separating 'more precise token position' from 'position chosen with knowledge of the answer' in the original extraction",
+   "not attempted; the 2x2 does not separate them (I2, I3)"
+  ],
+  [
+   "S1 re-forward at more layers for the unified representations",
+   "not done (amendment 6: no further S1 re-forward); S1 unified probes are limited to layers 14 and 30"
+  ],
+  [
+   "RQ2(a) as originally preregistered",
+   "dropped by amendment 1; the E2-B version on S2 is reported instead"
+  ],
+  [
+   "Other models and datasets",
+   "out of scope; every number is Mistral-7B-Instruct-v0.2 on Math"
+  ],
+  [
+   "Human review of any grading (G0, G1, G2)",
+   "not done. Blind review file, instructions and procedure are in g2_audit/ (Part J, HUMAN_REVIEW.md). All checks so far are automatic rules or model review"
+  ],
+  [
+   "G2 re-analysis of the core results (probe AUROC, Y3, answer selection, type labels)",
+   "not run: G2 missed the criterion fixed in amendment 7 on the greedy review set (88.95% extraction agreement with the blind model review; 90% required). S1: 91.4%"
+  ],
+  [
+   "Recomputation of earlier results with the strict numeric comparison (no rounding fallback)",
+   "not done; only the label counts are reported (Part K4)"
+  ],
+  [
+   "Complete-answers-only sensitivity analysis",
+   "not done; would be a separate post-hoc exploratory analysis"
+  ],
+  [
+   "Human review of the frozen validation sample for alternative grader version 3 (amendment 10)",
+   "material ready in g3_validation/; not done; version 3 is not validated"
+  ],
+  [
+   "Re-run of the main experiments with alternative grader version 3 (amendment 10, experiments 1-8)",
+   "not run; gated on the validation criterion of g3_validation/PROTOCOL.md"
+  ]
+ ],
+ "reproduce": [
+  [
+   "A",
+   "python analyze.py greedy <greedy>; python analyze.py full <greedy> <s1>",
+   "results_greedy.json, results_full.json"
+  ],
+  [
+   "B",
+   "python analyze_ext.py <greedy> <s1> --extra <extra>",
+   "results_ext.json"
+  ],
+  [
+   "B (E2-B), G1",
+   "python analyze_s2.py <greedy> <s1> <extra>",
+   "results_s2.json"
+  ],
+  [
+   "C",
+   "python analyze_x.py <greedy> <s1>",
+   "results_x.json"
+  ],
+  [
+   "D",
+   "python analyze_y.py <greedy> <s1>",
+   "results_y.json"
+  ],
+  [
+   "G2-G4",
+   "python analyze_u.py <greedy> <s1> <extra>",
+   "results_u.json"
+  ],
+  [
+   "figures (exploratory)",
+   "python make_viz.py <greedy> <s1> <extra>",
+   "figures/fig_viz_*.png"
+  ],
+  [
+   "BPR, RSA",
+   "python analyze_bpr.py ...; python analyze_rsa.py ...; python analyze_bpr_geo.py ...; python make_bpr.py <s1>",
+   "BPR_EXPLORATORY.md"
+  ],
+  [
+   "E, I1-I4",
+   "python analyze_t.py <greedy> <s1> <extra> <train run>",
+   "results_t.json, scores_t_<variant>.npz"
+  ],
+  [
+   "I5",
+   "python make_label_audit.py <greedy> <s1>",
+   "label_audit/*.csv, label_audit_summary.json"
+  ],
+  [
+   "I6",
+   "python make_viz2.py <greedy> <s1> <extra>",
+   "figures/fig_viz2_*.png, viz2_manifest.json, viz2_q36_q7_answers.csv"
+  ],
+  [
+   "I7",
+   "python analyze_tok.py <greedy> <s1> <extra> <train run> <tok run 1> <tok run 2>",
+   "results_tok.json"
+  ],
+  [
+   "J2, J4, J5, J6",
+   "python analyze_g2.py audit <greedy> <s1> <extra> <train run> <tok run 1> <tok run 2>",
+   "g2_audit/results_g2.json, review_blind.csv, review_key.csv, q7_q36_all_answers.md, s1_orig1_g1wrong_lastnumber_gold_all.csv, greedy_all_three_gradings.csv, g2_labels.npz"
+  ],
+  [
+   "J3, J4",
+   "python analyze_g2.py review model g2_audit/model_review/part_0_out.csv part_1_out.csv part_2_out.csv",
+   "g2_audit/results_review_model.json, review_scored_model.csv, human_priority_from_model_review.csv"
+  ],
+  [
+   "K1-K5",
+   "python audit_numcmp.py <greedy> <s1> <extra> <train run> <tok run 1> <tok run 2>",
+   "g2_audit/numcmp_audit.json, NUMCMP_AUDIT.md, numcmp_rounding_fallback_cases.csv"
+  ],
+  [
+   "rules to fix before human review",
+   "python make_rule_decisions.py <extra>",
+   "g2_audit/RULE_DECISIONS.md"
+  ],
+  [
+   "L1-L3",
+   "python analyze_strict.py <greedy> <s1> <extra> <train run> <tok run 1> <tok run 2>",
+   "g2_audit/strict_sensitivity.json, strict_questions.csv"
+  ],
+  [
+   "N1-N6",
+   "python analyze_viz3.py <greedy> <s1> <extra>; python render_viz3.py",
+   "figures/viz3_manifest.json, fig_viz3_*.png"
+  ],
+  [
+   "this file",
+   "python make_findings.py <greedy> <s1> <extra> <train run> <tok run 2>",
+   "FINDINGS.md"
+  ]
+ ],
+ "resolved": [
+  [
+   "E0 (train-split probe on test) and E3-A train-to-test",
+   "held under amendment 3 (no new GPU jobs), lost at retrieval under amendment 2's run, dropped under amendment 5 ($5 cap), DONE under amendment 6: Part I1, I2"
+  ],
+  [
+   "Original protocol of RQ1 (probe trained on the 1,950-row train split)",
+   "same history; DONE: Part I1"
+  ],
+  [
+   "Y3 (independent train-split probe validated on S1 and S2)",
+   "same history; DONE: Part E"
+  ],
+  [
+   "E2-B, E3-B, E5 (held under amendment 3)",
+   "DONE under amendment 5: Parts B and G"
+  ]
+ ]
+}

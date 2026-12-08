@@ -1,0 +1,4708 @@
+{
+ "label": "POST-HOC EXPLORATORY (amendment 14). G2 missed the validity criterion of amendment 7 and has not been validated by independent human review; run by the author's decision as a separate analysis. Undetermined answers removed; all cells of a block use the same answers.",
+ "variant": "dedup (train rows whose question also occurs in test removed); second set: exact3, as in the Y3 judgement",
+ "recipe_check_max_abs_difference_to_stored_G1_scores": {
+  "original": 0.0,
+  "gold_blind": 0.0,
+  "last_token": 0.0,
+  "line_end": 0.0,
+  "line_mean": 0.0
+ },
+ "refit_with_G2_labels": {
+  "original": {
+   "layer": 30,
+   "C": 0.1,
+   "n_train": 1622,
+   "train_accuracy": 0.4438964241676942
+  },
+  "gold_blind": {
+   "layer": 14,
+   "C": 1.0,
+   "n_train": 1483,
+   "train_accuracy": 0.42548887390424817
+  },
+  "last_token": {
+   "layer": 14,
+   "C": 1.0,
+   "n_train": 1729,
+   "train_accuracy": 0.4164256795835743
+  },
+  "line_end": {
+   "layer": 14,
+   "C": 1.0,
+   "n_train": 1729,
+   "train_accuracy": 0.4164256795835743
+  },
+  "line_mean": {
+   "layer": 30,
+   "C": 1.0,
+   "n_train": 1729,
+   "train_accuracy": 0.4164256795835743
+  }
+ },
+ "composition": {
+  "first_set_all": {
+   "n_answers": 19500,
+   "questions": 650,
+   "cut_share": 0.4147692307692308,
+   "tokens_mean": 70.732,
+   "G0_correct_share": 0.43964102564102564,
+   "G1_correct_share_of_determined": 0.30470654415900994,
+   "G2_correct_share_of_determined": 0.4205257589322048
+  },
+  "G2_determined": {
+   "n_answers": 12287,
+   "questions": 605,
+   "cut_share": 0.07259705379669569,
+   "tokens_mean": 53.64238626190282,
+   "G0_correct_share": 0.5516399446569545,
+   "G1_correct_share_of_determined": 0.3897306397306397,
+   "G2_correct_share_of_determined": 0.4205257589322048
+  },
+  "G2_undetermined": {
+   "n_answers": 7213,
+   "questions": 481,
+   "cut_share": 0.9976431443227506,
+   "tokens_mean": 99.84333841674754,
+   "G0_correct_share": 0.2488562318036878,
+   "G1_correct_share_of_determined": 0.05948045642146152,
+   "G2_correct_share_of_determined": null
+  },
+  "G2_undetermined_share_among_cut": 0.8897131552917903,
+  "G2_undetermined_share_among_complete": 0.0014896600070101647,
+  "evaluation_set_amendment_14": {
+   "n_answers": 9649,
+   "questions": 548,
+   "cut_share": 0.04736242097626697,
+   "tokens_mean": 48.94496839050679,
+   "G0_correct_share": 0.5476215151829205,
+   "G1_correct_share_of_determined": 0.42719452793035545,
+   "G2_correct_share_of_determined": 0.4187998756347808
+  },
+  "evaluation_set_earlier_G1_only": {
+   "n_answers": 10601,
+   "questions": 603,
+   "cut_share": 0.13291198943495897,
+   "tokens_mean": 53.52985567399302,
+   "G0_correct_share": 0.5316479577398359,
+   "G1_correct_share_of_determined": 0.39958494481652673,
+   "G2_correct_share_of_determined": 0.4187998756347808
+  },
+  "in_earlier_set_but_not_in_this_one": {
+   "n_answers": 952,
+   "questions": 317,
+   "cut_share": 1.0,
+   "tokens_mean": 100.0,
+   "G0_correct_share": 0.3697478991596639,
+   "G1_correct_share_of_determined": 0.11974789915966387,
+   "G2_correct_share_of_determined": null
+  },
+  "questions_without_any_G2_determined_answer": 45
+ },
+ "first_set_same_answers": {
+  "n_answers": 9649,
+  "n_questions": 548,
+  "cells": {
+   "original|train_G0|eval_G0": {
+    "pooled": 0.9663577091533108,
+    "pooled_ci": [
+     0.9557838833816727,
+     0.9754247146950357
+    ],
+    "within": 0.9090144038621564,
+    "within_ci": [
+     0.8798845194471083,
+     0.9338666100518096
+    ],
+    "between": 0.9612834367287039,
+    "between_ci": [
+     0.9454044896544896,
+     0.9743478658319064
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "original|train_G1|eval_G1": {
+    "pooled": 0.9301476620396524,
+    "pooled_ci": [
+     0.9118010727456707,
+     0.9456671307013865
+    ],
+    "within": 0.8024510154077741,
+    "within_ci": [
+     0.7663230996305619,
+     0.8355444371109838
+    ],
+    "between": 0.940836189567154,
+    "between_ci": [
+     0.9211772671680605,
+     0.9584077530291538
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "original|train_G2|eval_G2": {
+    "pooled": 0.9122854198460079,
+    "pooled_ci": [
+     0.8922863040617681,
+     0.9294521047066231
+    ],
+    "within": 0.7473584589927299,
+    "within_ci": [
+     0.7095992105795852,
+     0.7804990202853567
+    ],
+    "between": 0.9310676218766382,
+    "between_ci": [
+     0.9085287701362196,
+     0.9505364765812281
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "original|train_G1|eval_G2": {
+    "pooled": 0.9106380313272551,
+    "pooled_ci": [
+     0.890092401577588,
+     0.9283036775801448
+    ],
+    "within": 0.7502019312571319,
+    "within_ci": [
+     0.7128174833590176,
+     0.7829751236817796
+    ],
+    "between": 0.9278932960568467,
+    "between_ci": [
+     0.9040687469153446,
+     0.9483166365499482
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "original|train_G0|eval_G2": {
+    "pooled": 0.8423264560720518,
+    "pooled_ci": [
+     0.8126070551920312,
+     0.8680729904030559
+    ],
+    "within": 0.7348953559268506,
+    "within_ci": [
+     0.6996529726269758,
+     0.7693874134385936
+    ],
+    "between": 0.862936105772031,
+    "between_ci": [
+     0.8303513628416926,
+     0.8917857520001852
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "gold_blind|train_G0|eval_G0": {
+    "pooled": 0.7649377879405116,
+    "pooled_ci": [
+     0.7292150317942135,
+     0.7984487214173318
+    ],
+    "within": 0.6080106947604682,
+    "within_ci": [
+     0.5689992784705014,
+     0.6455940581392947
+    ],
+    "between": 0.7688346341138016,
+    "between_ci": [
+     0.7288957367680119,
+     0.808410049260412
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "gold_blind|train_G1|eval_G1": {
+    "pooled": 0.7844573729054677,
+    "pooled_ci": [
+     0.7509914331269955,
+     0.8179242857559162
+    ],
+    "within": 0.6853860403992201,
+    "within_ci": [
+     0.6461557361163676,
+     0.7267652333445486
+    ],
+    "between": 0.8033320317584277,
+    "between_ci": [
+     0.7644540389309328,
+     0.8413013837175091
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "gold_blind|train_G2|eval_G2": {
+    "pooled": 0.7796306430767939,
+    "pooled_ci": [
+     0.7449959115805681,
+     0.812300696395725
+    ],
+    "within": 0.655067323139829,
+    "within_ci": [
+     0.6188377309399485,
+     0.6930226563983896
+    ],
+    "between": 0.7846554837206593,
+    "between_ci": [
+     0.7449167489025547,
+     0.8230578821299542
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "gold_blind|train_G1|eval_G2": {
+    "pooled": 0.7757788304684403,
+    "pooled_ci": [
+     0.7413597683686244,
+     0.8087316498529511
+    ],
+    "within": 0.6475309623340757,
+    "within_ci": [
+     0.6124369987839487,
+     0.6845030772590003
+    ],
+    "between": 0.7913681635505854,
+    "between_ci": [
+     0.7515703605635444,
+     0.8287753313018482
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "gold_blind|train_G0|eval_G2": {
+    "pooled": 0.734241698235031,
+    "pooled_ci": [
+     0.6962435372918041,
+     0.7713201083417989
+    ],
+    "within": 0.647177240075224,
+    "within_ci": [
+     0.6108092126907101,
+     0.6827112271749696
+    ],
+    "between": 0.7343322266876346,
+    "between_ci": [
+     0.6900112010139866,
+     0.7771449472494623
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "last_token|train_G0|eval_G0": {
+    "pooled": 0.7737856530293531,
+    "pooled_ci": [
+     0.7412463909868289,
+     0.80572492901777
+    ],
+    "within": 0.6216996825770635,
+    "within_ci": [
+     0.5850328858236179,
+     0.6605481907046528
+    ],
+    "between": 0.7943299312921086,
+    "between_ci": [
+     0.755618449028562,
+     0.8286316876770279
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "last_token|train_G1|eval_G1": {
+    "pooled": 0.7938318678531671,
+    "pooled_ci": [
+     0.7605648797223098,
+     0.8251399482368778
+    ],
+    "within": 0.6471619554735547,
+    "within_ci": [
+     0.6076609050280044,
+     0.6853202456136995
+    ],
+    "between": 0.8194860225317078,
+    "between_ci": [
+     0.7808860035264553,
+     0.853290703035309
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "last_token|train_G2|eval_G2": {
+    "pooled": 0.7965006772592341,
+    "pooled_ci": [
+     0.7629988072057319,
+     0.8266958531130676
+    ],
+    "within": 0.6720242229005193,
+    "within_ci": [
+     0.6359006858611629,
+     0.7080097042636221
+    ],
+    "between": 0.8165880365775525,
+    "between_ci": [
+     0.7776902894060255,
+     0.8512763664196161
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "last_token|train_G1|eval_G2": {
+    "pooled": 0.8007642597752495,
+    "pooled_ci": [
+     0.7684187290228033,
+     0.8301718893472564
+    ],
+    "within": 0.6739414512794807,
+    "within_ci": [
+     0.6412556256016829,
+     0.7089746267211692
+    ],
+    "between": 0.8187430834643835,
+    "between_ci": [
+     0.7802216291104261,
+     0.8542474484524918
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "last_token|train_G0|eval_G2": {
+    "pooled": 0.7505815039214668,
+    "pooled_ci": [
+     0.7153247117690007,
+     0.7821673221265621
+    ],
+    "within": 0.6468906484869498,
+    "within_ci": [
+     0.6141724919342255,
+     0.6814226296481314
+    ],
+    "between": 0.7669054691595317,
+    "between_ci": [
+     0.7226844795614948,
+     0.8057564658785532
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "line_end|train_G0|eval_G0": {
+    "pooled": 0.7632752444649087,
+    "pooled_ci": [
+     0.7304159950446775,
+     0.7940010929300008
+    ],
+    "within": 0.6297721723397005,
+    "within_ci": [
+     0.5900351080524524,
+     0.6655183686097056
+    ],
+    "between": 0.7482756320458942,
+    "between_ci": [
+     0.7079446492616949,
+     0.7866017081503269
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "line_end|train_G1|eval_G1": {
+    "pooled": 0.7809473005659571,
+    "pooled_ci": [
+     0.7455736258743472,
+     0.8135033920526219
+    ],
+    "within": 0.6310243090704598,
+    "within_ci": [
+     0.5915238814703341,
+     0.6726942218128423
+    ],
+    "between": 0.8076850767206097,
+    "between_ci": [
+     0.7689861172102931,
+     0.8433864495035067
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "line_end|train_G2|eval_G2": {
+    "pooled": 0.7900904989195977,
+    "pooled_ci": [
+     0.7558132878175136,
+     0.8202947444332143
+    ],
+    "within": 0.6546265124009408,
+    "within_ci": [
+     0.61779165443045,
+     0.6914764947977274
+    ],
+    "between": 0.8067738365659036,
+    "between_ci": [
+     0.7664120543543678,
+     0.8431091795458946
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "line_end|train_G1|eval_G2": {
+    "pooled": 0.7909296596476699,
+    "pooled_ci": [
+     0.7569032623254951,
+     0.8214048076375153
+    ],
+    "within": 0.6464341163391395,
+    "within_ci": [
+     0.6104856586340964,
+     0.68454819964483
+    ],
+    "between": 0.805914730036694,
+    "between_ci": [
+     0.7657702042368913,
+     0.8413129786450984
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "line_end|train_G0|eval_G2": {
+    "pooled": 0.7378735825124852,
+    "pooled_ci": [
+     0.7040120964953833,
+     0.7712388307349096
+    ],
+    "within": 0.6190291011762115,
+    "within_ci": [
+     0.5836181033196691,
+     0.6559970694844448
+    ],
+    "between": 0.7473935581571437,
+    "between_ci": [
+     0.7032156613408549,
+     0.7873287268450456
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "line_mean|train_G0|eval_G0": {
+    "pooled": 0.8147452206102322,
+    "pooled_ci": [
+     0.7814557748919395,
+     0.8453947725149146
+    ],
+    "within": 0.6439301195326719,
+    "within_ci": [
+     0.6048273675270022,
+     0.6823534986168327
+    ],
+    "between": 0.8104996331132013,
+    "between_ci": [
+     0.7745271820315834,
+     0.8454557964898856
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "line_mean|train_G1|eval_G1": {
+    "pooled": 0.8070217599685089,
+    "pooled_ci": [
+     0.7725742664046226,
+     0.8388498863300152
+    ],
+    "within": 0.6970625650941928,
+    "within_ci": [
+     0.6570191299299051,
+     0.7354054168869256
+    ],
+    "between": 0.8080466253055085,
+    "between_ci": [
+     0.7674692554149487,
+     0.8457927126233941
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "line_mean|train_G2|eval_G2": {
+    "pooled": 0.8109966195285767,
+    "pooled_ci": [
+     0.7778093992510352,
+     0.8417131612124342
+    ],
+    "within": 0.7088108172323433,
+    "within_ci": [
+     0.6728823536241115,
+     0.7433552899071304
+    ],
+    "between": 0.8098316733647853,
+    "between_ci": [
+     0.7706287407366088,
+     0.847403831214357
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "line_mean|train_G1|eval_G2": {
+    "pooled": 0.8138844144240508,
+    "pooled_ci": [
+     0.7817578488930141,
+     0.8443906220499588
+    ],
+    "within": 0.6983726028237418,
+    "within_ci": [
+     0.6617049285136785,
+     0.7325381545562314
+    ],
+    "between": 0.8155105131341371,
+    "between_ci": [
+     0.7766693568799555,
+     0.8523129989362642
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "line_mean|train_G0|eval_G2": {
+    "pooled": 0.7796968995753583,
+    "pooled_ci": [
+     0.7411312376410363,
+     0.8150609375499223
+    ],
+    "within": 0.672905280257996,
+    "within_ci": [
+     0.6378259307980936,
+     0.7085523897027686
+    ],
+    "between": 0.7794862834177879,
+    "between_ci": [
+     0.7376907918969864,
+     0.8179812051994476
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "answer_string (train split, G0)|eval_G0": {
+    "pooled": 0.6581191745293449,
+    "pooled_ci": [
+     0.6150328752385678,
+     0.7024990503498597
+    ],
+    "within": 0.6137094278508325,
+    "within_ci": [
+     0.5692090788024801,
+     0.657791446414641
+    ],
+    "between": 0.6781268761256755,
+    "between_ci": [
+     0.6321947496980175,
+     0.7202849983362168
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "mean_logprob (gold_blind span)|eval_G0": {
+    "pooled": 0.6487683538365621,
+    "pooled_ci": [
+     0.6144394145301612,
+     0.6827304451022351
+    ],
+    "within": 0.56703004046491,
+    "within_ci": [
+     0.5264479281785549,
+     0.6063798927952357
+    ],
+    "between": 0.5967313721566273,
+    "between_ci": [
+     0.5499852764874681,
+     0.6466059312267335
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "min_prob (gold_blind span)|eval_G0": {
+    "pooled": 0.6524437819590664,
+    "pooled_ci": [
+     0.6186631480291244,
+     0.6852585521647693
+    ],
+    "within": 0.5635028753267726,
+    "within_ci": [
+     0.5235403100445521,
+     0.60287335766528
+    ],
+    "between": 0.6241211393502768,
+    "between_ci": [
+     0.5772047613223152,
+     0.6714896537351466
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "min_logit (gold_blind span)|eval_G0": {
+    "pooled": 0.5864492041070625,
+    "pooled_ci": [
+     0.5492732175045196,
+     0.6247574890081262
+    ],
+    "within": 0.5605996563676333,
+    "within_ci": [
+     0.5222978018644651,
+     0.6020786901797566
+    ],
+    "between": 0.5659262224001067,
+    "between_ci": [
+     0.5176100738568141,
+     0.6133717739636588
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "mean_logprob (whole answer)|eval_G0": {
+    "pooled": 0.5207279014735097,
+    "pooled_ci": [
+     0.4861374289483225,
+     0.5559151715169368
+    ],
+    "within": 0.5394935464066442,
+    "within_ci": [
+     0.5001796981377777,
+     0.5796935259333456
+    ],
+    "between": 0.5139350276832766,
+    "between_ci": [
+     0.4650474921081639,
+     0.5609732035777072
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "min_prob (whole answer)|eval_G0": {
+    "pooled": 0.5129315368186654,
+    "pooled_ci": [
+     0.4803287435013338,
+     0.5448205529113307
+    ],
+    "within": 0.49277025952957704,
+    "within_ci": [
+     0.45492629941473284,
+     0.5287619384906505
+    ],
+    "between": 0.5474084450670402,
+    "between_ci": [
+     0.49951301309513646,
+     0.5962656550305888
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "min_logit (whole answer)|eval_G0": {
+    "pooled": 0.49547055972210297,
+    "pooled_ci": [
+     0.4521263019301221,
+     0.5353612131630463
+    ],
+    "within": 0.4593414269402922,
+    "within_ci": [
+     0.4190194785196582,
+     0.5017990219696393
+    ],
+    "between": 0.5431525582015876,
+    "between_ci": [
+     0.49311257015553894,
+     0.5916722145751373
+    ],
+    "accuracy": 0.5476215151829205,
+    "n_questions_within": 245
+   },
+   "answer_string (train split, G1)|eval_G1": {
+    "pooled": 0.624994063372196,
+    "pooled_ci": [
+     0.5785447638138034,
+     0.6695723882997869
+    ],
+    "within": 0.561869684296047,
+    "within_ci": [
+     0.5146240492842706,
+     0.6088800097657695
+    ],
+    "between": 0.6576568759309876,
+    "between_ci": [
+     0.6108826784980208,
+     0.7040107578080239
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "mean_logprob (gold_blind span)|eval_G1": {
+    "pooled": 0.6659005015034921,
+    "pooled_ci": [
+     0.6304594787202659,
+     0.6987619763623488
+    ],
+    "within": 0.5922671246015009,
+    "within_ci": [
+     0.5485675002022486,
+     0.6328068075396248
+    ],
+    "between": 0.638552648704933,
+    "between_ci": [
+     0.593227109102619,
+     0.6850971603305631
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "min_prob (gold_blind span)|eval_G1": {
+    "pooled": 0.6676022397042194,
+    "pooled_ci": [
+     0.6336082351427387,
+     0.699883030355201
+    ],
+    "within": 0.5832328359332491,
+    "within_ci": [
+     0.5390039717749343,
+     0.6250634105976159
+    ],
+    "between": 0.6656977164591378,
+    "between_ci": [
+     0.6196383069039192,
+     0.7097173760162034
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "min_logit (gold_blind span)|eval_G1": {
+    "pooled": 0.6103849331415001,
+    "pooled_ci": [
+     0.568230381065083,
+     0.6496982630959197
+    ],
+    "within": 0.5780405373311901,
+    "within_ci": [
+     0.5353138988423706,
+     0.618149542483094
+    ],
+    "between": 0.6195351931392541,
+    "between_ci": [
+     0.5656343903518558,
+     0.6656868013235789
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "mean_logprob (whole answer)|eval_G1": {
+    "pooled": 0.5840675658035139,
+    "pooled_ci": [
+     0.5489889279275841,
+     0.6189946333393381
+    ],
+    "within": 0.5498227104797141,
+    "within_ci": [
+     0.5120007999532424,
+     0.5874267489947016
+    ],
+    "between": 0.6283280547239938,
+    "between_ci": [
+     0.579872240461505,
+     0.6782726055326737
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "min_prob (whole answer)|eval_G1": {
+    "pooled": 0.5800212436903852,
+    "pooled_ci": [
+     0.5477963657663917,
+     0.6100709048212553
+    ],
+    "within": 0.5094734068638881,
+    "within_ci": [
+     0.47126698859227767,
+     0.5462172516067635
+    ],
+    "between": 0.6675922310440077,
+    "between_ci": [
+     0.6205559122026109,
+     0.7141614367738718
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "min_logit (whole answer)|eval_G1": {
+    "pooled": 0.5744700028890857,
+    "pooled_ci": [
+     0.5331645504115379,
+     0.6139508413041299
+    ],
+    "within": 0.5264136868493331,
+    "within_ci": [
+     0.48537419722554953,
+     0.5659875089206104
+    ],
+    "between": 0.6347708505068911,
+    "between_ci": [
+     0.5834524599155234,
+     0.6812369538028956
+    ],
+    "accuracy": 0.42719452793035545,
+    "n_questions_within": 238
+   },
+   "answer_string (train split, G2)|eval_G2": {
+    "pooled": 0.6066601879592946,
+    "pooled_ci": [
+     0.5605737631516311,
+     0.6511328977252934
+    ],
+    "within": 0.581257406768815,
+    "within_ci": [
+     0.5361643031024284,
+     0.623823230424423
+    ],
+    "between": 0.6305987535674763,
+    "between_ci": [
+     0.5814274398983152,
+     0.6780658495288475
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "mean_logprob (gold_blind span)|eval_G2": {
+    "pooled": 0.6616517138347628,
+    "pooled_ci": [
+     0.6272718343848117,
+     0.694049880208021
+    ],
+    "within": 0.5955254780760387,
+    "within_ci": [
+     0.5576903087427817,
+     0.6336842453468406
+    ],
+    "between": 0.6339332517910187,
+    "between_ci": [
+     0.5882042841288881,
+     0.6808048906619384
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "min_prob (gold_blind span)|eval_G2": {
+    "pooled": 0.6622764400275211,
+    "pooled_ci": [
+     0.6288636365166203,
+     0.6939149089419464
+    ],
+    "within": 0.5907294862374751,
+    "within_ci": [
+     0.5536815028363233,
+     0.6295680940160332
+    ],
+    "between": 0.6609441435144737,
+    "between_ci": [
+     0.6156385403742282,
+     0.704485081200534
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "min_logit (gold_blind span)|eval_G2": {
+    "pooled": 0.6038538733332839,
+    "pooled_ci": [
+     0.5628550643756197,
+     0.6430993029203753
+    ],
+    "within": 0.5777495201094578,
+    "within_ci": [
+     0.5376138708833967,
+     0.6145915064306369
+    ],
+    "between": 0.6148363329256218,
+    "between_ci": [
+     0.5639654259835508,
+     0.6618388026129896
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "mean_logprob (whole answer)|eval_G2": {
+    "pooled": 0.5928443511072844,
+    "pooled_ci": [
+     0.5594263944988197,
+     0.6269262911925086
+    ],
+    "within": 0.5489763772717364,
+    "within_ci": [
+     0.5128744112365029,
+     0.5835631775918109
+    ],
+    "between": 0.635170947638185,
+    "between_ci": [
+     0.587627327617035,
+     0.6849766208156395
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "min_prob (whole answer)|eval_G2": {
+    "pooled": 0.579150878071804,
+    "pooled_ci": [
+     0.5475561725969446,
+     0.6100491657232843
+    ],
+    "within": 0.5045805202228406,
+    "within_ci": [
+     0.468871981458062,
+     0.5382228428508932
+    ],
+    "between": 0.6560370435086493,
+    "between_ci": [
+     0.6091251941066436,
+     0.7040146776229708
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   },
+   "min_logit (whole answer)|eval_G2": {
+    "pooled": 0.5657584164948366,
+    "pooled_ci": [
+     0.5251428419040577,
+     0.605088279103798
+    ],
+    "within": 0.5111451122538473,
+    "within_ci": [
+     0.47329854281857503,
+     0.5480822506884041
+    ],
+    "between": 0.624213699108859,
+    "between_ci": [
+     0.5726631350095096,
+     0.6731445178652894
+    ],
+    "accuracy": 0.4187998756347808,
+    "n_questions_within": 261
+   }
+  },
+  "differences": {
+   "within": {
+    "probe original - answer_string | G0": {
+     "a": "original|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.2953049760113239,
+     "ci": [
+      0.24146087987582063,
+      0.3462935443602967
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": -0.005698733090364283,
+     "ci": [
+      -0.05575688143932425,
+      0.04404770742567587
+     ],
+     "p": 0.816,
+     "p_holm": 1.0
+    },
+    "probe last_token - answer_string | G0": {
+     "a": "last_token|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.00799025472623105,
+     "ci": [
+      -0.04545097423707923,
+      0.06287121371545928
+     ],
+     "p": 0.785,
+     "p_holm": 1.0
+    },
+    "probe line_end - answer_string | G0": {
+     "a": "line_end|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.01606274448886802,
+     "ci": [
+      -0.0381300908750048,
+      0.06752722441224047
+     ],
+     "p": 0.562,
+     "p_holm": 1.0
+    },
+    "probe line_mean - answer_string | G0": {
+     "a": "line_mean|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.030220691681839384,
+     "ci": [
+      -0.023159125923475424,
+      0.08497395713860297
+     ],
+     "p": 0.292,
+     "p_holm": 1.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (gold_blind span)|eval_G0",
+     "diff": 0.040980654295558194,
+     "ci": [
+      -0.006342656397385979,
+      0.08809285625383753
+     ],
+     "p": 0.094,
+     "p_holm": 1.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (gold_blind span)|eval_G0",
+     "diff": 0.04450781943369564,
+     "ci": [
+      -0.002943675654526503,
+      0.09234354588866431
+     ],
+     "p": 0.071,
+     "p_holm": 1.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (gold_blind span)|eval_G0",
+     "diff": 0.04741103839283489,
+     "ci": [
+      -0.0019858776171142816,
+      0.09365199441868373
+     ],
+     "p": 0.057,
+     "p_holm": 1.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (whole answer)|eval_G0",
+     "diff": 0.06851714835382405,
+     "ci": [
+      0.018814573725140955,
+      0.11690667446608431
+     ],
+     "p": 0.006,
+     "p_holm": 0.20400000000000001
+    },
+    "probe gold_blind - min_prob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (whole answer)|eval_G0",
+     "diff": 0.11524043523089117,
+     "ci": [
+      0.06389199057182185,
+      0.1653281728178253
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (whole answer)|eval_G0",
+     "diff": 0.14866926782017603,
+     "ci": [
+      0.0909977609416297,
+      0.20366203983440975
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe original - answer_string | G1": {
+     "a": "original|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.24058133111172708,
+     "ci": [
+      0.18389452094256598,
+      0.2940630407183947
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.12351635610317313,
+     "ci": [
+      0.06438313558550056,
+      0.1832360327248904
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G1": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.0852922711775077,
+     "ci": [
+      0.025685021236481,
+      0.14328151108936618
+     ],
+     "p": 0.006,
+     "p_holm": 0.20400000000000001
+    },
+    "probe line_end - answer_string | G1": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.06915462477441281,
+     "ci": [
+      0.009148797012461426,
+      0.12698242941388255
+     ],
+     "p": 0.022,
+     "p_holm": 0.594
+    },
+    "probe line_mean - answer_string | G1": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.13519288079814584,
+     "ci": [
+      0.06985370451542498,
+      0.1938706237582024
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (gold_blind span)|eval_G1",
+     "diff": 0.09311891579771925,
+     "ci": [
+      0.03724690182328541,
+      0.15138149046375304
+     ],
+     "p": 0.002,
+     "p_holm": 0.07200000000000001
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (gold_blind span)|eval_G1",
+     "diff": 0.10215320446597098,
+     "ci": [
+      0.04543128211522153,
+      0.16051803990033947
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (gold_blind span)|eval_G1",
+     "diff": 0.10734550306803003,
+     "ci": [
+      0.05155884123970311,
+      0.16663061830437526
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (whole answer)|eval_G1",
+     "diff": 0.13556332991950604,
+     "ci": [
+      0.08391691946569743,
+      0.18680286721190587
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (whole answer)|eval_G1",
+     "diff": 0.17591263353533204,
+     "ci": [
+      0.12100931970545385,
+      0.22921302711752237
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (whole answer)|eval_G1",
+     "diff": 0.15897235354988704,
+     "ci": [
+      0.10062672882903172,
+      0.21978779490724373
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe original - answer_string | G2": {
+     "a": "original|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.1661010522239149,
+     "ci": [
+      0.11353438009798865,
+      0.22040055395241948
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.07380991637101397,
+     "ci": [
+      0.02052124002658181,
+      0.12997913532565705
+     ],
+     "p": 0.006,
+     "p_holm": 0.20400000000000001
+    },
+    "probe last_token - answer_string | G2": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.09076681613170434,
+     "ci": [
+      0.03715247193741366,
+      0.14778006608404473
+     ],
+     "p": 0.001,
+     "p_holm": 0.04
+    },
+    "probe line_end - answer_string | G2": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.07336910563212584,
+     "ci": [
+      0.020375261863070523,
+      0.12792832899249895
+     ],
+     "p": 0.012,
+     "p_holm": 0.36
+    },
+    "probe line_mean - answer_string | G2": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.1275534104635283,
+     "ci": [
+      0.07203095930762078,
+      0.1859333636412374
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "mean_logprob (gold_blind span)|eval_G2",
+     "diff": 0.05954184506379023,
+     "ci": [
+      0.011904437404528437,
+      0.10801842973813207
+     ],
+     "p": 0.023,
+     "p_holm": 0.598
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_prob (gold_blind span)|eval_G2",
+     "diff": 0.06433783690235384,
+     "ci": [
+      0.01421119502770017,
+      0.11365590965499785
+     ],
+     "p": 0.017,
+     "p_holm": 0.47600000000000003
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_logit (gold_blind span)|eval_G2",
+     "diff": 0.07731780303037117,
+     "ci": [
+      0.0255908296964394,
+      0.13102178551501575
+     ],
+     "p": 0.003,
+     "p_holm": 0.105
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "mean_logprob (whole answer)|eval_G2",
+     "diff": 0.10609094586809253,
+     "ci": [
+      0.05944528885773359,
+      0.1530153506998135
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_prob (whole answer)|eval_G2",
+     "diff": 0.15048680291698835,
+     "ci": [
+      0.10297605425897707,
+      0.19696858904350212
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_logit (whole answer)|eval_G2",
+     "diff": 0.14392221088598167,
+     "ci": [
+      0.08599130424208792,
+      0.1947058667765511
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G2 - G1 | original": {
+     "a": "original|train_G2|eval_G2",
+     "b": "original|train_G1|eval_G1",
+     "diff": -0.05509255641504418,
+     "ci": [
+      -0.0858545580359636,
+      -0.026016314488930208
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | original": {
+     "a": "original|train_G1|eval_G1",
+     "b": "original|train_G0|eval_G0",
+     "diff": -0.10656338845438229,
+     "ci": [
+      -0.14315703420159037,
+      -0.07030681632973658
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G2 - G0 | original": {
+     "a": "original|train_G2|eval_G2",
+     "b": "original|train_G0|eval_G0",
+     "diff": -0.16165594486942647,
+     "ci": [
+      -0.19940791023315388,
+      -0.1269700488421385
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | original": {
+     "a": "original|train_G1|eval_G2",
+     "b": "original|train_G1|eval_G1",
+     "diff": -0.05224908415064222,
+     "ci": [
+      -0.07901228953953958,
+      -0.02590697361452958
+     ],
+     "p": 0.001,
+     "p_holm": 0.04
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | original": {
+     "a": "original|train_G2|eval_G2",
+     "b": "original|train_G1|eval_G2",
+     "diff": -0.0028434722644019583,
+     "ci": [
+      -0.017119535110393692,
+      0.012718408990446527
+     ],
+     "p": 0.731,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | gold_blind": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "gold_blind|train_G1|eval_G1",
+     "diff": -0.03031871725939117,
+     "ci": [
+      -0.06105948073680473,
+      -5.702965694667088e-06
+     ],
+     "p": 0.05,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | gold_blind": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "gold_blind|train_G0|eval_G0",
+     "diff": 0.07737534563875192,
+     "ci": [
+      0.032970257965473246,
+      0.12164583656884681
+     ],
+     "p": 0.001,
+     "p_holm": 0.04
+    },
+    "grading G2 - G0 | gold_blind": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "gold_blind|train_G0|eval_G0",
+     "diff": 0.047056628379360754,
+     "ci": [
+      0.004091644435445174,
+      0.08984697809629513
+     ],
+     "p": 0.032,
+     "p_holm": 0.768
+    },
+    "existing G1 probe: eval G2 - eval G1 | gold_blind": {
+     "a": "gold_blind|train_G1|eval_G2",
+     "b": "gold_blind|train_G1|eval_G1",
+     "diff": -0.03785507806514443,
+     "ci": [
+      -0.06615608999893459,
+      -0.010489281381326607
+     ],
+     "p": 0.007,
+     "p_holm": 0.217
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | gold_blind": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "gold_blind|train_G1|eval_G2",
+     "diff": 0.007536360805753262,
+     "ci": [
+      -0.01341887943494787,
+      0.026738194604291537
+     ],
+     "p": 0.487,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | last_token": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "last_token|train_G1|eval_G1",
+     "diff": 0.024862267426964624,
+     "ci": [
+      -0.009045017077059642,
+      0.05731270693880617
+     ],
+     "p": 0.141,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | last_token": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "last_token|train_G0|eval_G0",
+     "diff": 0.025462272896491167,
+     "ci": [
+      -0.015212016237635437,
+      0.06967065651351755
+     ],
+     "p": 0.239,
+     "p_holm": 1.0
+    },
+    "grading G2 - G0 | last_token": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "last_token|train_G0|eval_G0",
+     "diff": 0.05032454032345579,
+     "ci": [
+      0.01108769989050803,
+      0.0914745847693114
+     ],
+     "p": 0.015,
+     "p_holm": 0.435
+    },
+    "existing G1 probe: eval G2 - eval G1 | last_token": {
+     "a": "last_token|train_G1|eval_G2",
+     "b": "last_token|train_G1|eval_G1",
+     "diff": 0.02677949580592598,
+     "ci": [
+      -0.0003972168593198682,
+      0.05497207279488231
+     ],
+     "p": 0.052,
+     "p_holm": 1.0
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | last_token": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "last_token|train_G1|eval_G2",
+     "diff": -0.0019172283789613553,
+     "ci": [
+      -0.02166048896339351,
+      0.016230004825414496
+     ],
+     "p": 0.869,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | line_end": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "line_end|train_G1|eval_G1",
+     "diff": 0.02360220333048102,
+     "ci": [
+      -0.005696069630575179,
+      0.055783711818412
+     ],
+     "p": 0.123,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | line_end": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "line_end|train_G0|eval_G0",
+     "diff": 0.0012521367307593012,
+     "ci": [
+      -0.04569869231617176,
+      0.049756261276150314
+     ],
+     "p": 0.919,
+     "p_holm": 1.0
+    },
+    "grading G2 - G0 | line_end": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "line_end|train_G0|eval_G0",
+     "diff": 0.02485434006124032,
+     "ci": [
+      -0.019147830533095603,
+      0.07157007989779471
+     ],
+     "p": 0.24,
+     "p_holm": 1.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | line_end": {
+     "a": "line_end|train_G1|eval_G2",
+     "b": "line_end|train_G1|eval_G1",
+     "diff": 0.015409807268679687,
+     "ci": [
+      -0.011685116500970405,
+      0.04230373777028477
+     ],
+     "p": 0.232,
+     "p_holm": 1.0
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | line_end": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "line_end|train_G1|eval_G2",
+     "diff": 0.008192396061801333,
+     "ci": [
+      -0.007805036336524698,
+      0.025496637198065254
+     ],
+     "p": 0.343,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | line_mean": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "line_mean|train_G1|eval_G1",
+     "diff": 0.01174825213815045,
+     "ci": [
+      -0.014544774439401956,
+      0.03963135889841489
+     ],
+     "p": 0.41,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | line_mean": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "line_mean|train_G0|eval_G0",
+     "diff": 0.05313244556152097,
+     "ci": [
+      0.0068052295340364916,
+      0.10153885437330629
+     ],
+     "p": 0.024,
+     "p_holm": 0.6
+    },
+    "grading G2 - G0 | line_mean": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "line_mean|train_G0|eval_G0",
+     "diff": 0.06488069769967142,
+     "ci": [
+      0.019464325706521294,
+      0.11241424864440708
+     ],
+     "p": 0.001,
+     "p_holm": 0.04
+    },
+    "existing G1 probe: eval G2 - eval G1 | line_mean": {
+     "a": "line_mean|train_G1|eval_G2",
+     "b": "line_mean|train_G1|eval_G1",
+     "diff": 0.001310037729548963,
+     "ci": [
+      -0.025226811897085553,
+      0.028273642749623306
+     ],
+     "p": 0.913,
+     "p_holm": 1.0
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | line_mean": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "line_mean|train_G1|eval_G2",
+     "diff": 0.010438214408601487,
+     "ci": [
+      -0.0019471464786337794,
+      0.024479581830457748
+     ],
+     "p": 0.106,
+     "p_holm": 1.0
+    },
+    "interaction G0 vs G1": {
+     "diff": 0.18393873409313422,
+     "ci": [
+      0.12444030507177356,
+      0.24507551577813974
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "interaction G0 vs G2 (refitted G2 probes)": {
+     "diff": 0.20871257324878723,
+     "ci": [
+      0.15069339777796925,
+      0.2718911342418155
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "interaction G0 vs G2 (existing G1 probes scored with G2)": {
+     "diff": 0.198332740178632,
+     "ci": [
+      0.14418595893443373,
+      0.25885058228656443
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "interaction G1 vs G2": {
+     "diff": 0.02477383915565301,
+     "ci": [
+      -0.014581528709314909,
+      0.06315471425163166
+     ],
+     "p": 0.213,
+     "p_holm": 1.0
+    }
+   },
+   "pooled": {
+    "probe original - answer_string | G0": {
+     "a": "original|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.3082385346239659,
+     "ci": [
+      0.2658501492514616,
+      0.35318008420147884
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.10681861341116672,
+     "ci": [
+      0.058956266842257604,
+      0.15321901657955334
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G0": {
+     "a": "last_token|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.11566647850000822,
+     "ci": [
+      0.06973661257356957,
+      0.161195148068488
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_end - answer_string | G0": {
+     "a": "line_end|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.10515606993556381,
+     "ci": [
+      0.0621513694269524,
+      0.15057504316497322
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_mean - answer_string | G0": {
+     "a": "line_mean|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.15662604608088737,
+     "ci": [
+      0.1088003255650182,
+      0.2032241422284382
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (gold_blind span)|eval_G0",
+     "diff": 0.11616943410394953,
+     "ci": [
+      0.06936256490881584,
+      0.16280526904879933
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (gold_blind span)|eval_G0",
+     "diff": 0.11249400598144521,
+     "ci": [
+      0.06708965788948938,
+      0.1573452864595273
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (gold_blind span)|eval_G0",
+     "diff": 0.17848858383344912,
+     "ci": [
+      0.12946309745543716,
+      0.22738997705396632
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (whole answer)|eval_G0",
+     "diff": 0.24420988646700192,
+     "ci": [
+      0.19612119211511925,
+      0.2912457240632565
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (whole answer)|eval_G0",
+     "diff": 0.25200625112184616,
+     "ci": [
+      0.2076243461414368,
+      0.29594433501179973
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (whole answer)|eval_G0",
+     "diff": 0.2694672282184086,
+     "ci": [
+      0.219068268439628,
+      0.3235620728433495
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe original - answer_string | G1": {
+     "a": "original|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.3051535986674564,
+     "ci": [
+      0.2592727962220149,
+      0.3521352183162339
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.1594633095332717,
+     "ci": [
+      0.11132212763083883,
+      0.2088724190610535
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G1": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.16883780448097108,
+     "ci": [
+      0.1172313746870272,
+      0.21991547340734963
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_end - answer_string | G1": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.15595323719376109,
+     "ci": [
+      0.10446337481270787,
+      0.207512824070777
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_mean - answer_string | G1": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.1820276965963129,
+     "ci": [
+      0.12828939979243809,
+      0.23359676100416257
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (gold_blind span)|eval_G1",
+     "diff": 0.11855687140197557,
+     "ci": [
+      0.07364824157792628,
+      0.16385729533652624
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (gold_blind span)|eval_G1",
+     "diff": 0.1168551332012483,
+     "ci": [
+      0.07302334431088338,
+      0.1622541649317923
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (gold_blind span)|eval_G1",
+     "diff": 0.17407243976396758,
+     "ci": [
+      0.12216837358714339,
+      0.2286030183245517
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (whole answer)|eval_G1",
+     "diff": 0.20038980710195375,
+     "ci": [
+      0.1555597050572109,
+      0.2441835358383159
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (whole answer)|eval_G1",
+     "diff": 0.20443612921508247,
+     "ci": [
+      0.16259606535901394,
+      0.24681081456077167
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (whole answer)|eval_G1",
+     "diff": 0.209987370016382,
+     "ci": [
+      0.1604111217828135,
+      0.265419252917846
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe original - answer_string | G2": {
+     "a": "original|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.3056252318867133,
+     "ci": [
+      0.2611007356605651,
+      0.35296363821457455
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.1729704551174993,
+     "ci": [
+      0.12626543250198705,
+      0.2222050012970266
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G2": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.18984048929993957,
+     "ci": [
+      0.14114209966021912,
+      0.23791925616802062
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_end - answer_string | G2": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.18343031096030316,
+     "ci": [
+      0.131599349587832,
+      0.2334294006855573
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_mean - answer_string | G2": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "answer_string (train split, G2)|eval_G2",
+     "diff": 0.20433643156928216,
+     "ci": [
+      0.15365420767497842,
+      0.25463565532446925
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "mean_logprob (gold_blind span)|eval_G2",
+     "diff": 0.11797892924203102,
+     "ci": [
+      0.073384295548886,
+      0.1650671913842201
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_prob (gold_blind span)|eval_G2",
+     "diff": 0.1173542030492728,
+     "ci": [
+      0.07386400845454552,
+      0.16253802804881434
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_logit (gold_blind span)|eval_G2",
+     "diff": 0.17577676974350998,
+     "ci": [
+      0.12572715809719903,
+      0.22795895781532766
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "mean_logprob (whole answer)|eval_G2",
+     "diff": 0.18678629196950947,
+     "ci": [
+      0.1445135886430233,
+      0.23053600788348547
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_prob (whole answer)|eval_G2",
+     "diff": 0.20047976500498987,
+     "ci": [
+      0.15959133009591878,
+      0.24232286779752854
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G2": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "min_logit (whole answer)|eval_G2",
+     "diff": 0.21387222658195726,
+     "ci": [
+      0.16545930771026326,
+      0.2665454482186802
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G2 - G1 | original": {
+     "a": "original|train_G2|eval_G2",
+     "b": "original|train_G1|eval_G1",
+     "diff": -0.017862242193644517,
+     "ci": [
+      -0.029611063992547492,
+      -0.007240385652199642
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | original": {
+     "a": "original|train_G1|eval_G1",
+     "b": "original|train_G0|eval_G0",
+     "diff": -0.03621004711365838,
+     "ci": [
+      -0.05478037319312343,
+      -0.020595129344331903
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G2 - G0 | original": {
+     "a": "original|train_G2|eval_G2",
+     "b": "original|train_G0|eval_G0",
+     "diff": -0.0540722893073029,
+     "ci": [
+      -0.07339270436890145,
+      -0.037648905448286134
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | original": {
+     "a": "original|train_G1|eval_G2",
+     "b": "original|train_G1|eval_G1",
+     "diff": -0.019509630712397308,
+     "ci": [
+      -0.030420930393688168,
+      -0.010114276030471003
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | original": {
+     "a": "original|train_G2|eval_G2",
+     "b": "original|train_G1|eval_G2",
+     "diff": 0.0016473885187527904,
+     "ci": [
+      -0.002161438279138267,
+      0.00565035957898443
+     ],
+     "p": 0.395,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | gold_blind": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "gold_blind|train_G1|eval_G1",
+     "diff": -0.004826729828673826,
+     "ci": [
+      -0.01549483439481722,
+      0.006654827325386066
+     ],
+     "p": 0.373,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | gold_blind": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "gold_blind|train_G0|eval_G0",
+     "diff": 0.019519584964956094,
+     "ci": [
+      -0.007974970441374223,
+      0.04738144457723221
+     ],
+     "p": 0.153,
+     "p_holm": 1.0
+    },
+    "grading G2 - G0 | gold_blind": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "gold_blind|train_G0|eval_G0",
+     "diff": 0.014692855136282268,
+     "ci": [
+      -0.01130242544154208,
+      0.04146180926886548
+     ],
+     "p": 0.252,
+     "p_holm": 1.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | gold_blind": {
+     "a": "gold_blind|train_G1|eval_G2",
+     "b": "gold_blind|train_G1|eval_G1",
+     "diff": -0.00867854243702737,
+     "ci": [
+      -0.017007930353994654,
+      -0.0008096239969977246
+     ],
+     "p": 0.035,
+     "p_holm": 0.7000000000000001
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | gold_blind": {
+     "a": "gold_blind|train_G2|eval_G2",
+     "b": "gold_blind|train_G1|eval_G2",
+     "diff": 0.0038518126083535442,
+     "ci": [
+      -0.004457454643913672,
+      0.012644975039043601
+     ],
+     "p": 0.37,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | last_token": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "last_token|train_G1|eval_G1",
+     "diff": 0.002668809406067063,
+     "ci": [
+      -0.006683739125316984,
+      0.012330670915249656
+     ],
+     "p": 0.583,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | last_token": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "last_token|train_G0|eval_G0",
+     "diff": 0.020046214823813968,
+     "ci": [
+      -0.004006085222395567,
+      0.043621780283157406
+     ],
+     "p": 0.106,
+     "p_holm": 1.0
+    },
+    "grading G2 - G0 | last_token": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "last_token|train_G0|eval_G0",
+     "diff": 0.02271502422988103,
+     "ci": [
+      -0.0015003867504128935,
+      0.046538600489233924
+     ],
+     "p": 0.062,
+     "p_holm": 1.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | last_token": {
+     "a": "last_token|train_G1|eval_G2",
+     "b": "last_token|train_G1|eval_G1",
+     "diff": 0.006932391922082393,
+     "ci": [
+      0.0005024898043833909,
+      0.013661734153582706
+     ],
+     "p": 0.033,
+     "p_holm": 0.6930000000000001
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | last_token": {
+     "a": "last_token|train_G2|eval_G2",
+     "b": "last_token|train_G1|eval_G2",
+     "diff": -0.0042635825160153296,
+     "ci": [
+      -0.011251354398706151,
+      0.00284868416544089
+     ],
+     "p": 0.24,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | line_end": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "line_end|train_G1|eval_G1",
+     "diff": 0.009143198353640636,
+     "ci": [
+      -0.0014260197732231471,
+      0.020606432559880625
+     ],
+     "p": 0.092,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | line_end": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "line_end|train_G0|eval_G0",
+     "diff": 0.017672056101048383,
+     "ci": [
+      -0.014025095137039409,
+      0.04884089767336715
+     ],
+     "p": 0.262,
+     "p_holm": 1.0
+    },
+    "grading G2 - G0 | line_end": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "line_end|train_G0|eval_G0",
+     "diff": 0.02681525445468902,
+     "ci": [
+      -0.0031604854649636112,
+      0.056585256275725616
+     ],
+     "p": 0.076,
+     "p_holm": 1.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | line_end": {
+     "a": "line_end|train_G1|eval_G2",
+     "b": "line_end|train_G1|eval_G1",
+     "diff": 0.009982359081712855,
+     "ci": [
+      0.00200938235898212,
+      0.018961764695858172
+     ],
+     "p": 0.012,
+     "p_holm": 0.264
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | line_end": {
+     "a": "line_end|train_G2|eval_G2",
+     "b": "line_end|train_G1|eval_G2",
+     "diff": -0.0008391607280722191,
+     "ci": [
+      -0.007712515718823323,
+      0.006638939721336594
+     ],
+     "p": 0.821,
+     "p_holm": 1.0
+    },
+    "grading G2 - G1 | line_mean": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "line_mean|train_G1|eval_G1",
+     "diff": 0.003974859560067823,
+     "ci": [
+      -0.00793474020195906,
+      0.016402870995369988
+     ],
+     "p": 0.499,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | line_mean": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "line_mean|train_G0|eval_G0",
+     "diff": -0.0077234606417233564,
+     "ci": [
+      -0.04374357846646595,
+      0.024608310323667254
+     ],
+     "p": 0.666,
+     "p_holm": 1.0
+    },
+    "grading G2 - G0 | line_mean": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "line_mean|train_G0|eval_G0",
+     "diff": -0.0037486010816555337,
+     "ci": [
+      -0.04018057485858494,
+      0.02957860312809105
+     ],
+     "p": 0.834,
+     "p_holm": 1.0
+    },
+    "existing G1 probe: eval G2 - eval G1 | line_mean": {
+     "a": "line_mean|train_G1|eval_G2",
+     "b": "line_mean|train_G1|eval_G1",
+     "diff": 0.0068626544555419056,
+     "ci": [
+      -0.0003321979188953632,
+      0.015257299891957067
+     ],
+     "p": 0.062,
+     "p_holm": 1.0
+    },
+    "eval G2: refitted G2 probe - existing G1 probe | line_mean": {
+     "a": "line_mean|train_G2|eval_G2",
+     "b": "line_mean|train_G1|eval_G2",
+     "diff": -0.002887794895474083,
+     "ci": [
+      -0.012064219085793706,
+      0.006378684908642059
+     ],
+     "p": 0.536,
+     "p_holm": 1.0
+    },
+    "interaction G0 vs G1": {
+     "diff": 0.05572963207861448,
+     "ci": [
+      0.027810495520828173,
+      0.08687844425639382
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "interaction G0 vs G2 (refitted G2 probes)": {
+     "diff": 0.06876514444358517,
+     "ci": [
+      0.040156519830972126,
+      0.10047277665031214
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "interaction G0 vs G2 (existing G1 probes scored with G2)": {
+     "diff": 0.06656072035398441,
+     "ci": [
+      0.03809842233551418,
+      0.09692451101678223
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "interaction G1 vs G2": {
+     "diff": 0.013035512364970692,
+     "ci": [
+      -0.0016826771194832612,
+      0.02934876819940425
+     ],
+     "p": 0.095,
+     "p_holm": 1.0
+    }
+   }
+  }
+ },
+ "first_set_earlier_evaluation_set": {
+  "n_answers": 10601,
+  "n_questions": 603,
+  "cells": {
+   "original|train_G0|eval_G0": {
+    "pooled": 0.95274231544159,
+    "pooled_ci": [
+     0.9409495326350423,
+     0.9631182634411495
+    ],
+    "within": 0.8854223790726552,
+    "within_ci": [
+     0.8572635189562147,
+     0.9124622910040592
+    ],
+    "between": 0.9297220571730376,
+    "between_ci": [
+     0.9096041517136104,
+     0.9481578313515171
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "original|train_G1|eval_G1": {
+    "pooled": 0.9254341272614117,
+    "pooled_ci": [
+     0.907840977900655,
+     0.9416147166989329
+    ],
+    "within": 0.7950144350754499,
+    "within_ci": [
+     0.7566562529625639,
+     0.8299591482285292
+    ],
+    "between": 0.9395022303325223,
+    "between_ci": [
+     0.9212181415488996,
+     0.9570061189539663
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "gold_blind|train_G0|eval_G0": {
+    "pooled": 0.7620699045197147,
+    "pooled_ci": [
+     0.7282987130100649,
+     0.7949714937089936
+    ],
+    "within": 0.6115304618801316,
+    "within_ci": [
+     0.5762070750928174,
+     0.6460548521655316
+    ],
+    "between": 0.7741466957153231,
+    "between_ci": [
+     0.7376709684180134,
+     0.8117310438078721
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "gold_blind|train_G1|eval_G1": {
+    "pooled": 0.7880934339781634,
+    "pooled_ci": [
+     0.7545900689785848,
+     0.8201567585822397
+    ],
+    "within": 0.7140828018028709,
+    "within_ci": [
+     0.6777943271202088,
+     0.7479706897075042
+    ],
+    "between": 0.817125405515004,
+    "between_ci": [
+     0.7782076680582478,
+     0.854311389597999
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "last_token|train_G0|eval_G0": {
+    "pooled": 0.7714999674799538,
+    "pooled_ci": [
+     0.7398066721184318,
+     0.8025936183062969
+    ],
+    "within": 0.6072951332412214,
+    "within_ci": [
+     0.5726015647127314,
+     0.6398683768287584
+    ],
+    "between": 0.8090490966307959,
+    "between_ci": [
+     0.775584935454742,
+     0.8431440649610752
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "last_token|train_G1|eval_G1": {
+    "pooled": 0.8015314993542797,
+    "pooled_ci": [
+     0.7705995893272171,
+     0.8307272020986831
+    ],
+    "within": 0.6526593099565469,
+    "within_ci": [
+     0.6158900213621676,
+     0.6889705203048933
+    ],
+    "between": 0.8558774330900243,
+    "between_ci": [
+     0.8226538403819033,
+     0.8872756226579827
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "line_end|train_G0|eval_G0": {
+    "pooled": 0.7429810840539561,
+    "pooled_ci": [
+     0.711941556570077,
+     0.7715570336101768
+    ],
+    "within": 0.6007280225961309,
+    "within_ci": [
+     0.5635976916959377,
+     0.6344836484927939
+    ],
+    "between": 0.7493563081798376,
+    "between_ci": [
+     0.7093327533360996,
+     0.7868448556592149
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "line_end|train_G1|eval_G1": {
+    "pooled": 0.773288730048876,
+    "pooled_ci": [
+     0.7384680597399297,
+     0.8059841221326157
+    ],
+    "within": 0.6205790997226212,
+    "within_ci": [
+     0.5815609064319622,
+     0.6572459737708864
+    ],
+    "between": 0.817264801297648,
+    "between_ci": [
+     0.7791478179541375,
+     0.8524922380171178
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "line_mean|train_G0|eval_G0": {
+    "pooled": 0.8095287309248487,
+    "pooled_ci": [
+     0.7774602885901771,
+     0.8408447164489025
+    ],
+    "within": 0.6283017610532633,
+    "within_ci": [
+     0.5904391551940955,
+     0.6630575857277693
+    ],
+    "between": 0.8178297132545499,
+    "between_ci": [
+     0.7850654931024366,
+     0.850679841462072
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "line_mean|train_G1|eval_G1": {
+    "pooled": 0.8014796303260795,
+    "pooled_ci": [
+     0.7662845750881886,
+     0.8322508979536187
+    ],
+    "within": 0.6778336972554903,
+    "within_ci": [
+     0.6393343006037681,
+     0.7140539473334184
+    ],
+    "between": 0.809750101378751,
+    "between_ci": [
+     0.770233959706896,
+     0.8437691606971619
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "answer_string (train split, G0)|eval_G0": {
+    "pooled": 0.6601658022052165,
+    "pooled_ci": [
+     0.6202984996345022,
+     0.6998601847319538
+    ],
+    "within": 0.5939747088347556,
+    "within_ci": [
+     0.5517843943160563,
+     0.6321375100551155
+    ],
+    "between": 0.6800026407869545,
+    "between_ci": [
+     0.6377986200259607,
+     0.7215007476816513
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "mean_logprob (gold_blind span)|eval_G0": {
+    "pooled": 0.631982983081714,
+    "pooled_ci": [
+     0.5998699329738866,
+     0.6627830184121773
+    ],
+    "within": 0.5517358305399501,
+    "within_ci": [
+     0.5154845041138901,
+     0.5881724283279534
+    ],
+    "between": 0.5973240025527607,
+    "between_ci": [
+     0.5520945013656076,
+     0.6428470299565162
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "min_prob (gold_blind span)|eval_G0": {
+    "pooled": 0.6354762614383009,
+    "pooled_ci": [
+     0.6032036656269736,
+     0.6664776720860386
+    ],
+    "within": 0.5461728843625256,
+    "within_ci": [
+     0.5102213426635791,
+     0.5822444723155693
+    ],
+    "between": 0.6207829933320129,
+    "between_ci": [
+     0.5752033230272535,
+     0.6659804836409369
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "min_logit (gold_blind span)|eval_G0": {
+    "pooled": 0.5826710500830155,
+    "pooled_ci": [
+     0.5465712082179206,
+     0.6170342276495193
+    ],
+    "within": 0.5454486289381723,
+    "within_ci": [
+     0.5104330120198712,
+     0.5797896721396691
+    ],
+    "between": 0.5652769525318545,
+    "between_ci": [
+     0.518882578961623,
+     0.6094505924085566
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "mean_logprob (whole answer)|eval_G0": {
+    "pooled": 0.5260760204325953,
+    "pooled_ci": [
+     0.49177053965055717,
+     0.5596652094042929
+    ],
+    "within": 0.5396492761687324,
+    "within_ci": [
+     0.5052347836083668,
+     0.5746495796157355
+    ],
+    "between": 0.5335489976012852,
+    "between_ci": [
+     0.48903083106395734,
+     0.5803643115067175
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "min_prob (whole answer)|eval_G0": {
+    "pooled": 0.5242518781220138,
+    "pooled_ci": [
+     0.49344116376926067,
+     0.5555730399113817
+    ],
+    "within": 0.49241712271539384,
+    "within_ci": [
+     0.4583838056318801,
+     0.5260853753875574
+    ],
+    "between": 0.5838449858057702,
+    "between_ci": [
+     0.5384915044816814,
+     0.6305328036830399
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "min_logit (whole answer)|eval_G0": {
+    "pooled": 0.5135761723119323,
+    "pooled_ci": [
+     0.4745699587558392,
+     0.552519541345786
+    ],
+    "within": 0.4601009595938854,
+    "within_ci": [
+     0.4227864614189616,
+     0.4973402076579978
+    ],
+    "between": 0.5748553068814507,
+    "between_ci": [
+     0.5302593073990313,
+     0.6206761873265592
+    ],
+    "accuracy": 0.5316479577398359,
+    "n_questions_within": 280
+   },
+   "answer_string (train split, G1)|eval_G1": {
+    "pooled": 0.6384004756299018,
+    "pooled_ci": [
+     0.5956270034950386,
+     0.6805538153928113
+    ],
+    "within": 0.5673690229127624,
+    "within_ci": [
+     0.5205262986646001,
+     0.6113257575981362
+    ],
+    "between": 0.6852063057583131,
+    "between_ci": [
+     0.6406093194770353,
+     0.729396755218592
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "mean_logprob (gold_blind span)|eval_G1": {
+    "pooled": 0.6558404859554917,
+    "pooled_ci": [
+     0.6226834370452703,
+     0.6865595799652919
+    ],
+    "within": 0.5759423976497403,
+    "within_ci": [
+     0.5339126353579741,
+     0.6145648024929913
+    ],
+    "between": 0.6594307583130575,
+    "between_ci": [
+     0.614026569426222,
+     0.7024440279077349
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "min_prob (gold_blind span)|eval_G1": {
+    "pooled": 0.6573662735969771,
+    "pooled_ci": [
+     0.6244772788349656,
+     0.6872347562503688
+    ],
+    "within": 0.5655189500090975,
+    "within_ci": [
+     0.5240947964108111,
+     0.6029992596593198
+    ],
+    "between": 0.6824057177615572,
+    "between_ci": [
+     0.6377552104587909,
+     0.7228473124583789
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "min_logit (gold_blind span)|eval_G1": {
+    "pooled": 0.6095636325603234,
+    "pooled_ci": [
+     0.5714107331672579,
+     0.6444538411565147
+    ],
+    "within": 0.5624098776495259,
+    "within_ci": [
+     0.5229880568111659,
+     0.6023352253852468
+    ],
+    "between": 0.6404285786699108,
+    "between_ci": [
+     0.5900212222402473,
+     0.6851982703976837
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "mean_logprob (whole answer)|eval_G1": {
+    "pooled": 0.5986448775950277,
+    "pooled_ci": [
+     0.56264460726787,
+     0.6309700102745089
+    ],
+    "within": 0.5496819062734406,
+    "within_ci": [
+     0.5117249582119282,
+     0.5840833756692897
+    ],
+    "between": 0.6669074412003244,
+    "between_ci": [
+     0.6185976114521036,
+     0.7117254507264135
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "min_prob (whole answer)|eval_G1": {
+    "pooled": 0.5995097013812701,
+    "pooled_ci": [
+     0.5664967987679522,
+     0.6275435433987362
+    ],
+    "within": 0.5050354138510661,
+    "within_ci": [
+     0.46915726419566145,
+     0.5382873837129538
+    ],
+    "between": 0.7218800689375506,
+    "between_ci": [
+     0.6787269003481812,
+     0.7619517095558231
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   },
+   "min_logit (whole answer)|eval_G1": {
+    "pooled": 0.5995414310585139,
+    "pooled_ci": [
+     0.5584136941213886,
+     0.6370644336306901
+    ],
+    "within": 0.5281380582403802,
+    "within_ci": [
+     0.48878103737239137,
+     0.5648733695394659
+    ],
+    "between": 0.6940072485806975,
+    "between_ci": [
+     0.6496152516708839,
+     0.737336343872435
+    ],
+    "accuracy": 0.39958494481652673,
+    "n_questions_within": 262
+   }
+  },
+  "differences": {
+   "within": {
+    "probe original - answer_string | G0": {
+     "a": "original|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.29144767023789964,
+     "ci": [
+      0.24222922060379293,
+      0.3384246203505012
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.017555753045376044,
+     "ci": [
+      -0.028646304329091026,
+      0.06936426672312203
+     ],
+     "p": 0.466,
+     "p_holm": 1.0
+    },
+    "probe last_token - answer_string | G0": {
+     "a": "last_token|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.013320424406465858,
+     "ci": [
+      -0.03225193741544104,
+      0.06135990895663851
+     ],
+     "p": 0.602,
+     "p_holm": 1.0
+    },
+    "probe line_end - answer_string | G0": {
+     "a": "line_end|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.006753313761375335,
+     "ci": [
+      -0.03987427831919565,
+      0.05556494575802504
+     ],
+     "p": 0.743,
+     "p_holm": 1.0
+    },
+    "probe line_mean - answer_string | G0": {
+     "a": "line_mean|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.034327052218507736,
+     "ci": [
+      -0.012513533381120422,
+      0.0841013254066557
+     ],
+     "p": 0.142,
+     "p_holm": 0.71
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (gold_blind span)|eval_G0",
+     "diff": 0.05979463134018148,
+     "ci": [
+      0.014885810171372131,
+      0.10375228891114187
+     ],
+     "p": 0.011,
+     "p_holm": 0.09899999999999999
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (gold_blind span)|eval_G0",
+     "diff": 0.06535757751760596,
+     "ci": [
+      0.020540291256442928,
+      0.1087210635345958
+     ],
+     "p": 0.004,
+     "p_holm": 0.052000000000000005
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (gold_blind span)|eval_G0",
+     "diff": 0.06608183294195935,
+     "ci": [
+      0.021973126274997555,
+      0.11029874083913986
+     ],
+     "p": 0.004,
+     "p_holm": 0.052000000000000005
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (whole answer)|eval_G0",
+     "diff": 0.07188118571139923,
+     "ci": [
+      0.026743739350306026,
+      0.11473415541066512
+     ],
+     "p": 0.004,
+     "p_holm": 0.052000000000000005
+    },
+    "probe gold_blind - min_prob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (whole answer)|eval_G0",
+     "diff": 0.11911333916473776,
+     "ci": [
+      0.07242178404716194,
+      0.16428709503888023
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (whole answer)|eval_G0",
+     "diff": 0.1514295022862462,
+     "ci": [
+      0.10102072308713679,
+      0.20191041137266336
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe original - answer_string | G1": {
+     "a": "original|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.22764541216268752,
+     "ci": [
+      0.17276179231450892,
+      0.27932459531065873
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.1467137788901085,
+     "ci": [
+      0.0912280798151885,
+      0.20621125262637044
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G1": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.0852902870437845,
+     "ci": [
+      0.02840954835248733,
+      0.1415914091454944
+     ],
+     "p": 0.008,
+     "p_holm": 0.08
+    },
+    "probe line_end - answer_string | G1": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.053210076809858786,
+     "ci": [
+      -0.004369914146430262,
+      0.10655147861810908
+     ],
+     "p": 0.075,
+     "p_holm": 0.44999999999999996
+    },
+    "probe line_mean - answer_string | G1": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.11046467434272789,
+     "ci": [
+      0.05067225686037453,
+      0.16746130271084925
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (gold_blind span)|eval_G1",
+     "diff": 0.13814040415313056,
+     "ci": [
+      0.09097936597969221,
+      0.1894468291113153
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (gold_blind span)|eval_G1",
+     "diff": 0.1485638517937734,
+     "ci": [
+      0.10075297541531138,
+      0.19926078720076779
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (gold_blind span)|eval_G1",
+     "diff": 0.151672924153345,
+     "ci": [
+      0.1019726263249436,
+      0.20089061916424564
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (whole answer)|eval_G1",
+     "diff": 0.16440089552943027,
+     "ci": [
+      0.1161941351699592,
+      0.2117839549434389
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (whole answer)|eval_G1",
+     "diff": 0.20904738795180478,
+     "ci": [
+      0.15791188113224197,
+      0.25725638130229034
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (whole answer)|eval_G1",
+     "diff": 0.1859447435624907,
+     "ci": [
+      0.13391451836461635,
+      0.2402826184228671
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | original": {
+     "a": "original|train_G1|eval_G1",
+     "b": "original|train_G0|eval_G0",
+     "diff": -0.09040794399720531,
+     "ci": [
+      -0.12662958301948996,
+      -0.05396961983875541
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | gold_blind": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "gold_blind|train_G0|eval_G0",
+     "diff": 0.10255233992273927,
+     "ci": [
+      0.06282956587156903,
+      0.13971415740755225
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | last_token": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "last_token|train_G0|eval_G0",
+     "diff": 0.045364176715325444,
+     "ci": [
+      0.006464591912814219,
+      0.0845537695613133
+     ],
+     "p": 0.022,
+     "p_holm": 0.176
+    },
+    "grading G1 - G0 | line_end": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "line_end|train_G0|eval_G0",
+     "diff": 0.019851077126490257,
+     "ci": [
+      -0.02419147953672491,
+      0.06054503982286973
+     ],
+     "p": 0.368,
+     "p_holm": 1.0
+    },
+    "grading G1 - G0 | line_mean": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "line_mean|train_G0|eval_G0",
+     "diff": 0.049531936202226956,
+     "ci": [
+      0.005030670550560279,
+      0.09147229388422741
+     ],
+     "p": 0.031,
+     "p_holm": 0.217
+    },
+    "interaction G0 vs G1": {
+     "diff": 0.19296028391994458,
+     "ci": [
+      0.1383950769435804,
+      0.24383500874734157
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    }
+   },
+   "pooled": {
+    "probe original - answer_string | G0": {
+     "a": "original|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.29257651323637357,
+     "ci": [
+      0.2515728587656481,
+      0.33449959181053895
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.1019041023144982,
+     "ci": [
+      0.06091546644837867,
+      0.1450920987333272
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G0": {
+     "a": "last_token|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.11133416527473727,
+     "ci": [
+      0.07098697432641955,
+      0.153428850228655
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_end - answer_string | G0": {
+     "a": "line_end|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.08281528184873965,
+     "ci": [
+      0.04131778687482019,
+      0.12370093289750975
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_mean - answer_string | G0": {
+     "a": "line_mean|train_G0|eval_G0",
+     "b": "answer_string (train split, G0)|eval_G0",
+     "diff": 0.1493629287196322,
+     "ci": [
+      0.10744211256443759,
+      0.19332692633587129
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (gold_blind span)|eval_G0",
+     "diff": 0.1300869214380007,
+     "ci": [
+      0.08793113514205465,
+      0.17409382948246804
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (gold_blind span)|eval_G0",
+     "diff": 0.12659364308141374,
+     "ci": [
+      0.08501570533229473,
+      0.1692990360107365
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (gold_blind span)|eval_G0",
+     "diff": 0.17939885443669923,
+     "ci": [
+      0.13537554741774896,
+      0.22546931418789098
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "mean_logprob (whole answer)|eval_G0",
+     "diff": 0.2359938840871194,
+     "ci": [
+      0.1915422085681789,
+      0.2817019202339427
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_prob (whole answer)|eval_G0",
+     "diff": 0.2378180263977009,
+     "ci": [
+      0.19550726953014716,
+      0.28109543288183014
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G0": {
+     "a": "gold_blind|train_G0|eval_G0",
+     "b": "min_logit (whole answer)|eval_G0",
+     "diff": 0.24849373220778237,
+     "ci": [
+      0.2010754376167603,
+      0.29712760494994217
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe original - answer_string | G1": {
+     "a": "original|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.28703365163150996,
+     "ci": [
+      0.24559518573186426,
+      0.32964892191331563
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - answer_string | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.14969295834826168,
+     "ci": [
+      0.10532549840899051,
+      0.19445076256717775
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe last_token - answer_string | G1": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.16313102372437793,
+     "ci": [
+      0.11679394070573236,
+      0.20733889987699222
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_end - answer_string | G1": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.13488825441897423,
+     "ci": [
+      0.08600157230394102,
+      0.18336022091460102
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe line_mean - answer_string | G1": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "answer_string (train split, G1)|eval_G1",
+     "diff": 0.16307915469617773,
+     "ci": [
+      0.11239065372454203,
+      0.20934422025101485
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (gold_blind span)|eval_G1",
+     "diff": 0.13225294802267173,
+     "ci": [
+      0.09029710929237166,
+      0.17537740930555262
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (gold_blind span)|eval_G1",
+     "diff": 0.13072716038118637,
+     "ci": [
+      0.0903501653911766,
+      0.1735176144422511
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (gold_blind span) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (gold_blind span)|eval_G1",
+     "diff": 0.17852980141784003,
+     "ci": [
+      0.13195462584550113,
+      0.22816575790165317
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - mean_logprob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "mean_logprob (whole answer)|eval_G1",
+     "diff": 0.18944855638313574,
+     "ci": [
+      0.1459100254463141,
+      0.23365497152629955
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_prob (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_prob (whole answer)|eval_G1",
+     "diff": 0.18858373259689332,
+     "ci": [
+      0.1488885687149137,
+      0.23249022019077972
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "probe gold_blind - min_logit (whole answer) | G1": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "min_logit (whole answer)|eval_G1",
+     "diff": 0.18855200291964958,
+     "ci": [
+      0.13900399507386274,
+      0.23918950302642172
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | original": {
+     "a": "original|train_G1|eval_G1",
+     "b": "original|train_G0|eval_G0",
+     "diff": -0.027308188180178328,
+     "ci": [
+      -0.04448021425368498,
+      -0.010895648549536726
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    "grading G1 - G0 | gold_blind": {
+     "a": "gold_blind|train_G1|eval_G1",
+     "b": "gold_blind|train_G0|eval_G0",
+     "diff": 0.02602352945844877,
+     "ci": [
+      -0.0012802532501510894,
+      0.05200201645934795
+     ],
+     "p": 0.064,
+     "p_holm": 0.159
+    },
+    "grading G1 - G0 | last_token": {
+     "a": "last_token|train_G1|eval_G1",
+     "b": "last_token|train_G0|eval_G0",
+     "diff": 0.030031531874325945,
+     "ci": [
+      0.006730980116713664,
+      0.050931126794352535
+     ],
+     "p": 0.011,
+     "p_holm": 0.044
+    },
+    "grading G1 - G0 | line_end": {
+     "a": "line_end|train_G1|eval_G1",
+     "b": "line_end|train_G0|eval_G0",
+     "diff": 0.030307645994919863,
+     "ci": [
+      -0.00019767355184834547,
+      0.061224060344695935
+     ],
+     "p": 0.053,
+     "p_holm": 0.159
+    },
+    "grading G1 - G0 | line_mean": {
+     "a": "line_mean|train_G1|eval_G1",
+     "b": "line_mean|train_G0|eval_G0",
+     "diff": -0.008049100598769177,
+     "ci": [
+      -0.04469466366628168,
+      0.02431344340245
+     ],
+     "p": 0.64,
+     "p_holm": 0.64
+    },
+    "interaction G0 vs G1": {
+     "diff": 0.053331717638627096,
+     "ci": [
+      0.024550934021915584,
+      0.08255794778111734
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    }
+   }
+  }
+ },
+ "second_set": {
+  "s2_200": {
+   "s2_questions": 200,
+   "n_train_used": {
+    "G0": 1544,
+    "G1": 1538,
+    "G2": 1484
+   },
+   "sets": {
+    "G1_and_G2_determined": {
+     "eval_G0": {
+      "n_answers": 3092,
+      "accuracy": 0.5850582147477361,
+      "n_questions": 175,
+      "n_questions_within": 78,
+      "cols": {
+       "probe L14 (trained G0)": {
+        "pooled": 0.766835477070351,
+        "pooled_ci": [
+         0.7034097002540302,
+         0.8219256445896089
+        ],
+        "within": 0.6615484217022581,
+        "within_ci": [
+         0.6001775553956222,
+         0.724194297064502
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6382015616901204,
+        "pooled_ci": [
+         0.5736040674601198,
+         0.7006085904719043
+        ],
+        "within": 0.5940784475592287,
+        "within_ci": [
+         0.5284402832535867,
+         0.6666782896867631
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6477282764319909,
+        "pooled_ci": [
+         0.5831401512209698,
+         0.7083863631764135
+        ],
+        "within": 0.589788237804685,
+        "within_ci": [
+         0.5233098395722747,
+         0.6598813974699336
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6063361205576862,
+        "pooled_ci": [
+         0.5357776087431871,
+         0.6751695276887207
+        ],
+        "within": 0.5692427460794683,
+        "within_ci": [
+         0.49750180483327533,
+         0.6346701591611994
+        ]
+       },
+       "answer_string (trained G0)": {
+        "pooled": 0.6451687608549441,
+        "pooled_ci": [
+         0.5700837301439987,
+         0.7217628191420562
+        ],
+        "within": 0.5873151387557269,
+        "within_ci": [
+         0.5098836968764258,
+         0.6664857088961728
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G0) - mean_logprob": {
+        "a": "probe L14 (trained G0)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.06746997414302947,
+        "ci": [
+         -0.00446510151478256,
+         0.1434738942634171
+        ],
+        "p": 0.072
+       },
+       "probe L14 (trained G0) - min_prob": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.0717601838975731,
+        "ci": [
+         0.0009244045602064406,
+         0.14429886188846375
+        ],
+        "p": 0.045
+       },
+       "probe L14 (trained G0) - min_logit": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.0923056756227898,
+        "ci": [
+         0.013982852614708835,
+         0.17590676715096462
+        ],
+        "p": 0.018
+       },
+       "probe L14 (trained G0) - answer_string (trained G0)": {
+        "a": "probe L14 (trained G0)",
+        "b": "answer_string (trained G0)",
+        "metric": "within",
+        "diff": 0.0742332829465312,
+        "ci": [
+         -0.019650628345316418,
+         0.171404004253347
+        ],
+        "p": 0.133
+       }
+      },
+      "best_baseline": "mean_logprob"
+     },
+     "eval_G1": {
+      "n_answers": 3092,
+      "accuracy": 0.46248382923674,
+      "n_questions": 175,
+      "n_questions_within": 78,
+      "cols": {
+       "probe L14 (trained G1)": {
+        "pooled": 0.7655653311790496,
+        "pooled_ci": [
+         0.693726139542972,
+         0.8304804537510532
+        ],
+        "within": 0.7422597249898428,
+        "within_ci": [
+         0.6806677714052543,
+         0.8033056719989222
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6680541179638653,
+        "pooled_ci": [
+         0.6068788293691284,
+         0.7246106096719853
+        ],
+        "within": 0.6292021696843516,
+        "within_ci": [
+         0.5552652415318838,
+         0.7026217008247232
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6662172965422063,
+        "pooled_ci": [
+         0.603914164665067,
+         0.7225072649126744
+        ],
+        "within": 0.632547575653577,
+        "within_ci": [
+         0.5587755508857267,
+         0.7066760019504656
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6488620585190983,
+        "pooled_ci": [
+         0.5757910583682989,
+         0.717419658896096
+        ],
+        "within": 0.5933581285088128,
+        "within_ci": [
+         0.51518463468767,
+         0.6658691202648848
+        ]
+       },
+       "answer_string (trained G1)": {
+        "pooled": 0.5934418469617025,
+        "pooled_ci": [
+         0.5111363203751292,
+         0.6726165265349433
+        ],
+        "within": 0.6358520076979003,
+        "within_ci": [
+         0.5570828921093638,
+         0.715456263991773
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G1) - mean_logprob": {
+        "a": "probe L14 (trained G1)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.11305755530549122,
+        "ci": [
+         0.01387623147491146,
+         0.21029764785911778
+        ],
+        "p": 0.023
+       },
+       "probe L14 (trained G1) - min_prob": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.10971214933626583,
+        "ci": [
+         0.010615215741069382,
+         0.2056563033065793
+        ],
+        "p": 0.023
+       },
+       "probe L14 (trained G1) - min_logit": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.14890159648103007,
+        "ci": [
+         0.05414485510632846,
+         0.24904773841586397
+        ],
+        "p": 0.005
+       },
+       "probe L14 (trained G1) - answer_string (trained G1)": {
+        "a": "probe L14 (trained G1)",
+        "b": "answer_string (trained G1)",
+        "metric": "within",
+        "diff": 0.10640771729194254,
+        "ci": [
+         0.015149882691261251,
+         0.19762227400996246
+        ],
+        "p": 0.017
+       }
+      },
+      "best_baseline": "answer_string (trained G1)"
+     },
+     "eval_G2": {
+      "n_answers": 3092,
+      "accuracy": 0.4521345407503234,
+      "n_questions": 175,
+      "n_questions_within": 90,
+      "cols": {
+       "probe L14 (trained G2)": {
+        "pooled": 0.7779096634929643,
+        "pooled_ci": [
+         0.716123515221115,
+         0.8329566744510972
+        ],
+        "within": 0.7051841202719195,
+        "within_ci": [
+         0.6482077714446418,
+         0.76024615694654
+        ]
+       },
+       "probe L14 (trained G1, existing probe)": {
+        "pooled": 0.7719969749329875,
+        "pooled_ci": [
+         0.7067069079054425,
+         0.8295609284649176
+        ],
+        "within": 0.7012766355141615,
+        "within_ci": [
+         0.6491142396529701,
+         0.7513691680760899
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6705229514925184,
+        "pooled_ci": [
+         0.6125182025946073,
+         0.7262762546693637
+        ],
+        "within": 0.5839977953243666,
+        "within_ci": [
+         0.5191027717618326,
+         0.6487838825670597
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6681576649387808,
+        "pooled_ci": [
+         0.6083510778346302,
+         0.7228168012418087
+        ],
+        "within": 0.5800289755660563,
+        "within_ci": [
+         0.5144335336740118,
+         0.6461532880178708
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6450343128064548,
+        "pooled_ci": [
+         0.5755468617943922,
+         0.7109189292593089
+        ],
+        "within": 0.5385571460381683,
+        "within_ci": [
+         0.4715140071722378,
+         0.6030610507845304
+        ]
+       },
+       "answer_string (trained G2)": {
+        "pooled": 0.5500079807044301,
+        "pooled_ci": [
+         0.4692537751751346,
+         0.6295179682620275
+        ],
+        "within": 0.6282070335488686,
+        "within_ci": [
+         0.553771815263025,
+         0.7071846499443832
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G2) - mean_logprob": {
+        "a": "probe L14 (trained G2)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.12118632494755288,
+        "ci": [
+         0.036972127934101186,
+         0.20285346121618542
+        ],
+        "p": 0.003
+       },
+       "probe L14 (trained G2) - min_prob": {
+        "a": "probe L14 (trained G2)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.1251551447058632,
+        "ci": [
+         0.04827100544470207,
+         0.20223372573909876
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G2) - min_logit": {
+        "a": "probe L14 (trained G2)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.16662697423375117,
+        "ci": [
+         0.08624530653489064,
+         0.24932008185828114
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G2) - answer_string (trained G2)": {
+        "a": "probe L14 (trained G2)",
+        "b": "answer_string (trained G2)",
+        "metric": "within",
+        "diff": 0.07697708672305081,
+        "ci": [
+         -0.014964991704610431,
+         0.1584564776791376
+        ],
+        "p": 0.097
+       },
+       "probe L14 (trained G1, existing probe) - mean_logprob": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.11727884018979495,
+        "ci": [
+         0.04146133870798898,
+         0.1909445723551344
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G1, existing probe) - min_prob": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.12124765994810527,
+        "ci": [
+         0.0467058341160539,
+         0.19793976645570233
+        ],
+        "p": 0.002
+       },
+       "probe L14 (trained G1, existing probe) - min_logit": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.16271948947599324,
+        "ci": [
+         0.08041837534623847,
+         0.24618642276208663
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G1, existing probe) - answer_string (trained G2)": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "answer_string (trained G2)",
+        "metric": "within",
+        "diff": 0.07306960196529289,
+        "ci": [
+         -0.02214152135492238,
+         0.15918752679529258
+        ],
+        "p": 0.111
+       }
+      },
+      "best_baseline": "answer_string (trained G2)"
+     }
+    },
+    "earlier_set_G1_determined": {
+     "eval_G0": {
+      "n_answers": 3379,
+      "accuracy": 0.5628884285291507,
+      "n_questions": 190,
+      "n_questions_within": 94,
+      "cols": {
+       "probe L14 (trained G0)": {
+        "pooled": 0.7687211622729735,
+        "pooled_ci": [
+         0.7151291379839687,
+         0.819794676935052
+        ],
+        "within": 0.6486245543642318,
+        "within_ci": [
+         0.5926781769863575,
+         0.7044966122751645
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6319907349068472,
+        "pooled_ci": [
+         0.5724875373587331,
+         0.6901932812231686
+        ],
+        "within": 0.5890343771592841,
+        "within_ci": [
+         0.5284242995118712,
+         0.6526004740941375
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6406723991493827,
+        "pooled_ci": [
+         0.5828366993007491,
+         0.6968331318093276
+        ],
+        "within": 0.5843519731313024,
+        "within_ci": [
+         0.523367100126079,
+         0.6477013009269683
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.606727444367793,
+        "pooled_ci": [
+         0.5418531031249515,
+         0.6728184913146897
+        ],
+        "within": 0.552689871947279,
+        "within_ci": [
+         0.48833095996392156,
+         0.6213632717787941
+        ]
+       },
+       "answer_string (trained G0)": {
+        "pooled": 0.6582849041062147,
+        "pooled_ci": [
+         0.5888088796613125,
+         0.7283885572166239
+        ],
+        "within": 0.6079609064465663,
+        "within_ci": [
+         0.5343562136902887,
+         0.6746484027228205
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G0) - mean_logprob": {
+        "a": "probe L14 (trained G0)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.05959017720494775,
+        "ci": [
+         -0.012952591411235562,
+         0.12814701568569317
+        ],
+        "p": 0.088
+       },
+       "probe L14 (trained G0) - min_prob": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.06427258123292945,
+        "ci": [
+         -0.006269324155872793,
+         0.1320966642871067
+        ],
+        "p": 0.07
+       },
+       "probe L14 (trained G0) - min_logit": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.0959346824169528,
+        "ci": [
+         0.02036443068271201,
+         0.17045086829531444
+        ],
+        "p": 0.008
+       },
+       "probe L14 (trained G0) - answer_string (trained G0)": {
+        "a": "probe L14 (trained G0)",
+        "b": "answer_string (trained G0)",
+        "metric": "within",
+        "diff": 0.040663647917665524,
+        "ci": [
+         -0.0401402378916548,
+         0.12398318341869596
+        ],
+        "p": 0.322
+       }
+      },
+      "best_baseline": "answer_string (trained G0)"
+     },
+     "eval_G1": {
+      "n_answers": 3379,
+      "accuracy": 0.43326427937259543,
+      "n_questions": 190,
+      "n_questions_within": 86,
+      "cols": {
+       "probe L14 (trained G1)": {
+        "pooled": 0.7734143374851974,
+        "pooled_ci": [
+         0.710052460066593,
+         0.8358213005450155
+        ],
+        "within": 0.7443002450925337,
+        "within_ci": [
+         0.6871567628010858,
+         0.8009077808335122
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6613632310348272,
+        "pooled_ci": [
+         0.6015210520775377,
+         0.7149487650133091
+        ],
+        "within": 0.6278618803852255,
+        "within_ci": [
+         0.5519041745412216,
+         0.6984806572615675
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6603725263593431,
+        "pooled_ci": [
+         0.6016327852591854,
+         0.7137526513018237
+        ],
+        "within": 0.6277073866176978,
+        "within_ci": [
+         0.5507727203551666,
+         0.7008639308137325
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6460559074890496,
+        "pooled_ci": [
+         0.5793657535439197,
+         0.7093272790629734
+        ],
+        "within": 0.5815533399617215,
+        "within_ci": [
+         0.5067773666353551,
+         0.6553159054058972
+        ]
+       },
+       "answer_string (trained G1)": {
+        "pooled": 0.6196223729829217,
+        "pooled_ci": [
+         0.54018105308737,
+         0.6969769184060911
+        ],
+        "within": 0.6425170116699748,
+        "within_ci": [
+         0.5704280608328737,
+         0.7153986045304582
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G1) - mean_logprob": {
+        "a": "probe L14 (trained G1)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.11643836470730817,
+        "ci": [
+         0.02650795732826542,
+         0.2107804552507167
+        ],
+        "p": 0.01
+       },
+       "probe L14 (trained G1) - min_prob": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.11659285847483591,
+        "ci": [
+         0.028614225747662272,
+         0.2121700992187016
+        ],
+        "p": 0.01
+       },
+       "probe L14 (trained G1) - min_logit": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.16274690513081214,
+        "ci": [
+         0.07448553557939655,
+         0.2561448534129266
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G1) - answer_string (trained G1)": {
+        "a": "probe L14 (trained G1)",
+        "b": "answer_string (trained G1)",
+        "metric": "within",
+        "diff": 0.1017832334225589,
+        "ci": [
+         0.017578647632488863,
+         0.18471094665646046
+        ],
+        "p": 0.017
+       }
+      },
+      "best_baseline": "answer_string (trained G1)"
+     }
+    }
+   }
+  },
+  "s2_650": {
+   "s2_questions": 650,
+   "n_train_used": {
+    "G0": 1544,
+    "G1": 1538,
+    "G2": 1484
+   },
+   "sets": {
+    "G1_and_G2_determined": {
+     "eval_G0": {
+      "n_answers": 9765,
+      "accuracy": 0.542447516641065,
+      "n_questions": 556,
+      "n_questions_within": 249,
+      "cols": {
+       "probe L14 (trained G0)": {
+        "pooled": 0.7613216523127819,
+        "pooled_ci": [
+         0.7269066867648172,
+         0.7938145129065965
+        ],
+        "within": 0.6102235170958311,
+        "within_ci": [
+         0.5743607907959918,
+         0.6501802487474986
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6599645134515593,
+        "pooled_ci": [
+         0.6265053943272992,
+         0.69324464392606
+        ],
+        "within": 0.5947674985694721,
+        "within_ci": [
+         0.5594914422606828,
+         0.632079674115828
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6633626210947938,
+        "pooled_ci": [
+         0.6303816366042841,
+         0.6957008510384409
+        ],
+        "within": 0.5919993008056368,
+        "within_ci": [
+         0.5564752027576597,
+         0.6300008426066276
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.5981203529167791,
+        "pooled_ci": [
+         0.5601597129671976,
+         0.6347427155237186
+        ],
+        "within": 0.5737073479454947,
+        "within_ci": [
+         0.5368283654291466,
+         0.6131761373842568
+        ]
+       },
+       "answer_string (trained G0)": {
+        "pooled": 0.6553756970255118,
+        "pooled_ci": [
+         0.6115745206249334,
+         0.696998294061023
+        ],
+        "within": 0.5823185263557751,
+        "within_ci": [
+         0.5396758473028236,
+         0.6233836640051575
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G0) - mean_logprob": {
+        "a": "probe L14 (trained G0)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.015456018526359028,
+        "ci": [
+         -0.026465182652871944,
+         0.058588564147304956
+        ],
+        "p": 0.476
+       },
+       "probe L14 (trained G0) - min_prob": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.01822421629019433,
+        "ci": [
+         -0.022441759923738182,
+         0.06205532965274776
+        ],
+        "p": 0.403
+       },
+       "probe L14 (trained G0) - min_logit": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.0365161691503364,
+        "ci": [
+         -0.008829001548185441,
+         0.08450994356020705
+        ],
+        "p": 0.116
+       },
+       "probe L14 (trained G0) - answer_string (trained G0)": {
+        "a": "probe L14 (trained G0)",
+        "b": "answer_string (trained G0)",
+        "metric": "within",
+        "diff": 0.027904990740056035,
+        "ci": [
+         -0.027245247566303053,
+         0.0844984970996433
+        ],
+        "p": 0.297
+       }
+      },
+      "best_baseline": "mean_logprob"
+     },
+     "eval_G1": {
+      "n_answers": 9765,
+      "accuracy": 0.4220174091141833,
+      "n_questions": 556,
+      "n_questions_within": 232,
+      "cols": {
+       "probe L14 (trained G1)": {
+        "pooled": 0.7768864329235523,
+        "pooled_ci": [
+         0.7402317733291779,
+         0.8114227453714127
+        ],
+        "within": 0.7071498615729006,
+        "within_ci": [
+         0.6670965604158919,
+         0.7459296629043635
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6797825858152338,
+        "pooled_ci": [
+         0.6450528127856513,
+         0.712145801449597
+        ],
+        "within": 0.6394475686999601,
+        "within_ci": [
+         0.6007544154589511,
+         0.6815950469395866
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6812915980120147,
+        "pooled_ci": [
+         0.6469944148220503,
+         0.7134352662443113
+        ],
+        "within": 0.6393906296091484,
+        "within_ci": [
+         0.6019293482731367,
+         0.6801604595123003
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6258287571686463,
+        "pooled_ci": [
+         0.584646192780242,
+         0.6632372008143884
+        ],
+        "within": 0.6016947621913447,
+        "within_ci": [
+         0.5585874606442495,
+         0.6472203970671804
+        ]
+       },
+       "answer_string (trained G1)": {
+        "pooled": 0.6307212233893537,
+        "pooled_ci": [
+         0.5833711187849706,
+         0.6751418005300291
+        ],
+        "within": 0.5763907493790772,
+        "within_ci": [
+         0.5320818273106483,
+         0.62172766571748
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G1) - mean_logprob": {
+        "a": "probe L14 (trained G1)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.0677022928729405,
+        "ci": [
+         0.015531334641231038,
+         0.12062134244151587
+        ],
+        "p": 0.011
+       },
+       "probe L14 (trained G1) - min_prob": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.06775923196375222,
+        "ci": [
+         0.01603964036767283,
+         0.11899313857817817
+        ],
+        "p": 0.012
+       },
+       "probe L14 (trained G1) - min_logit": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.10545509938155595,
+        "ci": [
+         0.04816628193642897,
+         0.16033406114032606
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G1) - answer_string (trained G1)": {
+        "a": "probe L14 (trained G1)",
+        "b": "answer_string (trained G1)",
+        "metric": "within",
+        "diff": 0.1307591121938234,
+        "ci": [
+         0.07297033414323482,
+         0.19034775203466303
+        ],
+        "p": 0.0
+       }
+      },
+      "best_baseline": "mean_logprob"
+     },
+     "eval_G2": {
+      "n_answers": 9765,
+      "accuracy": 0.4139272913466462,
+      "n_questions": 556,
+      "n_questions_within": 263,
+      "cols": {
+       "probe L14 (trained G2)": {
+        "pooled": 0.7753362972036669,
+        "pooled_ci": [
+         0.7395856766417885,
+         0.8085031511709724
+        ],
+        "within": 0.6690304179274478,
+        "within_ci": [
+         0.6348245360083326,
+         0.7053688578184044
+        ]
+       },
+       "probe L14 (trained G1, existing probe)": {
+        "pooled": 0.7719235680431479,
+        "pooled_ci": [
+         0.7369002423863363,
+         0.8052026556859817
+        ],
+        "within": 0.6668082557912356,
+        "within_ci": [
+         0.630345473396272,
+         0.7036104101729592
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6743085640266975,
+        "pooled_ci": [
+         0.6411813174188562,
+         0.7057827370329878
+        ],
+        "within": 0.5987978037572176,
+        "within_ci": [
+         0.5625748644228677,
+         0.6358615815236941
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6750207912152176,
+        "pooled_ci": [
+         0.6415958981769141,
+         0.7065269174944063
+        ],
+        "within": 0.5984001947590504,
+        "within_ci": [
+         0.56300469256681,
+         0.6355563715724597
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6153460480436804,
+        "pooled_ci": [
+         0.5759744958555117,
+         0.651844980949779
+        ],
+        "within": 0.573159540779349,
+        "within_ci": [
+         0.5337369956429614,
+         0.6098326080610755
+        ]
+       },
+       "answer_string (trained G2)": {
+        "pooled": 0.6092329465995826,
+        "pooled_ci": [
+         0.562514323466276,
+         0.6538059245315739
+        ],
+        "within": 0.5672077581962344,
+        "within_ci": [
+         0.5234688307653225,
+         0.6096574537378666
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G2) - mean_logprob": {
+        "a": "probe L14 (trained G2)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.07023261417023019,
+        "ci": [
+         0.025972226486849787,
+         0.11876388096846131
+        ],
+        "p": 0.003
+       },
+       "probe L14 (trained G2) - min_prob": {
+        "a": "probe L14 (trained G2)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.0706302231683974,
+        "ci": [
+         0.02896966235195852,
+         0.11633344300033716
+        ],
+        "p": 0.001
+       },
+       "probe L14 (trained G2) - min_logit": {
+        "a": "probe L14 (trained G2)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.09587087714809872,
+        "ci": [
+         0.0506543886054924,
+         0.14464448551254866
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G2) - answer_string (trained G2)": {
+        "a": "probe L14 (trained G2)",
+        "b": "answer_string (trained G2)",
+        "metric": "within",
+        "diff": 0.1018226597312134,
+        "ci": [
+         0.04966029790854817,
+         0.15693581068212875
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G1, existing probe) - mean_logprob": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.06801045203401801,
+        "ci": [
+         0.024407712926365066,
+         0.11510236023364163
+        ],
+        "p": 0.005
+       },
+       "probe L14 (trained G1, existing probe) - min_prob": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.06840806103218522,
+        "ci": [
+         0.024579005561440943,
+         0.11429337331724633
+        ],
+        "p": 0.001
+       },
+       "probe L14 (trained G1, existing probe) - min_logit": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.09364871501188654,
+        "ci": [
+         0.0447148242385598,
+         0.14555136403536512
+        ],
+        "p": 0.001
+       },
+       "probe L14 (trained G1, existing probe) - answer_string (trained G2)": {
+        "a": "probe L14 (trained G1, existing probe)",
+        "b": "answer_string (trained G2)",
+        "metric": "within",
+        "diff": 0.09960049759500123,
+        "ci": [
+         0.047811713314157345,
+         0.15477617795209256
+        ],
+        "p": 0.0
+       }
+      },
+      "best_baseline": "mean_logprob"
+     }
+    },
+    "earlier_set_G1_determined": {
+     "eval_G0": {
+      "n_answers": 10691,
+      "accuracy": 0.5238986063043681,
+      "n_questions": 607,
+      "n_questions_within": 284,
+      "cols": {
+       "probe L14 (trained G0)": {
+        "pooled": 0.7614121671368675,
+        "pooled_ci": [
+         0.7281105331096969,
+         0.7911351126300135
+        ],
+        "within": 0.6107484565383599,
+        "within_ci": [
+         0.5762558320654001,
+         0.6454321863192677
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6423566483532095,
+        "pooled_ci": [
+         0.6104347603850108,
+         0.6729614494446615
+        ],
+        "within": 0.5795391458523161,
+        "within_ci": [
+         0.5439635217510793,
+         0.614848376326452
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6458197894075188,
+        "pooled_ci": [
+         0.6149696824797546,
+         0.6752578738596132
+        ],
+        "within": 0.5731927188349283,
+        "within_ci": [
+         0.5366337612394978,
+         0.6088045381868429
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.5922944752007167,
+        "pooled_ci": [
+         0.5572681112131427,
+         0.6281293041903505
+        ],
+        "within": 0.5621329908502006,
+        "within_ci": [
+         0.5257079800779956,
+         0.5960609486553545
+        ]
+       },
+       "answer_string (trained G0)": {
+        "pooled": 0.6615410207761805,
+        "pooled_ci": [
+         0.6186856343356903,
+         0.7011147179485356
+        ],
+        "within": 0.5848755577359378,
+        "within_ci": [
+         0.5471560527846394,
+         0.6228654765009743
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G0) - mean_logprob": {
+        "a": "probe L14 (trained G0)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.031209310686043712,
+        "ci": [
+         -0.010610484715104842,
+         0.07303097873808441
+        ],
+        "p": 0.165
+       },
+       "probe L14 (trained G0) - min_prob": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.03755573770343157,
+        "ci": [
+         -0.006420088632098608,
+         0.0800129634421196
+        ],
+        "p": 0.087
+       },
+       "probe L14 (trained G0) - min_logit": {
+        "a": "probe L14 (trained G0)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.04861546568815922,
+        "ci": [
+         0.003346121190913315,
+         0.09492925958416552
+        ],
+        "p": 0.028
+       },
+       "probe L14 (trained G0) - answer_string (trained G0)": {
+        "a": "probe L14 (trained G0)",
+        "b": "answer_string (trained G0)",
+        "metric": "within",
+        "diff": 0.02587289880242205,
+        "ci": [
+         -0.02752420194291899,
+         0.07741476049370584
+        ],
+        "p": 0.342
+       }
+      },
+      "best_baseline": "answer_string (trained G0)"
+     },
+     "eval_G1": {
+      "n_answers": 10691,
+      "accuracy": 0.3940697783182116,
+      "n_questions": 607,
+      "n_questions_within": 259,
+      "cols": {
+       "probe L14 (trained G1)": {
+        "pooled": 0.7830724443600561,
+        "pooled_ci": [
+         0.7466091490992409,
+         0.8180095798544641
+        ],
+        "within": 0.7018468414572158,
+        "within_ci": [
+         0.6629142168644808,
+         0.7396599651877788
+        ]
+       },
+       "mean_logprob": {
+        "pooled": 0.6698460204953763,
+        "pooled_ci": [
+         0.6371943611775003,
+         0.7012812726805161
+        ],
+        "within": 0.6214353998238616,
+        "within_ci": [
+         0.5830850416533827,
+         0.659667633838389
+        ]
+       },
+       "min_prob": {
+        "pooled": 0.6717175157356707,
+        "pooled_ci": [
+         0.6400775455148041,
+         0.703655093754672
+        ],
+        "within": 0.618993762322014,
+        "within_ci": [
+         0.5808322761176129,
+         0.6575921038789967
+        ]
+       },
+       "min_logit": {
+        "pooled": 0.6249830810073672,
+        "pooled_ci": [
+         0.5865396845291575,
+         0.6613765872060567
+        ],
+        "within": 0.5944293704107162,
+        "within_ci": [
+         0.5529093955262172,
+         0.6347217462675177
+        ]
+       },
+       "answer_string (trained G1)": {
+        "pooled": 0.6486065565301009,
+        "pooled_ci": [
+         0.6043356022194788,
+         0.6920888056596731
+        ],
+        "within": 0.5818579801099371,
+        "within_ci": [
+         0.536194810866082,
+         0.6251760954779917
+        ]
+       }
+      },
+      "differences": {
+       "probe L14 (trained G1) - mean_logprob": {
+        "a": "probe L14 (trained G1)",
+        "b": "mean_logprob",
+        "metric": "within",
+        "diff": 0.08041144163335412,
+        "ci": [
+         0.03054462068756393,
+         0.13005718048351045
+        ],
+        "p": 0.002
+       },
+       "probe L14 (trained G1) - min_prob": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_prob",
+        "metric": "within",
+        "diff": 0.08285307913520179,
+        "ci": [
+         0.03311586854105906,
+         0.13318433868176233
+        ],
+        "p": 0.001
+       },
+       "probe L14 (trained G1) - min_logit": {
+        "a": "probe L14 (trained G1)",
+        "b": "min_logit",
+        "metric": "within",
+        "diff": 0.10741747104649957,
+        "ci": [
+         0.055160877661329266,
+         0.16269626950836022
+        ],
+        "p": 0.0
+       },
+       "probe L14 (trained G1) - answer_string (trained G1)": {
+        "a": "probe L14 (trained G1)",
+        "b": "answer_string (trained G1)",
+        "metric": "within",
+        "diff": 0.11998886134727871,
+        "ci": [
+         0.06358332873567611,
+         0.17731526190844316
+        ],
+        "p": 0.001
+       }
+      },
+      "best_baseline": "mean_logprob"
+     }
+    }
+   }
+  }
+ }
+}

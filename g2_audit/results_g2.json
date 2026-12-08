@@ -1,0 +1,969 @@
+{
+ "label": "post-hoc exploratory grading-sensitivity analysis (amendment 7); no grading is taken as the truth",
+ "gradings": {
+  "G0": "gold string is a substring of the whole answer (original code)",
+  "G1": "corrected grading used so far: gold-blind extraction string, else last number; greedy/train: whole answer, sampled: first line",
+  "G2": "grade_g2.py: whole answer, final-answer statement located by fixed text rules without the gold"
+ },
+ "sets": {
+  "greedy_test": {
+   "answers": 650,
+   "cut_at_token_limit": 0.12307692307692308,
+   "G0": {
+    "correct": 353,
+    "wrong": 297,
+    "undetermined": 0,
+    "accuracy_among_determined": 0.5430769230769231,
+    "accuracy_undetermined_not_counted_as_correct": 0.5430769230769231
+   },
+   "G1": {
+    "correct": 250,
+    "wrong": 400,
+    "undetermined": 0,
+    "accuracy_among_determined": 0.38461538461538464,
+    "accuracy_undetermined_not_counted_as_correct": 0.38461538461538464
+   },
+   "G2": {
+    "correct": 243,
+    "wrong": 342,
+    "undetermined": 65,
+    "accuracy_among_determined": 0.4153846153846154,
+    "accuracy_undetermined_not_counted_as_correct": 0.37384615384615383
+   },
+   "cross": {
+    "G0=0 | G1=0 | G2=0": 248,
+    "G0=0 | G1=0 | G2=undetermined": 40,
+    "G0=0 | G1=1 | G2=1": 9,
+    "G0=1 | G1=0 | G2=0": 83,
+    "G0=1 | G1=0 | G2=1": 8,
+    "G0=1 | G1=0 | G2=undetermined": 21,
+    "G0=1 | G1=1 | G2=0": 11,
+    "G0=1 | G1=1 | G2=1": 226,
+    "G0=1 | G1=1 | G2=undetermined": 4
+   },
+   "agree_G0_G1": {
+    "n_both_determined": 650,
+    "agreement": 0.8138461538461539,
+    "a1_b0": 112,
+    "a0_b1": 9
+   },
+   "agree_G0_G2": {
+    "n_both_determined": 585,
+    "agreement": 0.8239316239316239,
+    "a1_b0": 94,
+    "a0_b1": 9
+   },
+   "agree_G1_G2": {
+    "n_both_determined": 585,
+    "agreement": 0.9675213675213675,
+    "a1_b0": 11,
+    "a0_b1": 8
+   },
+   "g2_rule": {
+    "high | last statement with a number | cut=0": 495,
+    "none | cut_no_conclusion | cut=1": 65,
+    "high | answer marker | cut=0": 29,
+    "medium | last statement with a number | cut=0": 23,
+    "low | last statement with a number | cut=0": 15,
+    "medium | cut answer, conclusion statement present | cut=1": 10,
+    "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 8,
+    "medium | answer stated first, then explanation (answer cut later) | cut=1": 5
+   },
+   "g2_confidence": {
+    "high": 524,
+    "none": 65,
+    "medium": 46,
+    "low": 15
+   },
+   "g1_source": {
+    "last_number": 155,
+    "exact_u": 495
+   }
+  },
+  "train_greedy": {
+   "answers": 1950,
+   "cut_at_token_limit": 0.12307692307692308,
+   "G0": {
+    "correct": 1006,
+    "wrong": 944,
+    "undetermined": 0,
+    "accuracy_among_determined": 0.5158974358974359,
+    "accuracy_undetermined_not_counted_as_correct": 0.5158974358974359
+   },
+   "G1": {
+    "correct": 736,
+    "wrong": 1203,
+    "undetermined": 11,
+    "accuracy_among_determined": 0.37957710159876223,
+    "accuracy_undetermined_not_counted_as_correct": 0.37743589743589745
+   },
+   "G2": {
+    "correct": 722,
+    "wrong": 1011,
+    "undetermined": 217,
+    "accuracy_among_determined": 0.4166185804962493,
+    "accuracy_undetermined_not_counted_as_correct": 0.37025641025641026
+   },
+   "cross": {
+    "G0=0 | G1=0 | G2=0": 768,
+    "G0=0 | G1=0 | G2=1": 1,
+    "G0=0 | G1=0 | G2=undetermined": 151,
+    "G0=0 | G1=1 | G2=1": 11,
+    "G0=0 | G1=1 | G2=undetermined": 2,
+    "G0=0 | G1=undetermined | G2=undetermined": 11,
+    "G0=1 | G1=0 | G2=0": 222,
+    "G0=1 | G1=0 | G2=1": 23,
+    "G0=1 | G1=0 | G2=undetermined": 38,
+    "G0=1 | G1=1 | G2=0": 21,
+    "G0=1 | G1=1 | G2=1": 687,
+    "G0=1 | G1=1 | G2=undetermined": 15
+   },
+   "agree_G0_G1": {
+    "n_both_determined": 1939,
+    "agreement": 0.8473439917483239,
+    "a1_b0": 283,
+    "a0_b1": 13
+   },
+   "agree_G0_G2": {
+    "n_both_determined": 1733,
+    "agreement": 0.8528563185227929,
+    "a1_b0": 243,
+    "a0_b1": 12
+   },
+   "agree_G1_G2": {
+    "n_both_determined": 1733,
+    "agreement": 0.9740334679746105,
+    "a1_b0": 21,
+    "a0_b1": 24
+   },
+   "g2_rule": {
+    "high | last statement with a number | cut=0": 1477,
+    "none | cut_no_conclusion | cut=1": 206,
+    "medium | last statement with a number | cut=0": 93,
+    "high | answer marker | cut=0": 70,
+    "low | last statement with a number | cut=0": 36,
+    "medium | cut answer, conclusion statement present | cut=1": 21,
+    "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 21,
+    "none | no_number | cut=0": 11,
+    "medium | answer stated first, then explanation (answer cut later) | cut=1": 9,
+    "high | answer marker | cut=1": 4,
+    "low | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 2
+   },
+   "g2_confidence": {
+    "low": 38,
+    "high": 1551,
+    "none": 217,
+    "medium": 144
+   },
+   "g1_source": {
+    "exact_u": 1496,
+    "last_number": 443,
+    "none": 11
+   }
+  },
+  "s1": {
+   "answers": 19500,
+   "cut_at_token_limit": 0.4147692307692308,
+   "G0": {
+    "correct": 8573,
+    "wrong": 10927,
+    "undetermined": 0,
+    "accuracy_among_determined": 0.43964102564102564,
+    "accuracy_undetermined_not_counted_as_correct": 0.43964102564102564
+   },
+   "G1": {
+    "correct": 4875,
+    "wrong": 11124,
+    "undetermined": 3501,
+    "accuracy_among_determined": 0.30470654415900994,
+    "accuracy_undetermined_not_counted_as_correct": 0.25
+   },
+   "G2": {
+    "correct": 5167,
+    "wrong": 7120,
+    "undetermined": 7213,
+    "accuracy_among_determined": 0.4205257589322048,
+    "accuracy_undetermined_not_counted_as_correct": 0.26497435897435895
+   },
+   "cross": {
+    "G0=0 | G1=0 | G2=0": 5233,
+    "G0=0 | G1=0 | G2=1": 14,
+    "G0=0 | G1=0 | G2=undetermined": 2957,
+    "G0=0 | G1=1 | G2=0": 6,
+    "G0=0 | G1=1 | G2=1": 103,
+    "G0=0 | G1=1 | G2=undetermined": 5,
+    "G0=0 | G1=undetermined | G2=0": 147,
+    "G0=0 | G1=undetermined | G2=1": 6,
+    "G0=0 | G1=undetermined | G2=undetermined": 2456,
+    "G0=1 | G1=0 | G2=0": 1458,
+    "G0=1 | G1=0 | G2=1": 545,
+    "G0=1 | G1=0 | G2=undetermined": 917,
+    "G0=1 | G1=1 | G2=0": 264,
+    "G0=1 | G1=1 | G2=1": 4257,
+    "G0=1 | G1=1 | G2=undetermined": 240,
+    "G0=1 | G1=undetermined | G2=0": 12,
+    "G0=1 | G1=undetermined | G2=1": 242,
+    "G0=1 | G1=undetermined | G2=undetermined": 638
+   },
+   "agree_G0_G1": {
+    "n_both_determined": 15999,
+    "agreement": 0.810363147696731,
+    "a1_b0": 2920,
+    "a0_b1": 114
+   },
+   "agree_G0_G2": {
+    "n_both_determined": 12287,
+    "agreement": 0.8488646536990315,
+    "a1_b0": 1734,
+    "a0_b1": 123
+   },
+   "agree_G1_G2": {
+    "n_both_determined": 11880,
+    "agreement": 0.9302188552188552,
+    "a1_b0": 270,
+    "a0_b1": 559
+   },
+   "g2_rule": {
+    "high | last statement with a number | cut=0": 9741,
+    "none | cut_no_conclusion | cut=1": 7196,
+    "medium | last statement with a number | cut=0": 658,
+    "medium | cut answer, conclusion statement present | cut=1": 501,
+    "high | answer marker | cut=0": 430,
+    "low | last statement with a number | cut=0": 385,
+    "medium | answer stated first, then explanation (answer cut later) | cut=1": 319,
+    "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 164,
+    "high | answer marker | cut=1": 72,
+    "none | no_number | cut=0": 17,
+    "low | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 17
+   },
+   "g2_confidence": {
+    "high": 10243,
+    "medium": 1642,
+    "low": 402,
+    "none": 7213
+   },
+   "g1_source": {
+    "exact_u": 10290,
+    "last_number": 5709,
+    "none": 3501
+   }
+  },
+  "s2": {
+   "answers": 19500,
+   "cut_at_token_limit": 0.41117948717948716,
+   "G0": {
+    "correct": 8556,
+    "wrong": 10944,
+    "undetermined": 0,
+    "accuracy_among_determined": 0.43876923076923074,
+    "accuracy_undetermined_not_counted_as_correct": 0.43876923076923074
+   },
+   "G1": {
+    "correct": 4856,
+    "wrong": 11092,
+    "undetermined": 3552,
+    "accuracy_among_determined": 0.30448959117130675,
+    "accuracy_undetermined_not_counted_as_correct": 0.24902564102564104
+   },
+   "G2": {
+    "correct": 5145,
+    "wrong": 7223,
+    "undetermined": 7132,
+    "accuracy_among_determined": 0.4159928848641656,
+    "accuracy_undetermined_not_counted_as_correct": 0.26384615384615384
+   },
+   "cross": {
+    "G0=0 | G1=0 | G2=0": 5284,
+    "G0=0 | G1=0 | G2=1": 10,
+    "G0=0 | G1=0 | G2=undetermined": 2924,
+    "G0=0 | G1=1 | G2=0": 8,
+    "G0=0 | G1=1 | G2=1": 97,
+    "G0=0 | G1=1 | G2=undetermined": 9,
+    "G0=0 | G1=undetermined | G2=0": 179,
+    "G0=0 | G1=undetermined | G2=1": 6,
+    "G0=0 | G1=undetermined | G2=undetermined": 2427,
+    "G0=1 | G1=0 | G2=0": 1474,
+    "G0=1 | G1=0 | G2=1": 518,
+    "G0=1 | G1=0 | G2=undetermined": 882,
+    "G0=1 | G1=1 | G2=0": 263,
+    "G0=1 | G1=1 | G2=1": 4268,
+    "G0=1 | G1=1 | G2=undetermined": 211,
+    "G0=1 | G1=undetermined | G2=0": 15,
+    "G0=1 | G1=undetermined | G2=1": 246,
+    "G0=1 | G1=undetermined | G2=undetermined": 679
+   },
+   "agree_G0_G1": {
+    "n_both_determined": 15948,
+    "agreement": 0.8126410835214447,
+    "a1_b0": 2874,
+    "a0_b1": 114
+   },
+   "agree_G0_G2": {
+    "n_both_determined": 12368,
+    "agreement": 0.8492076326002588,
+    "a1_b0": 1752,
+    "a0_b1": 113
+   },
+   "agree_G1_G2": {
+    "n_both_determined": 11922,
+    "agreement": 0.9329810434490857,
+    "a1_b0": 271,
+    "a0_b1": 528
+   },
+   "g2_rule": {
+    "high | last statement with a number | cut=0": 9783,
+    "none | cut_no_conclusion | cut=1": 7118,
+    "medium | last statement with a number | cut=0": 687,
+    "medium | cut answer, conclusion statement present | cut=1": 509,
+    "low | last statement with a number | cut=0": 405,
+    "high | answer marker | cut=0": 401,
+    "medium | answer stated first, then explanation (answer cut later) | cut=1": 329,
+    "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 172,
+    "high | answer marker | cut=1": 62,
+    "low | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 20,
+    "none | no_number | cut=0": 14
+   },
+   "g2_confidence": {
+    "none": 7132,
+    "high": 10246,
+    "medium": 1697,
+    "low": 425
+   },
+   "g1_source": {
+    "none": 3552,
+    "last_number": 5563,
+    "exact_u": 10385
+   }
+  },
+  "tok512": {
+   "answers": 3000,
+   "cut_at_token_limit": 0.0036666666666666666,
+   "G0": {
+    "correct": 1694,
+    "wrong": 1306,
+    "undetermined": 0,
+    "accuracy_among_determined": 0.5646666666666667,
+    "accuracy_undetermined_not_counted_as_correct": 0.5646666666666667
+   },
+   "G1": {
+    "correct": 740,
+    "wrong": 1756,
+    "undetermined": 504,
+    "accuracy_among_determined": 0.296474358974359,
+    "accuracy_undetermined_not_counted_as_correct": 0.24666666666666667
+   },
+   "G2": {
+    "correct": 1114,
+    "wrong": 1878,
+    "undetermined": 8,
+    "accuracy_among_determined": 0.37232620320855614,
+    "accuracy_undetermined_not_counted_as_correct": 0.37133333333333335
+   },
+   "cross": {
+    "G0=0 | G1=0 | G2=0": 1033,
+    "G0=0 | G1=0 | G2=1": 4,
+    "G0=0 | G1=0 | G2=undetermined": 2,
+    "G0=0 | G1=1 | G2=0": 3,
+    "G0=0 | G1=1 | G2=1": 47,
+    "G0=0 | G1=undetermined | G2=0": 216,
+    "G0=0 | G1=undetermined | G2=1": 1,
+    "G0=1 | G1=0 | G2=0": 514,
+    "G0=1 | G1=0 | G2=1": 199,
+    "G0=1 | G1=0 | G2=undetermined": 4,
+    "G0=1 | G1=1 | G2=0": 41,
+    "G0=1 | G1=1 | G2=1": 648,
+    "G0=1 | G1=1 | G2=undetermined": 1,
+    "G0=1 | G1=undetermined | G2=0": 71,
+    "G0=1 | G1=undetermined | G2=1": 215,
+    "G0=1 | G1=undetermined | G2=undetermined": 1
+   },
+   "agree_G0_G1": {
+    "n_both_determined": 2496,
+    "agreement": 0.6927083333333334,
+    "a1_b0": 717,
+    "a0_b1": 50
+   },
+   "agree_G0_G2": {
+    "n_both_determined": 2992,
+    "agreement": 0.7733957219251337,
+    "a1_b0": 626,
+    "a0_b1": 52
+   },
+   "agree_G1_G2": {
+    "n_both_determined": 2489,
+    "agreement": 0.9007633587786259,
+    "a1_b0": 44,
+    "a0_b1": 203
+   },
+   "g2_rule": {
+    "high | last statement with a number | cut=0": 2463,
+    "high | answer marker | cut=0": 240,
+    "medium | last statement with a number | cut=0": 122,
+    "low | last statement with a number | cut=0": 97,
+    "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 64,
+    "none | cut_no_conclusion | cut=1": 8,
+    "low | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 3,
+    "medium | answer stated first, then explanation (answer cut later) | cut=1": 2,
+    "high | answer marker | cut=1": 1
+   },
+   "g2_confidence": {
+    "high": 2704,
+    "medium": 188,
+    "none": 8,
+    "low": 100
+   },
+   "g1_source": {
+    "exact_u": 1665,
+    "last_number": 831,
+    "none": 504
+   }
+  }
+ },
+ "s1_713": {
+  "n": 713,
+  "role_by_rule": {
+   "cut, G2 final answer = last number": 42,
+   "cut before any conclusion: the last number is where the text stopped": 192,
+   "complete, G2 final answer = last number": 377,
+   "complete, G2 final answer is another number": 70,
+   "cut, G2 final answer is another number": 32
+  },
+  "G2": {
+   "1": 420,
+   "undetermined": 192,
+   "0": 101
+  },
+  "cut": 266,
+  "G2_by_cut": {
+   "cut=0": {
+    "1": 378,
+    "0": 69
+   },
+   "cut=1": {
+    "1": 42,
+    "undetermined": 192,
+    "0": 32
+   }
+  },
+  "g2_confidence": {
+   "medium": 84,
+   "none": 192,
+   "high": 434,
+   "low": 3
+  },
+  "review_sample": {
+   "seed": 20261208,
+   "per_stratum": 24,
+   "strata": {
+    "complete, G2 final answer = last number": {
+     "population": 377,
+     "sampled": 24,
+     "weight": 15.708333333333334
+    },
+    "complete, G2 final answer is another number": {
+     "population": 70,
+     "sampled": 24,
+     "weight": 2.9166666666666665
+    },
+    "cut before any conclusion: the last number is where the text stopped": {
+     "population": 192,
+     "sampled": 24,
+     "weight": 8.0
+    },
+    "cut, G2 final answer = last number": {
+     "population": 42,
+     "sampled": 24,
+     "weight": 1.75
+    },
+    "cut, G2 final answer is another number": {
+     "population": 32,
+     "sampled": 24,
+     "weight": 1.3333333333333333
+    }
+   },
+   "total": 120
+  }
+ },
+ "s1_strata_G0_G1_under_G2": {
+  "G0=0 G1=0": {
+   "G2=0": 5233,
+   "G2=1": 14,
+   "G2=undetermined": 2957
+  },
+  "G0=0 G1=1": {
+   "G2=1": 103,
+   "G2=0": 6,
+   "G2=undetermined": 5
+  },
+  "G0=0 G1=undetermined": {
+   "G2=undetermined": 2456,
+   "G2=0": 147,
+   "G2=1": 6
+  },
+  "G0=1 G1=0": {
+   "G2=0": 1458,
+   "G2=1": 545,
+   "G2=undetermined": 917
+  },
+  "G0=1 G1=1": {
+   "G2=1": 4257,
+   "G2=undetermined": 240,
+   "G2=0": 264
+  },
+  "G0=1 G1=undetermined": {
+   "G2=undetermined": 638,
+   "G2=1": 242,
+   "G2=0": 12
+  }
+ },
+ "tok512_review_sample": {
+  "seed": 20261208,
+  "per_stratum": 10,
+  "strata": {
+   "G0=0 G2=0": {
+    "population": 1252,
+    "sampled": 10,
+    "weight": 125.2
+   },
+   "G0=0 G2=1": {
+    "population": 52,
+    "sampled": 10,
+    "weight": 5.2
+   },
+   "G0=0 G2=undetermined": {
+    "population": 2,
+    "sampled": 2,
+    "weight": 1.0
+   },
+   "G0=1 G2=0": {
+    "population": 626,
+    "sampled": 10,
+    "weight": 62.6
+   },
+   "G0=1 G2=1": {
+    "population": 1062,
+    "sampled": 10,
+    "weight": 106.2
+   },
+   "G0=1 G2=undetermined": {
+    "population": 6,
+    "sampled": 6,
+    "weight": 1.0
+   }
+  },
+  "total": 48
+ },
+ "review_material": {
+  "items": 587,
+  "groups": {
+   "greedy_181": 181,
+   "s1_240": 240,
+   "s1_713_sample": 120,
+   "tok512_sample": 48
+  },
+  "blind_file": "g2_audit/review_blind.csv",
+  "key_file": "g2_audit/review_key.csv",
+  "blind_columns": "question, full answer, cut yes/no; the reviewer fills status, final_answer, note. No gold, no grading."
+ },
+ "token_limit": {
+  "n_questions": 100,
+  "sets": {
+   "s1_100": {
+    "answers": 3000,
+    "cut_at_token_limit": 0.419,
+    "G0": {
+     "correct": 1403,
+     "wrong": 1597,
+     "undetermined": 0,
+     "accuracy_among_determined": 0.4676666666666667,
+     "accuracy_undetermined_not_counted_as_correct": 0.4676666666666667
+    },
+    "G1": {
+     "correct": 763,
+     "wrong": 1764,
+     "undetermined": 473,
+     "accuracy_among_determined": 0.30193905817174516,
+     "accuracy_undetermined_not_counted_as_correct": 0.25433333333333336
+    },
+    "G2": {
+     "correct": 750,
+     "wrong": 1145,
+     "undetermined": 1105,
+     "accuracy_among_determined": 0.39577836411609496,
+     "accuracy_undetermined_not_counted_as_correct": 0.25
+    },
+    "cross": {
+     "G0=0 | G1=0 | G2=0": 715,
+     "G0=0 | G1=0 | G2=undetermined": 489,
+     "G0=0 | G1=1 | G2=0": 2,
+     "G0=0 | G1=1 | G2=1": 38,
+     "G0=0 | G1=undetermined | G2=0": 28,
+     "G0=0 | G1=undetermined | G2=undetermined": 325,
+     "G0=1 | G1=0 | G2=0": 366,
+     "G0=1 | G1=0 | G2=1": 54,
+     "G0=1 | G1=0 | G2=undetermined": 140,
+     "G0=1 | G1=1 | G2=0": 32,
+     "G0=1 | G1=1 | G2=1": 625,
+     "G0=1 | G1=1 | G2=undetermined": 66,
+     "G0=1 | G1=undetermined | G2=0": 2,
+     "G0=1 | G1=undetermined | G2=1": 33,
+     "G0=1 | G1=undetermined | G2=undetermined": 85
+    },
+    "agree_G0_G1": {
+     "n_both_determined": 2527,
+     "agreement": 0.7625643055005936,
+     "a1_b0": 560,
+     "a0_b1": 40
+    },
+    "agree_G0_G2": {
+     "n_both_determined": 1895,
+     "agreement": 0.7688654353562006,
+     "a1_b0": 400,
+     "a0_b1": 38
+    },
+    "agree_G1_G2": {
+     "n_both_determined": 1832,
+     "agreement": 0.9519650655021834,
+     "a1_b0": 34,
+     "a0_b1": 54
+    },
+    "g2_rule": {
+     "high | last statement with a number | cut=0": 1472,
+     "none | cut_no_conclusion | cut=1": 1103,
+     "medium | last statement with a number | cut=0": 95,
+     "medium | cut answer, conclusion statement present | cut=1": 78,
+     "high | answer marker | cut=0": 77,
+     "medium | answer stated first, then explanation (answer cut later) | cut=1": 63,
+     "low | last statement with a number | cut=0": 60,
+     "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 36,
+     "high | answer marker | cut=1": 13,
+     "none | no_number | cut=0": 2,
+     "low | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 1
+    },
+    "g2_confidence": {
+     "high": 1562,
+     "none": 1105,
+     "medium": 272,
+     "low": 61
+    },
+    "g1_source": {
+     "last_number": 921,
+     "exact_u": 1606,
+     "none": 473
+    }
+   },
+   "s2_100": {
+    "answers": 3000,
+    "cut_at_token_limit": 0.4116666666666667,
+    "G0": {
+     "correct": 1411,
+     "wrong": 1589,
+     "undetermined": 0,
+     "accuracy_among_determined": 0.4703333333333333,
+     "accuracy_undetermined_not_counted_as_correct": 0.4703333333333333
+    },
+    "G1": {
+     "correct": 742,
+     "wrong": 1779,
+     "undetermined": 479,
+     "accuracy_among_determined": 0.29432764775882586,
+     "accuracy_undetermined_not_counted_as_correct": 0.24733333333333332
+    },
+    "G2": {
+     "correct": 741,
+     "wrong": 1167,
+     "undetermined": 1092,
+     "accuracy_among_determined": 0.38836477987421386,
+     "accuracy_undetermined_not_counted_as_correct": 0.247
+    },
+    "cross": {
+     "G0=0 | G1=0 | G2=0": 721,
+     "G0=0 | G1=0 | G2=1": 2,
+     "G0=0 | G1=0 | G2=undetermined": 479,
+     "G0=0 | G1=1 | G2=0": 5,
+     "G0=0 | G1=1 | G2=1": 33,
+     "G0=0 | G1=undetermined | G2=0": 22,
+     "G0=0 | G1=undetermined | G2=undetermined": 327,
+     "G0=1 | G1=0 | G2=0": 382,
+     "G0=1 | G1=0 | G2=1": 46,
+     "G0=1 | G1=0 | G2=undetermined": 149,
+     "G0=1 | G1=1 | G2=0": 37,
+     "G0=1 | G1=1 | G2=1": 629,
+     "G0=1 | G1=1 | G2=undetermined": 38,
+     "G0=1 | G1=undetermined | G2=1": 31,
+     "G0=1 | G1=undetermined | G2=undetermined": 99
+    },
+    "agree_G0_G1": {
+     "n_both_determined": 2521,
+     "agreement": 0.7560491868306227,
+     "a1_b0": 577,
+     "a0_b1": 38
+    },
+    "agree_G0_G2": {
+     "n_both_determined": 1908,
+     "agreement": 0.7620545073375262,
+     "a1_b0": 419,
+     "a0_b1": 35
+    },
+    "agree_G1_G2": {
+     "n_both_determined": 1855,
+     "agreement": 0.9514824797843666,
+     "a1_b0": 42,
+     "a0_b1": 48
+    },
+    "g2_rule": {
+     "high | last statement with a number | cut=0": 1504,
+     "none | cut_no_conclusion | cut=1": 1091,
+     "medium | last statement with a number | cut=0": 103,
+     "medium | cut answer, conclusion statement present | cut=1": 69,
+     "low | last statement with a number | cut=0": 66,
+     "medium | answer stated first, then explanation (answer cut later) | cut=1": 64,
+     "high | answer marker | cut=0": 64,
+     "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 27,
+     "high | answer marker | cut=1": 11,
+     "none | no_number | cut=0": 1
+    },
+    "g2_confidence": {
+     "high": 1579,
+     "none": 1092,
+     "medium": 263,
+     "low": 66
+    },
+    "g1_source": {
+     "last_number": 876,
+     "none": 479,
+     "exact_u": 1645
+    }
+   },
+   "tok_512": {
+    "answers": 3000,
+    "cut_at_token_limit": 0.0036666666666666666,
+    "G0": {
+     "correct": 1694,
+     "wrong": 1306,
+     "undetermined": 0,
+     "accuracy_among_determined": 0.5646666666666667,
+     "accuracy_undetermined_not_counted_as_correct": 0.5646666666666667
+    },
+    "G1": {
+     "correct": 740,
+     "wrong": 1756,
+     "undetermined": 504,
+     "accuracy_among_determined": 0.296474358974359,
+     "accuracy_undetermined_not_counted_as_correct": 0.24666666666666667
+    },
+    "G2": {
+     "correct": 1114,
+     "wrong": 1878,
+     "undetermined": 8,
+     "accuracy_among_determined": 0.37232620320855614,
+     "accuracy_undetermined_not_counted_as_correct": 0.37133333333333335
+    },
+    "cross": {
+     "G0=0 | G1=0 | G2=0": 1033,
+     "G0=0 | G1=0 | G2=1": 4,
+     "G0=0 | G1=0 | G2=undetermined": 2,
+     "G0=0 | G1=1 | G2=0": 3,
+     "G0=0 | G1=1 | G2=1": 47,
+     "G0=0 | G1=undetermined | G2=0": 216,
+     "G0=0 | G1=undetermined | G2=1": 1,
+     "G0=1 | G1=0 | G2=0": 514,
+     "G0=1 | G1=0 | G2=1": 199,
+     "G0=1 | G1=0 | G2=undetermined": 4,
+     "G0=1 | G1=1 | G2=0": 41,
+     "G0=1 | G1=1 | G2=1": 648,
+     "G0=1 | G1=1 | G2=undetermined": 1,
+     "G0=1 | G1=undetermined | G2=0": 71,
+     "G0=1 | G1=undetermined | G2=1": 215,
+     "G0=1 | G1=undetermined | G2=undetermined": 1
+    },
+    "agree_G0_G1": {
+     "n_both_determined": 2496,
+     "agreement": 0.6927083333333334,
+     "a1_b0": 717,
+     "a0_b1": 50
+    },
+    "agree_G0_G2": {
+     "n_both_determined": 2992,
+     "agreement": 0.7733957219251337,
+     "a1_b0": 626,
+     "a0_b1": 52
+    },
+    "agree_G1_G2": {
+     "n_both_determined": 2489,
+     "agreement": 0.9007633587786259,
+     "a1_b0": 44,
+     "a0_b1": 203
+    },
+    "g2_rule": {
+     "high | last statement with a number | cut=0": 2463,
+     "high | answer marker | cut=0": 240,
+     "medium | last statement with a number | cut=0": 122,
+     "low | last statement with a number | cut=0": 97,
+     "medium | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 64,
+     "none | cut_no_conclusion | cut=1": 8,
+     "low | an earlier statement (later ones only repeat numbers given in the question) | cut=0": 3,
+     "medium | answer stated first, then explanation (answer cut later) | cut=1": 2,
+     "high | answer marker | cut=1": 1
+    },
+    "g2_confidence": {
+     "high": 2704,
+     "medium": 188,
+     "none": 8,
+     "low": 100
+    },
+    "g1_source": {
+     "exact_u": 1665,
+     "last_number": 831,
+     "none": 504
+    }
+   }
+  },
+  "paired_over_questions": {
+   "G0 correct (share of all answers)": {
+    "tok_minus_s1": {
+     "diff": 0.09699999999999999,
+     "ci": [
+      0.06,
+      0.13499999999999998
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": 0.002666666666666663,
+     "ci": [
+      -0.013000000000000005,
+      0.018999999999999996
+     ]
+    }
+   },
+   "G0 undetermined": {
+    "tok_minus_s1": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "G0 accuracy among determined answers (100 questions with determined answers in all three sets)": {
+    "tok_minus_s1": {
+     "diff": 0.09699999999999999,
+     "ci": [
+      0.06399166666666666,
+      0.13399999999999998
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": 0.002666666666666663,
+     "ci": [
+      -0.01266666666666667,
+      0.017999999999999995
+     ]
+    }
+   },
+   "G1 correct (share of all answers)": {
+    "tok_minus_s1": {
+     "diff": -0.00766666666666667,
+     "ci": [
+      -0.021000000000000005,
+      0.006333333333333331
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": -0.007000000000000001,
+     "ci": [
+      -0.02166666666666667,
+      0.008333333333333331
+     ]
+    }
+   },
+   "G1 undetermined": {
+    "tok_minus_s1": {
+     "diff": 0.010333333333333332,
+     "ci": [
+      -0.0036750000000000042,
+      0.02566666666666666
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": 0.001999999999999998,
+     "ci": [
+      -0.010666666666666668,
+      0.014999999999999998
+     ]
+    }
+   },
+   "G1 accuracy among determined answers (98 questions with determined answers in all three sets)": {
+    "tok_minus_s1": {
+     "diff": -0.004648294840198084,
+     "ci": [
+      -0.01987887587435749,
+      0.010413651883003805
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": -0.007552310485470651,
+     "ci": [
+      -0.024927583791800993,
+      0.008188631013712434
+     ]
+    }
+   },
+   "G2 correct (share of all answers)": {
+    "tok_minus_s1": {
+     "diff": 0.12133333333333333,
+     "ci": [
+      0.08533333333333333,
+      0.158
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": -0.0029999999999999988,
+     "ci": [
+      -0.01666666666666666,
+      0.011666666666666667
+     ]
+    }
+   },
+   "G2 undetermined": {
+    "tok_minus_s1": {
+     "diff": -0.36566666666666664,
+     "ci": [
+      -0.43799999999999994,
+      -0.2919916666666667
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": -0.004333333333333336,
+     "ci": [
+      -0.01900833333333334,
+      0.009999999999999997
+     ]
+    }
+   },
+   "G2 accuracy among determined answers (88 questions with determined answers in all three sets)": {
+    "tok_minus_s1": {
+     "diff": 0.052784160103939645,
+     "ci": [
+      0.021193026261357904,
+      0.0874301325924144
+     ]
+    },
+    "s2_minus_s1": {
+     "diff": 0.007958440009250771,
+     "ci": [
+      -0.01831828711156528,
+      0.03626997413337335
+     ]
+    }
+   }
+  }
+ }
+}

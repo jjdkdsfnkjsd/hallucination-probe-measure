@@ -1,0 +1,182 @@
+﻿row_id,set,qid,sample,original_label,corrected_label,undetermined,extracted_final_answer,value_used_by_corrected_label,kind
+0,greedy_test,563,0,0,0,0,25 candies left to be shared with others,25.0,
+1,greedy_test,127,0,1,0,0,Nine cups,9.0,"gold appears as a number, final answer differs"
+2,greedy_test,258,0,1,0,0,Emily can make 24 necklaces,24.0,gold matched only inside another number or string
+3,greedy_test,558,0,0,0,0,The frog jumped 51 inches,51.0,
+4,greedy_test,532,0,1,0,0,11 shirts,11.0,"gold appears as a number, final answer differs"
+5,greedy_test,632,0,1,1,0,14 jellybeans,14.0,
+6,greedy_test,109,0,1,0,0,Approximately 2829 hours,2829.0,gold matched only inside another number or string
+7,greedy_test,513,0,0,0,0,1120 kg,1120.0,
+8,greedy_test,185,0,1,0,0,Each person ate 8 crackers,32.0,"gold appears as a number, final answer differs"
+9,greedy_test,555,0,1,0,0,$4 per action figure,4.0,"gold appears as a number, final answer differs"
+10,greedy_test,210,0,1,0,0,The bus driver traveled 108 kilometers,5.0,"gold appears as a number, final answer differs"
+11,greedy_test,402,0,1,0,0,2 weeks,2.0,"gold appears as a number, final answer differs"
+12,greedy_test,501,0,1,1,0,Each of the next ten winners will receive $160,160.0,
+13,greedy_test,103,0,1,0,0,90 dollars,90.0,gold matched only inside another number or string
+14,greedy_test,497,0,1,0,0,Hasan needed to remove approximately 9 plates,0.06,gold matched only inside another number or string
+15,greedy_test,181,0,1,0,0,20 weeks,20.0,gold matched only inside another number or string
+16,greedy_test,516,0,1,0,0,$20 million,20.0,"gold appears as a number, final answer differs"
+17,greedy_test,250,0,1,0,0,She needs to add 3 more cups of sugar than salt,7.0,gold matched only inside another number or string
+18,greedy_test,245,0,0,0,0,11 salty cookies,11.0,
+19,greedy_test,190,0,1,0,0,3.25 minutes,3.25,"gold appears as a number, final answer differs"
+20,greedy_test,451,0,1,0,0,75 students,75.0,"gold appears as a number, final answer differs"
+21,greedy_test,302,0,1,1,0,$18,18.0,
+22,greedy_test,584,0,1,1,0,64 lives,64.0,
+23,greedy_test,624,0,1,0,0,"Close to 0.3, approximately 3 with a bias towards lower numbers",0.364,"gold appears as a number, final answer differs"
+24,greedy_test,358,0,1,1,0,Each basket has 2 green peaches,2.0,
+25,greedy_test,275,0,1,0,0,11 more bottle caps than wrappers,11.0,gold matched only inside another number or string
+26,greedy_test,247,0,1,1,0,Jackie has 2 apples more,2.0,
+27,greedy_test,503,0,1,0,0,13 5-inch subs,5.0,"gold appears as a number, final answer differs"
+28,greedy_test,374,0,1,0,0,"10 chefs, 13 waiters, 23 staff members",13.0,"gold appears as a number, final answer differs"
+29,greedy_test,178,0,0,1,0,16.67 miles,16.67,equal value in another format
+30,greedy_test,380,0,1,0,0,17 green balls,17.0,gold matched only inside another number or string
+31,greedy_test,313,0,1,0,0,gave him $70,100.0,gold matched only inside another number or string
+32,greedy_test,207,0,1,1,0,"10 pages of reading, 6 pages of biology, 16 pages in total",16.0,
+33,greedy_test,331,0,1,0,0,Six,6.0,"gold appears as a number, final answer differs"
+34,greedy_test,371,0,1,0,0,8 rows,8.0,"gold appears as a number, final answer differs"
+35,greedy_test,80,0,1,1,0,They sold 127 shirts during the Texas tech game,127.0,
+36,greedy_test,175,0,1,0,0,Each person would get 4 chicken wings,4.0,"gold appears as a number, final answer differs"
+37,greedy_test,205,0,0,1,0,"$48,000",48000.0,equal value in another format
+38,greedy_test,95,0,1,0,0,skill position players served with the remaining water: 126 ounces / 6 ounces = 21 players,6.0,gold matched only inside another number or string
+39,greedy_test,483,0,1,0,0,15 hours per day,15.0,gold matched only inside another number or string
+40,greedy_test,480,0,1,0,0,30 gold bars,30.0,"gold appears as a number, final answer differs"
+41,greedy_test,168,0,0,0,0,A = 2.5C,2.5,
+42,greedy_test,224,0,1,0,0,Cooper is 10 years old,10.0,"gold appears as a number, final answer differs"
+43,greedy_test,38,0,1,0,0,The chef used 11 apples,11.0,gold matched only inside another number or string
+44,greedy_test,282,0,1,1,0,14 pages,14.0,
+45,greedy_test,421,0,1,0,0,They earned 3 points,3.0,"gold appears as a number, final answer differs"
+46,greedy_test,233,0,1,1,0,$72,72.0,
+47,greedy_test,227,0,1,0,0,25.60€,25.6,gold matched only inside another number or string
+48,greedy_test,88,0,0,0,0,12 customers,12.0,
+49,greedy_test,438,0,0,0,0,180 students,180.0,
+50,greedy_test,407,0,1,1,0,59 cupcakes,59.0,
+51,greedy_test,355,0,1,1,0,The fourth group had 4 students,4.0,
+52,greedy_test,550,0,1,0,0,Approximately 20 hours,20.0,gold matched only inside another number or string
+53,greedy_test,581,0,1,0,0,$7.50 per quart,7.5,"gold appears as a number, final answer differs"
+54,greedy_test,251,0,0,1,0,"$1,075",1075.0,equal value in another format
+55,greedy_test,352,0,1,1,0,Catriona has 44 fish in her aquarium,44.0,
+56,greedy_test,183,0,1,0,0,5 points,5.0,gold matched only inside another number or string
+57,greedy_test,110,0,1,0,0,11 gray cats,11.0,gold matched only inside another number or string
+58,greedy_test,372,0,0,0,0,32 plants with flowers,32.0,
+59,greedy_test,325,0,1,0,0,1015 yards,1015.0,gold matched only inside another number or string
+60,greedy_test,138,0,1,0,0,"10,000 / 200 = 50 hours",10000.0,"gold appears as a number, final answer differs"
+61,greedy_test,128,0,1,0,0,He shoveled 2 driveways,2.0,"gold appears as a number, final answer differs"
+62,greedy_test,376,0,1,1,0,$11,11.0,
+63,greedy_test,417,0,1,0,0,Each person ate 16 crackers,16.0,"gold appears as a number, final answer differs"
+64,greedy_test,58,0,1,0,0,Mary needs to add 5 more cups of flour,5.0,gold matched only inside another number or string
+65,greedy_test,494,0,1,0,0,Each chip bag cost $6,6.0,"gold appears as a number, final answer differs"
+66,greedy_test,587,0,0,0,0,"$650,000 per year",650000.0,
+67,greedy_test,203,0,1,0,0,$1 dollar remains after buying the video game,35.0,gold matched only inside another number or string
+68,greedy_test,416,0,1,0,0,NO ANSWER,11.5,"gold appears as a number, final answer differs"
+69,greedy_test,572,0,1,0,0,Each piece of pizza cost $20,20.0,"gold appears as a number, final answer differs"
+70,greedy_test,145,0,1,1,0,$1.5 per bottle of energy drink,2.0,
+71,greedy_test,71,0,1,0,0,197 students suggested bacon,197.0,"gold appears as a number, final answer differs"
+72,greedy_test,291,0,1,0,0,1.5 hours,1.5,gold matched only inside another number or string
+73,greedy_test,197,0,1,0,0,NO ANSWER,-30.0,"gold appears as a number, final answer differs"
+74,greedy_test,318,0,1,1,0,2 miles,2.0,
+75,greedy_test,28,0,1,0,0,1105 students are going on the trip,1113.0,gold matched only inside another number or string
+76,greedy_test,459,0,1,0,0,10 cages,10.0,"gold appears as a number, final answer differs"
+77,greedy_test,316,0,1,0,0,NO ANSWER,98.0,gold matched only inside another number or string
+78,greedy_test,193,0,1,0,0,He needs to sell 200 ice cream cones,5.0,"gold appears as a number, final answer differs"
+79,greedy_test,83,0,1,0,0,11 laps,11.0,"gold appears as a number, final answer differs"
+80,greedy_test,51,0,1,0,0,balls each of the other 2 students removed by calculating the remaining balls in one basket and then dividing it by 2:,5.0,gold matched only inside another number or string
+81,greedy_test,509,0,1,1,0,$200,200.0,
+82,greedy_test,607,0,1,0,0,160 containers of oil,1600.0,gold matched only inside another number or string
+83,greedy_test,154,0,1,1,0,15 pages per day,15.0,
+84,greedy_test,310,0,0,1,0,"1,454 feet",1454.0,equal value in another format
+85,greedy_test,621,0,1,1,0,30 minutes,30.0,
+86,greedy_test,508,0,0,0,0,36 horses,36.0,
+87,greedy_test,485,0,1,0,0,They could make 16 pies,16.0,"gold appears as a number, final answer differs"
+88,greedy_test,101,0,0,0,0,The store will have 21 oranges,21.0,
+89,greedy_test,379,0,1,0,0,7 new boxes,7.0,gold matched only inside another number or string
+90,greedy_test,64,0,1,0,0,3 groups,3.0,"gold appears as a number, final answer differs"
+91,greedy_test,534,0,1,0,0,40 problems,40.0,"gold appears as a number, final answer differs"
+92,greedy_test,75,0,0,0,0,52 pieces of candy,52.0,
+93,greedy_test,370,0,1,1,0,They made $152 from selling jerseys,152.0,
+94,greedy_test,579,0,1,0,0,Each person bid on the desk approximately 11 times,11.0,"gold appears as a number, final answer differs"
+95,greedy_test,270,0,1,0,0,6 points,6.0,"gold appears as a number, final answer differs"
+96,greedy_test,295,0,1,1,0,$40,40.0,
+97,greedy_test,343,0,0,1,0,"14,400 pieces of mail",14400.0,equal value in another format
+98,greedy_test,334,0,1,0,0,9 piles,9.0,"gold appears as a number, final answer differs"
+99,greedy_test,640,0,0,1,0,"The average number in Bucyrus, Ohio was -6.67 degrees Fahrenheit",-6.67,equal value in another format
+100,greedy_test,273,0,1,1,0,9 slices,9.0,
+101,greedy_test,272,0,0,0,0,$42,42.0,
+102,greedy_test,531,0,0,0,0,$1080,1080.0,
+103,greedy_test,457,0,1,0,0,Paige will have 50 cat stickers left,16.67,"gold appears as a number, final answer differs"
+104,greedy_test,255,0,1,0,0,They used 6 cages,6.0,"gold appears as a number, final answer differs"
+105,greedy_test,418,0,1,0,0,79 crunches,79.0,"gold appears as a number, final answer differs"
+106,greedy_test,646,0,0,0,0,16.5 hours,16.5,
+107,greedy_test,89,0,1,0,0,"Tom, 10",10.0,"gold appears as a number, final answer differs"
+108,greedy_test,194,0,0,0,0,51.5 inches,51.5,
+109,greedy_test,36,0,1,0,0,9 or 10 folders,10.0,"gold appears as a number, final answer differs"
+110,greedy_test,649,0,1,0,0,They'll need at least 4 full days,4.0,gold matched only inside another number or string
+111,greedy_test,199,0,1,1,0,Each bag has 8 pieces of candy,8.0,
+112,greedy_test,576,0,1,0,0,Marcel bought 6 potatoes,6.0,"gold appears as a number, final answer differs"
+113,greedy_test,142,0,1,0,0,36 minutes,36.0,gold matched only inside another number or string
+114,greedy_test,204,0,0,0,0,Remaining gnomes = 80 - 32 = 48,32.0,
+115,greedy_test,323,0,0,1,0,"$18,300",18300.0,equal value in another format
+116,greedy_test,368,0,1,0,0,The dog's weight is 21 pounds,21.0,"gold appears as a number, final answer differs"
+117,greedy_test,29,0,1,1,0,27 slices,27.0,
+118,greedy_test,112,0,1,0,0,The answer is 280 credits,280.0,"gold appears as a number, final answer differs"
+119,greedy_test,635,0,1,0,0,3 miles,3.0,gold matched only inside another number or string
+120,greedy_test,123,0,0,1,0,"$134,400",134400.0,equal value in another format
+121,greedy_test,375,0,1,0,0,4 seats,4.0,"gold appears as a number, final answer differs"
+122,greedy_test,565,0,1,0,0,James paid $3.20,3.2,gold matched only inside another number or string
+123,greedy_test,262,0,1,0,0,The speed of the train is 60 km/h. The speed of the bus is 120 km/h,4.0,"gold appears as a number, final answer differs"
+124,greedy_test,448,0,0,0,0,Nate will be 16,16.0,
+125,greedy_test,389,0,1,1,0,≈20 aquariums,20.0,
+126,greedy_test,423,0,1,0,0,"80, 82, 84",84.0,"gold appears as a number, final answer differs"
+127,greedy_test,396,0,1,0,0,His father planted 1000 seedlings,1000.0,"gold appears as a number, final answer differs"
+128,greedy_test,153,0,1,0,0,His dad's strawberries weighed 14 pounds,14.0,"gold appears as a number, final answer differs"
+129,greedy_test,73,0,1,0,0,"50 cars on Monday, 150 cars on Wednesday and Thursday, 250 cars on Friday, Saturday, and Sunday, totaling 450 cars in a week",250.0,"gold appears as a number, final answer differs"
+130,greedy_test,43,0,0,0,0,Zane picked up 70 pounds of garbage,70.0,
+131,greedy_test,239,0,1,0,0,3 $10 bills,3.0,"gold appears as a number, final answer differs"
+132,greedy_test,385,0,1,0,0,He did not wash 3 shirts,3.0,"gold appears as a number, final answer differs"
+133,greedy_test,383,0,1,0,0,NO ANSWER,3.0,gold matched only inside another number or string
+134,greedy_test,319,0,1,0,0,6 more problems,6.0,"gold appears as a number, final answer differs"
+135,greedy_test,469,0,1,0,0,16 pounds,16.0,gold matched only inside another number or string
+136,greedy_test,92,0,1,1,0,19 pictures,19.0,
+137,greedy_test,200,0,0,0,0,67 more erasers,67.0,
+138,greedy_test,314,0,1,0,0,Rob has 385 baseball cards,385.0,"gold appears as a number, final answer differs"
+139,greedy_test,606,0,1,0,0,6 boxes,6.0,"gold appears as a number, final answer differs"
+140,greedy_test,287,0,1,0,0,Six folders,6.0,"gold appears as a number, final answer differs"
+141,greedy_test,628,0,1,0,0,1200,1200.0,"gold appears as a number, final answer differs"
+142,greedy_test,209,0,1,0,0,72 loads,72.0,gold matched only inside another number or string
+143,greedy_test,492,0,0,1,0,"1,201,565 kids",1201565.0,equal value in another format
+144,greedy_test,55,0,1,0,0,"30,000 gems",30000.0,gold matched only inside another number or string
+145,greedy_test,562,0,1,0,0,three Burmese pythons,50.0,gold matched only inside another number or string
+146,greedy_test,336,0,1,0,0,12 minutes,12.0,"gold appears as a number, final answer differs"
+147,greedy_test,477,0,1,0,0,The flight took 19 hours,5.0,"gold appears as a number, final answer differs"
+148,greedy_test,594,0,1,0,0,47 bottles,30.0,"gold appears as a number, final answer differs"
+149,greedy_test,484,0,0,0,0,11 objects,11.0,
+150,greedy_test,328,0,0,0,0,35 students,35.0,
+151,greedy_test,281,0,1,0,0,Angie bought 24 pretzels,24.0,"gold appears as a number, final answer differs"
+152,greedy_test,114,0,1,0,0,The question has an error and cannot be answered as stated,-3.0,"gold appears as a number, final answer differs"
+153,greedy_test,99,0,1,0,0,Two albums had 3 pictures each,27.0,"gold appears as a number, final answer differs"
+154,greedy_test,62,0,0,0,0,$16,16.0,
+155,greedy_test,415,0,1,0,0,Keanu needs to refill his motorcycle 4 times for a round trip,4.0,gold matched only inside another number or string
+156,greedy_test,349,0,1,0,0,1:00,20.0,"gold appears as a number, final answer differs"
+157,greedy_test,106,0,1,1,0,40 sneezes,40.0,
+158,greedy_test,426,0,1,0,0,The notebooks last for 100 days,100.0,gold matched only inside another number or string
+159,greedy_test,564,0,1,0,0,$6.25,6.25,"gold appears as a number, final answer differs"
+160,greedy_test,0,0,1,0,0,The temperature decreases by approximately 63 degrees,63.0,"gold appears as a number, final answer differs"
+161,greedy_test,337,0,0,0,0,$554,554.0,
+162,greedy_test,529,0,1,0,0,"10 singers joined in the second verse, so 20 singers were present but not singing in the second verse. Therefore, the whole choir of 30 singers was present and sang in the final third verse",30.0,"gold appears as a number, final answer differs"
+163,greedy_test,539,0,1,1,0,33 dollars per day,33.0,
+164,greedy_test,116,0,1,0,0,21 turtles,21.0,"gold appears as a number, final answer differs"
+165,greedy_test,158,0,1,1,0,105,105.0,
+166,greedy_test,12,0,1,1,0,38 kids,38.0,
+167,greedy_test,191,0,1,0,0,$32,32.0,gold matched only inside another number or string
+168,greedy_test,360,0,1,0,0,36 minutes,36.0,"gold appears as a number, final answer differs"
+169,greedy_test,155,0,0,0,0,11 trips,11.0,
+170,greedy_test,22,0,1,0,0,13 people,13.0,"gold appears as a number, final answer differs"
+171,greedy_test,4,0,0,0,0,the third day = 10% * 1000 + 20% * 900 + 30% * 720,1000.0,
+172,greedy_test,171,0,1,0,0,They used 7 cages,7.0,"gold appears as a number, final answer differs"
+173,greedy_test,252,0,0,0,0,"Philip has 26,318 bananas",26318.0,
+174,greedy_test,585,0,1,1,0,1 email,1.0,
+175,greedy_test,187,0,1,0,0,$3000 per month,3000.0,"gold appears as a number, final answer differs"
+176,greedy_test,386,0,0,0,0,"14,038 km",14038.0,
+177,greedy_test,604,0,1,0,0,They could make 11 pies,11.0,"gold appears as a number, final answer differs"
+178,greedy_test,623,0,1,0,0,$7.50,7.5,gold matched only inside another number or string
+179,greedy_test,68,0,0,0,0,98 sonnets,98.0,
+180,greedy_test,548,0,1,0,0,,2.0,gold matched only inside another number or string

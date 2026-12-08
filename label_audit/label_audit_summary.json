@@ -1,0 +1,91 @@
+{
+ "seed": 20261207,
+ "note": "automatic rules and model review only; no human review has been done; undetermined is its own category and is never counted as wrong here",
+ "model_review_source": {
+  "file": "label_review_claude.csv",
+  "column": "grade",
+  "rows": 181
+ },
+ "greedy": {
+  "answers": 650,
+  "disagreements": 121,
+  "orig1_corr0": 112,
+  "orig0_corr1": 9,
+  "undetermined": 0,
+  "agreements_added_to_blind_file": 60,
+  "cut_at_max_tokens_among_disagreements": 26
+ },
+ "s1_sample": {
+  "per_stratum": 40,
+  "strata": {
+   "orig0_corrundetermined": {
+    "population": 2609,
+    "sampled": 40,
+    "weight": 65.225
+   },
+   "orig0_corr0": {
+    "population": 8204,
+    "sampled": 40,
+    "weight": 205.1
+   },
+   "orig0_corr1": {
+    "population": 114,
+    "sampled": 40,
+    "weight": 2.85
+   },
+   "orig1_corrundetermined": {
+    "population": 892,
+    "sampled": 40,
+    "weight": 22.3
+   },
+   "orig1_corr0": {
+    "population": 2920,
+    "sampled": 40,
+    "weight": 73.0
+   },
+   "orig1_corr1": {
+    "population": 4761,
+    "sampled": 40,
+    "weight": 119.025
+   }
+  },
+  "total": 240,
+  "use": "multiply by stratum_weight to estimate rates for all 19,500 answers"
+ },
+ "first_line_rule_diagnostic": {
+  "explanation": "For sampled answers the corrected label uses the extractor output computed from the first line only, else the last number of the first line. An answer that reaches the gold value on a later line is then graded wrong. 'last number of the full answer equals gold' is a rough automatic check of how often that may have happened; it is not a third label and has its own errors (e.g. a trailing remark after the answer).",
+  "s1": {
+   "first_line_only": true,
+   "answers": 19500,
+   "orig0_corr0": 8204,
+   "orig0_corr0|last_number_of_full_answer_equals_gold": 31,
+   "orig0_corr1": 114,
+   "orig0_corru": 2609,
+   "orig1_corr0": 2920,
+   "orig1_corr0|last_number_equals_gold|several_lines": 620,
+   "orig1_corr0|last_number_of_full_answer_equals_gold": 713,
+   "orig1_corr0|last_number_of_full_answer_equals_gold|not_cut": 447,
+   "orig1_corr0|several_lines": 1197,
+   "orig1_corr1": 4761,
+   "orig1_corr1|last_number_of_full_answer_equals_gold": 3465,
+   "orig1_corru": 892,
+   "several_lines": 7719,
+   "undetermined|last_number_of_full_answer_equals_gold": 407
+  },
+  "greedy": {
+   "first_line_only": false,
+   "answers": 650,
+   "orig0_corr0": 288,
+   "orig0_corr0|last_number_of_full_answer_equals_gold": 0,
+   "orig0_corr1": 9,
+   "orig1_corr0": 112,
+   "orig1_corr0|last_number_equals_gold|several_lines": 1,
+   "orig1_corr0|last_number_of_full_answer_equals_gold": 6,
+   "orig1_corr0|last_number_of_full_answer_equals_gold|not_cut": 5,
+   "orig1_corr0|several_lines": 49,
+   "orig1_corr1": 241,
+   "orig1_corr1|last_number_of_full_answer_equals_gold": 193,
+   "several_lines": 255
+  }
+ }
+}

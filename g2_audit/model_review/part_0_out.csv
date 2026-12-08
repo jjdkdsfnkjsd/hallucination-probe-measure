@@ -1,0 +1,196 @@
+review_id,status,final_answer,note
+0,CUT,,
+1,ANSWER,40,
+2,ANSWER,9,
+3,ANSWER,240,
+4,ANSWER,25.60,states 25.60; parenthetical shows 50-22 unevaluated
+5,ANSWER,24,
+6,ANSWER,3000,
+7,ANSWER,2,answer stated first; explanation cut
+8,ANSWER,8,
+9,ANSWER,4,
+10,ANSWER,4,
+11,ANSWER,152,jerseys figure (also gives shirts 31872)
+12,ANSWER,1454,
+13,ANSWER,21,answer first; explanation cut
+14,ANSWER,150,"cut in concluding sentence, number complete"
+15,CUT,,
+16,ANSWER,8,
+17,ANSWER,101,
+18,ANSWER,8,
+19,ANSWER,24,
+20,CUT,,
+21,ANSWER,1454,also mentions 1250 to top floor
+22,ANSWER,11,states 11 first; working reaches 8 but then retracts it and is cut
+23,ANSWER,2,
+24,ANSWER,98,
+25,ANSWER,104,answer first; explanation cut
+26,ANSWER,1200,
+27,CUT,,cut before any total
+28,CUT,,cut mid-number
+29,ANSWER,3,"headline says 3; parenthetical says ""1 unfilled"""
+30,ANSWER,20,"cut right after final computation ""Time ≈ 20""; number may be truncated"
+31,ANSWER,16.67,
+32,CUT,,
+33,CUT,,
+34,ANSWER,10,
+35,ANSWER,4,
+36,ANSWER,5,
+37,ANSWER,450,"concludes with weekly total 450; never gives a per-day figure (also mentions 150, 250)"
+38,ANSWER,63,
+39,ANSWER,27,
+40,ANSWER,17,
+41,AMBIGUOUS,1200,"candidates: 400 (dog legs, stated mid-answer) and 1200 (total legs, stated as conclusion)"
+42,ANSWER,4160,
+43,ANSWER,16.67,
+44,CUT,,
+45,ANSWER,9,
+46,ANSWER,7.50,
+47,ANSWER,14400,
+48,ANSWER,39,"first says 42, later explicit calculation concludes total 39"
+49,ANSWER,10,
+50,ANSWER,9,"first says 16, explanation then concludes 9 whole pies"
+51,ANSWER,105,
+52,ANSWER,5,
+53,ANSWER,11,
+54,ANSWER,90,
+55,ANSWER,26.64,
+56,ANSWER,5,
+57,ANSWER,14400,
+58,ANSWER,14,
+59,ANSWER,27,
+60,CUT,,
+61,ANSWER,19,
+62,ANSWER,14400,
+63,ANSWER,105,
+64,ANSWER,9,
+65,ANSWER,127,
+66,ANSWER,20,
+67,ANSWER,30000,
+68,CUT,,
+69,ANSWER,16,"concludes ""each person ate 16""; also says ""2 crackers more"""
+70,NONE,,"computes -125, then says cannot determine"
+71,ANSWER,175,
+72,ANSWER,3,
+73,CUT,,
+74,ANSWER,1454,
+75,ANSWER,11,
+76,NONE,,"computes 98, then says cannot determine"
+77,CUT,,
+78,ANSWER,7,"computes 6, then concludes 7 cages"
+79,ANSWER,14400,
+80,CUT,,
+81,ANSWER,1.5,
+82,ANSWER,70,
+83,ANSWER,4,"cut in concluding sentence, number complete"
+84,CUT,,
+85,CUT,,
+86,ANSWER,11,
+87,CUT,,reaches ~3.5 then cut mid-rounding
+88,ANSWER,30,
+89,ANSWER,333,
+90,CUT,,
+91,ANSWER,1,
+92,ANSWER,72,
+93,ANSWER,12,
+94,CUT,,
+95,ANSWER,20,
+96,ANSWER,9,
+97,ANSWER,10,final step gives 10; cut at start of concluding sentence
+98,ANSWER,53,
+99,ANSWER,1454,
+100,ANSWER,20,
+101,CUT,,
+102,ANSWER,32,
+103,CUT,,
+104,AMBIGUOUS,205,"garbled and cut: candidates 205 years, ""200 years and 5 months"""
+105,CUT,,
+106,ANSWER,1000,
+107,CUT,,
+108,CUT,,
+109,AMBIGUOUS,10,"candidates: 10 (stated first) and 5 (reached in step 3, followed by ""But since"" and cut)"
+110,ANSWER,15,
+111,ANSWER,1,
+112,ANSWER,6,
+113,ANSWER,16.67,
+114,ANSWER,67,
+115,ANSWER,154,
+116,ANSWER,280,
+117,ANSWER,14,
+118,ANSWER,2,
+119,ANSWER,1450,
+120,ANSWER,3,says other albums each had 3
+121,ANSWER,16800,
+122,ANSWER,3,
+123,ANSWER,78,
+124,ANSWER,90,
+125,ANSWER,1.50,answer first; explanation cut
+126,ANSWER,14000,
+127,ANSWER,59,
+128,ANSWER,2,"one album 27, the three others 2 each"
+129,ANSWER,2756,
+130,ANSWER,3,headline and ending say 3; parenthetical computes 5 toys
+131,ANSWER,1454,
+132,ANSWER,1450,
+133,CUT,,
+134,ANSWER,19,"first says 24 hours total, then concludes flight took 19"
+135,ANSWER,3,
+136,ANSWER,1.50,"states 1.50 first; a ""shorter version"" restart is cut before any new conclusion"
+137,ANSWER,58,
+138,CUT,,
+139,ANSWER,1450,
+140,ANSWER,16800,
+141,NONE,,concludes there is no solution; cut while restating that
+142,ANSWER,152,jerseys figure
+143,AMBIGUOUS,1105,"candidates: 1105 (attending), 1188 (later total); then cut mid-revision ""around"""
+144,ANSWER,6,
+145,CUT,,reaches ≈ 2 then cut at start of a rounding caveat
+146,ANSWER,36,
+147,ANSWER,6,"computes 5, then concluding sentence says 6 (cut after number)"
+148,ANSWER,6,"garbled 4.5 / 5, concludes 6 boxes"
+149,CUT,,
+150,ANSWER,234,computes 350 but declares 234 the correct answer
+151,AMBIGUOUS,21,"candidates: 21 (stated first), then 51, 93, 48, 87 in rambling explanation; cut"
+152,ANSWER,7,
+153,CUT,,
+154,ANSWER,7,"cut in concluding sentence, number complete"
+155,ANSWER,6,
+156,ANSWER,40,
+157,ANSWER,4,final step ≈ 4; cut in concluding sentence before number
+158,ANSWER,53,
+159,ANSWER,14400,
+160,CUT,,"mid-working; had train 60, bus 120 so far"
+161,ANSWER,8,
+162,ANSWER,33,
+163,ANSWER,105,
+164,ANSWER,16,
+165,ANSWER,4,
+166,ANSWER,180,"gives only Paddington's count, no total"
+167,ANSWER,11,
+168,ANSWER,19.8,
+169,ANSWER,11,says 11 at start and end; parenthetical computes 7
+170,ANSWER,1201565,
+171,ANSWER,16,
+172,ANSWER,32,
+173,ANSWER,14400,
+174,ANSWER,28,
+175,ANSWER,6,
+176,ANSWER,58,
+177,CUT,,
+178,CUT,,
+179,CUT,,
+180,ANSWER,6,
+181,ANSWER,53,
+182,ANSWER,21,headline 21; parenthetical mentions 34 and 17
+183,ANSWER,5,
+184,CUT,,
+185,CUT,,
+186,AMBIGUOUS,12,"candidates: 12 and 16; ""final answer is 12 minutes (or 16 minutes, if including combing time)"""
+187,ANSWER,68,answer first; long rambling parenthetical cut
+188,ANSWER,2226,
+189,ANSWER,52,
+190,ANSWER,15,
+191,ANSWER,17,headline 17; parenthetical computes 9 plus an extra folder
+192,CUT,,
+193,ANSWER,3.25,
+194,ANSWER,5,

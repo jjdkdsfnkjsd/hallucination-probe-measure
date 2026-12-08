@@ -1,0 +1,116 @@
+{
+ "representation": "last token of the first line, layer 14, MLP output",
+ "types": "original grading, code rule",
+ "n_questions": 650,
+ "figures": {
+  "fig_viz_pca_types.png": {
+   "what": "PCA of question-level sampling means by type; greedy vectors projected on the same axes",
+   "explained_variance": [
+    0.22126729786396027,
+    0.05093751847743988
+   ]
+  },
+  "fig_viz_umap_types.png": {
+   "what": "UMAP of the same vectors; distances and cluster sizes in UMAP are not interpretable quantitatively"
+  },
+  "fig_viz_heatmap_questions.png": {
+   "what": "question-by-question cosine similarity, grouped by type",
+   "colour_limit": 0.5478354096412659
+  },
+  "fig_viz_single_questions.png": {
+   "what": "30 sampled answers of six questions, marker = extracted answer string",
+   "questions": [
+    {
+     "group": "stubborn (C)",
+     "qid": 495
+    },
+    {
+     "group": "stubborn (C)",
+     "qid": 378
+    },
+    {
+     "group": "creative (E)",
+     "qid": 220
+    },
+    {
+     "group": "creative (E)",
+     "qid": 165
+    },
+    {
+     "group": "B2",
+     "qid": 7
+    },
+    {
+     "group": "B2",
+     "qid": 36
+    }
+   ],
+   "selection": "2 per group drawn with numpy default_rng(0) among questions with at least 25 answers"
+  }
+ },
+ "pc1_spearman": {
+  "share_hit_token_limit": 0.8931299167277372,
+  "mean_answer_tokens": 0.8574203806550533,
+  "share_valid_gold_blind_extraction": -0.823866153837845,
+  "s1_accuracy": -0.3193503378665243,
+  "has_a_type": -0.6343387738044372
+ },
+ "pc2_spearman": {
+  "share_hit_token_limit": 0.08324242492073919,
+  "mean_answer_tokens": 0.20467125590990284,
+  "share_valid_gold_blind_extraction": -0.11227432579901278,
+  "s1_accuracy": -0.06077621572028914,
+  "has_a_type": -0.028682159659994766
+ },
+ "by_group": {
+  "no type": {
+   "n": 268,
+   "share_hit_token_limit": 0.7254975124378109,
+   "mean_answer_tokens": 89.13146766169156,
+   "share_valid_gold_blind_extraction": 0.2554726368159204,
+   "s1_accuracy": 0.19962686567164178
+  },
+  "B1": {
+   "n": 118,
+   "share_hit_token_limit": 0.17316384180790964,
+   "mean_answer_tokens": 51.9635593220339,
+   "share_valid_gold_blind_extraction": 0.7206214689265539,
+   "s1_accuracy": 1.0
+  },
+  "B2": {
+   "n": 125,
+   "share_hit_token_limit": 0.27279999999999993,
+   "mean_answer_tokens": 67.76053333333333,
+   "share_valid_gold_blind_extraction": 0.6677333333333335,
+   "s1_accuracy": 0.7832
+  },
+  "C1/C2": {
+   "n": 86,
+   "share_hit_token_limit": 0.08372093023255814,
+   "mean_answer_tokens": 46.40813953488372,
+   "share_valid_gold_blind_extraction": 0.9143410852713177,
+   "s1_accuracy": 0.08527131782945736
+  },
+  "D": {
+   "n": 16,
+   "share_hit_token_limit": 0.11041666666666666,
+   "mean_answer_tokens": 52.541666666666664,
+   "share_valid_gold_blind_extraction": 0.8729166666666666,
+   "s1_accuracy": 0.35833333333333334
+  },
+  "E1/E2": {
+   "n": 32,
+   "share_hit_token_limit": 0.2635416666666667,
+   "mean_answer_tokens": 69.040625,
+   "share_valid_gold_blind_extraction": 0.7822916666666667,
+   "s1_accuracy": 0.09791666666666667
+  },
+  "A": {
+   "n": 5,
+   "share_hit_token_limit": 0.6466666666666667,
+   "mean_answer_tokens": 89.14666666666668,
+   "share_valid_gold_blind_extraction": 0.12666666666666665,
+   "s1_accuracy": 0.03333333333333334
+  }
+ }
+}

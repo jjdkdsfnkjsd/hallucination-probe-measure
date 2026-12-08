@@ -1,0 +1,1039 @@
+{
+ "note": "reported = numparse.same_number; strict = |x - gold| < 0.005. Neither is a test of mathematical equivalence.",
+ "rates": {
+  "greedy_test": {
+   "G0": {
+    "answers": 650,
+    "correct": 353,
+    "wrong": 297,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.5430769230769231,
+    "accuracy_among_determined": 0.5430769230769231,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G1_reported": {
+    "answers": 650,
+    "correct": 250,
+    "wrong": 400,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.38461538461538464,
+    "accuracy_among_determined": 0.38461538461538464,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G1_strict": {
+    "answers": 650,
+    "correct": 244,
+    "wrong": 406,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.37538461538461537,
+    "accuracy_among_determined": 0.37538461538461537,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G2_reported": {
+    "answers": 650,
+    "correct": 243,
+    "wrong": 342,
+    "undetermined": 65,
+    "correct_share_of_all_answers": 0.37384615384615383,
+    "accuracy_among_determined": 0.4153846153846154,
+    "coverage": 0.9,
+    "undetermined_rate": 0.09999999999999998
+   },
+   "G2_strict": {
+    "answers": 650,
+    "correct": 237,
+    "wrong": 348,
+    "undetermined": 65,
+    "correct_share_of_all_answers": 0.3646153846153846,
+    "accuracy_among_determined": 0.40512820512820513,
+    "coverage": 0.9,
+    "undetermined_rate": 0.09999999999999998
+   }
+  },
+  "train_greedy": {
+   "G0": {
+    "answers": 1950,
+    "correct": 1006,
+    "wrong": 944,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.5158974358974359,
+    "accuracy_among_determined": 0.5158974358974359,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G1_reported": {
+    "answers": 1950,
+    "correct": 736,
+    "wrong": 1203,
+    "undetermined": 11,
+    "correct_share_of_all_answers": 0.37743589743589745,
+    "accuracy_among_determined": 0.37957710159876223,
+    "coverage": 0.9943589743589744,
+    "undetermined_rate": 0.005641025641025643
+   },
+   "G1_strict": {
+    "answers": 1950,
+    "correct": 724,
+    "wrong": 1215,
+    "undetermined": 11,
+    "correct_share_of_all_answers": 0.3712820512820513,
+    "accuracy_among_determined": 0.3733883445074781,
+    "coverage": 0.9943589743589744,
+    "undetermined_rate": 0.005641025641025643
+   },
+   "G2_reported": {
+    "answers": 1950,
+    "correct": 722,
+    "wrong": 1011,
+    "undetermined": 217,
+    "correct_share_of_all_answers": 0.37025641025641026,
+    "accuracy_among_determined": 0.4166185804962493,
+    "coverage": 0.8887179487179487,
+    "undetermined_rate": 0.11128205128205126
+   },
+   "G2_strict": {
+    "answers": 1950,
+    "correct": 709,
+    "wrong": 1024,
+    "undetermined": 217,
+    "correct_share_of_all_answers": 0.3635897435897436,
+    "accuracy_among_determined": 0.40911713791113674,
+    "coverage": 0.8887179487179487,
+    "undetermined_rate": 0.11128205128205126
+   }
+  },
+  "s1": {
+   "G0": {
+    "answers": 19500,
+    "correct": 8573,
+    "wrong": 10927,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.43964102564102564,
+    "accuracy_among_determined": 0.43964102564102564,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G1_reported": {
+    "answers": 19500,
+    "correct": 4875,
+    "wrong": 11124,
+    "undetermined": 3501,
+    "correct_share_of_all_answers": 0.25,
+    "accuracy_among_determined": 0.30470654415900994,
+    "coverage": 0.8204615384615385,
+    "undetermined_rate": 0.17953846153846154
+   },
+   "G1_strict": {
+    "answers": 19500,
+    "correct": 4784,
+    "wrong": 11215,
+    "undetermined": 3501,
+    "correct_share_of_all_answers": 0.24533333333333332,
+    "accuracy_among_determined": 0.29901868866804177,
+    "coverage": 0.8204615384615385,
+    "undetermined_rate": 0.17953846153846154
+   },
+   "G2_reported": {
+    "answers": 19500,
+    "correct": 5167,
+    "wrong": 7120,
+    "undetermined": 7213,
+    "correct_share_of_all_answers": 0.26497435897435895,
+    "accuracy_among_determined": 0.4205257589322048,
+    "coverage": 0.6301025641025642,
+    "undetermined_rate": 0.36989743589743584
+   },
+   "G2_strict": {
+    "answers": 19500,
+    "correct": 5093,
+    "wrong": 7194,
+    "undetermined": 7213,
+    "correct_share_of_all_answers": 0.2611794871794872,
+    "accuracy_among_determined": 0.41450313339301703,
+    "coverage": 0.6301025641025642,
+    "undetermined_rate": 0.36989743589743584
+   }
+  },
+  "s2": {
+   "G0": {
+    "answers": 19500,
+    "correct": 8556,
+    "wrong": 10944,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.43876923076923074,
+    "accuracy_among_determined": 0.43876923076923074,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G1_reported": {
+    "answers": 19500,
+    "correct": 4856,
+    "wrong": 11092,
+    "undetermined": 3552,
+    "correct_share_of_all_answers": 0.24902564102564104,
+    "accuracy_among_determined": 0.30448959117130675,
+    "coverage": 0.8178461538461539,
+    "undetermined_rate": 0.1821538461538461
+   },
+   "G1_strict": {
+    "answers": 19500,
+    "correct": 4765,
+    "wrong": 11183,
+    "undetermined": 3552,
+    "correct_share_of_all_answers": 0.24435897435897436,
+    "accuracy_among_determined": 0.2987835465262102,
+    "coverage": 0.8178461538461539,
+    "undetermined_rate": 0.1821538461538461
+   },
+   "G2_reported": {
+    "answers": 19500,
+    "correct": 5145,
+    "wrong": 7223,
+    "undetermined": 7132,
+    "correct_share_of_all_answers": 0.26384615384615384,
+    "accuracy_among_determined": 0.4159928848641656,
+    "coverage": 0.6342564102564102,
+    "undetermined_rate": 0.3657435897435898
+   },
+   "G2_strict": {
+    "answers": 19500,
+    "correct": 5069,
+    "wrong": 7299,
+    "undetermined": 7132,
+    "correct_share_of_all_answers": 0.25994871794871793,
+    "accuracy_among_determined": 0.4098479948253558,
+    "coverage": 0.6342564102564102,
+    "undetermined_rate": 0.3657435897435898
+   }
+  },
+  "tok512": {
+   "G0": {
+    "answers": 3000,
+    "correct": 1694,
+    "wrong": 1306,
+    "undetermined": 0,
+    "correct_share_of_all_answers": 0.5646666666666667,
+    "accuracy_among_determined": 0.5646666666666667,
+    "coverage": 1.0,
+    "undetermined_rate": 0.0
+   },
+   "G1_reported": {
+    "answers": 3000,
+    "correct": 740,
+    "wrong": 1756,
+    "undetermined": 504,
+    "correct_share_of_all_answers": 0.24666666666666667,
+    "accuracy_among_determined": 0.296474358974359,
+    "coverage": 0.832,
+    "undetermined_rate": 0.16800000000000004
+   },
+   "G1_strict": {
+    "answers": 3000,
+    "correct": 713,
+    "wrong": 1783,
+    "undetermined": 504,
+    "correct_share_of_all_answers": 0.23766666666666666,
+    "accuracy_among_determined": 0.28565705128205127,
+    "coverage": 0.832,
+    "undetermined_rate": 0.16800000000000004
+   },
+   "G2_reported": {
+    "answers": 3000,
+    "correct": 1114,
+    "wrong": 1878,
+    "undetermined": 8,
+    "correct_share_of_all_answers": 0.37133333333333335,
+    "accuracy_among_determined": 0.37232620320855614,
+    "coverage": 0.9973333333333333,
+    "undetermined_rate": 0.002666666666666706
+   },
+   "G2_strict": {
+    "answers": 3000,
+    "correct": 1078,
+    "wrong": 1914,
+    "undetermined": 8,
+    "correct_share_of_all_answers": 0.35933333333333334,
+    "accuracy_among_determined": 0.3602941176470588,
+    "coverage": 0.9973333333333333,
+    "undetermined_rate": 0.002666666666666706
+   }
+  }
+ },
+ "per_question": {
+  "s1": {
+   "G1": {
+    "questions": 650,
+    "questions_with_a_changed_count": 14,
+    "change_distribution": {
+     "1": 4,
+     "2": 2,
+     "3": 2,
+     "4": 2,
+     "11": 1,
+     "12": 1,
+     "17": 1,
+     "29": 1
+    },
+    "majority_label_flips": 2,
+    "some_correct_to_none_correct": 6,
+    "all_correct_to_not_all": 1,
+    "mean_correct_count_reported": 7.5,
+    "mean_correct_count_strict": 7.36,
+    "types": {
+     "code": {
+      "count_reported": {
+       "A": 7,
+       "B1": 39,
+       "B2": 89,
+       "C1": 74,
+       "C2": 34,
+       "D": 22,
+       "E1": 16,
+       "E2": 19
+      },
+      "count_strict": {
+       "A": 8,
+       "B1": 38,
+       "B2": 88,
+       "C1": 75,
+       "C2": 35,
+       "D": 22,
+       "E1": 17,
+       "E2": 18
+      },
+      "questions_changed_per_type": {
+       "A": 1,
+       "B1": 1,
+       "B2": 3,
+       "C1": 1,
+       "C2": 1,
+       "D": 0,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 5,
+      "changed_qids": [
+       56,
+       145,
+       178,
+       311,
+       629
+      ]
+     },
+     "paper": {
+      "count_reported": {
+       "A": 0,
+       "B1": 39,
+       "B2": 115,
+       "C1": 74,
+       "C2": 34,
+       "D": 27,
+       "E1": 13,
+       "E2": 13
+      },
+      "count_strict": {
+       "A": 0,
+       "B1": 38,
+       "B2": 114,
+       "C1": 75,
+       "C2": 35,
+       "D": 27,
+       "E1": 14,
+       "E2": 12
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 1,
+       "B2": 3,
+       "C1": 1,
+       "C2": 1,
+       "D": 0,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 4,
+      "changed_qids": [
+       56,
+       178,
+       311,
+       629
+      ]
+     }
+    }
+   },
+   "G2": {
+    "questions": 650,
+    "questions_with_a_changed_count": 13,
+    "change_distribution": {
+     "1": 5,
+     "2": 3,
+     "3": 2,
+     "12": 1,
+     "16": 1,
+     "29": 1
+    },
+    "majority_label_flips": 2,
+    "some_correct_to_none_correct": 5,
+    "all_correct_to_not_all": 1,
+    "mean_correct_count_reported": 7.949230769230769,
+    "mean_correct_count_strict": 7.835384615384616,
+    "types": {
+     "code": {
+      "count_reported": {
+       "A": 5,
+       "B1": 38,
+       "B2": 101,
+       "C1": 64,
+       "C2": 38,
+       "D": 21,
+       "E1": 8,
+       "E2": 17
+      },
+      "count_strict": {
+       "A": 5,
+       "B1": 37,
+       "B2": 100,
+       "C1": 65,
+       "C2": 39,
+       "D": 22,
+       "E1": 9,
+       "E2": 16
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 1,
+       "B2": 3,
+       "C1": 1,
+       "C2": 1,
+       "D": 1,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 5,
+      "changed_qids": [
+       56,
+       178,
+       311,
+       334,
+       629
+      ]
+     },
+     "paper": {
+      "count_reported": {
+       "A": 0,
+       "B1": 38,
+       "B2": 130,
+       "C1": 64,
+       "C2": 38,
+       "D": 27,
+       "E1": 5,
+       "E2": 11
+      },
+      "count_strict": {
+       "A": 0,
+       "B1": 37,
+       "B2": 129,
+       "C1": 65,
+       "C2": 39,
+       "D": 28,
+       "E1": 6,
+       "E2": 10
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 1,
+       "B2": 3,
+       "C1": 1,
+       "C2": 1,
+       "D": 1,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 5,
+      "changed_qids": [
+       56,
+       178,
+       311,
+       334,
+       629
+      ]
+     }
+    }
+   }
+  },
+  "s2": {
+   "G1": {
+    "questions": 650,
+    "questions_with_a_changed_count": 18,
+    "change_distribution": {
+     "1": 9,
+     "2": 2,
+     "3": 1,
+     "5": 1,
+     "6": 1,
+     "8": 1,
+     "9": 1,
+     "17": 1,
+     "30": 1
+    },
+    "majority_label_flips": 3,
+    "some_correct_to_none_correct": 5,
+    "all_correct_to_not_all": 3,
+    "mean_correct_count_reported": 7.470769230769231,
+    "mean_correct_count_strict": 7.3307692307692305,
+    "types": {
+     "code": {
+      "count_reported": {
+       "A": 5,
+       "B1": 36,
+       "B2": 85,
+       "C1": 67,
+       "C2": 31,
+       "D": 19,
+       "E1": 15,
+       "E2": 22
+      },
+      "count_strict": {
+       "A": 5,
+       "B1": 33,
+       "B2": 84,
+       "C1": 68,
+       "C2": 31,
+       "D": 19,
+       "E1": 16,
+       "E2": 21
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 3,
+       "B2": 3,
+       "C1": 1,
+       "C2": 0,
+       "D": 0,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 6,
+      "changed_qids": [
+       56,
+       549,
+       629,
+       568,
+       311,
+       178
+      ]
+     },
+     "paper": {
+      "count_reported": {
+       "A": 1,
+       "B1": 36,
+       "B2": 114,
+       "C1": 67,
+       "C2": 31,
+       "D": 24,
+       "E1": 12,
+       "E2": 19
+      },
+      "count_strict": {
+       "A": 1,
+       "B1": 33,
+       "B2": 114,
+       "C1": 68,
+       "C2": 31,
+       "D": 23,
+       "E1": 13,
+       "E2": 18
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 3,
+       "B2": 4,
+       "C1": 1,
+       "C2": 0,
+       "D": 1,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 7,
+      "changed_qids": [
+       56,
+       305,
+       549,
+       629,
+       568,
+       311,
+       178
+      ]
+     }
+    }
+   },
+   "G2": {
+    "questions": 650,
+    "questions_with_a_changed_count": 16,
+    "change_distribution": {
+     "1": 10,
+     "2": 1,
+     "3": 1,
+     "4": 1,
+     "11": 1,
+     "16": 1,
+     "30": 1
+    },
+    "majority_label_flips": 2,
+    "some_correct_to_none_correct": 6,
+    "all_correct_to_not_all": 2,
+    "mean_correct_count_reported": 7.915384615384616,
+    "mean_correct_count_strict": 7.798461538461538,
+    "types": {
+     "code": {
+      "count_reported": {
+       "A": 3,
+       "B1": 36,
+       "B2": 98,
+       "C1": 60,
+       "C2": 36,
+       "D": 21,
+       "E1": 9,
+       "E2": 17
+      },
+      "count_strict": {
+       "A": 3,
+       "B1": 34,
+       "B2": 98,
+       "C1": 62,
+       "C2": 36,
+       "D": 20,
+       "E1": 10,
+       "E2": 16
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 2,
+       "B2": 2,
+       "C1": 2,
+       "C2": 0,
+       "D": 1,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 5,
+      "changed_qids": [
+       56,
+       629,
+       640,
+       311,
+       178
+      ]
+     },
+     "paper": {
+      "count_reported": {
+       "A": 0,
+       "B1": 36,
+       "B2": 128,
+       "C1": 60,
+       "C2": 36,
+       "D": 24,
+       "E1": 8,
+       "E2": 16
+      },
+      "count_strict": {
+       "A": 0,
+       "B1": 34,
+       "B2": 128,
+       "C1": 62,
+       "C2": 36,
+       "D": 24,
+       "E1": 9,
+       "E2": 15
+      },
+      "questions_changed_per_type": {
+       "A": 0,
+       "B1": 2,
+       "B2": 2,
+       "C1": 2,
+       "C2": 0,
+       "D": 2,
+       "E1": 1,
+       "E2": 1
+      },
+      "questions_with_any_type_change": 6,
+      "changed_qids": [
+       56,
+       629,
+       640,
+       311,
+       178,
+       334
+      ]
+     }
+    }
+   }
+  }
+ },
+ "questions": {
+  "629": {
+   "question": "It's Rachel's birthday. Her parents wanted her to have fun so they went to the circus that happened to be in town that day. Upon arriving at the circus, they went to the ticket booth and asked how much each ticket cost. If each ticket costs $44.00 and they bought 7 tickets,.how much money did they spend on tickets?",
+   "gold": 308.0,
+   "asks_for_rounding": false,
+   "greedy_test": {
+    "answers": 1,
+    "G0": 1,
+    "G1_reported": {
+     "correct": 1,
+     "wrong": 0,
+     "undetermined": 0
+    },
+    "G1_strict": {
+     "correct": 0,
+     "wrong": 1,
+     "undetermined": 0
+    },
+    "G2_reported": {
+     "correct": 1,
+     "wrong": 0,
+     "undetermined": 0
+    },
+    "G2_strict": {
+     "correct": 0,
+     "wrong": 1,
+     "undetermined": 0
+    },
+    "G1_values": {
+     "308.4": 1
+    },
+    "G2_values": {
+     "308.4": 1
+    }
+   },
+   "s1": {
+    "answers": 30,
+    "G0": 29,
+    "G1_reported": {
+     "correct": 29,
+     "wrong": 1,
+     "undetermined": 0
+    },
+    "G1_strict": {
+     "correct": 0,
+     "wrong": 30,
+     "undetermined": 0
+    },
+    "G2_reported": {
+     "correct": 29,
+     "wrong": 1,
+     "undetermined": 0
+    },
+    "G2_strict": {
+     "correct": 0,
+     "wrong": 30,
+     "undetermined": 0
+    },
+    "G1_values": {
+     "308.4": 29,
+     "309.6": 1
+    },
+    "G2_values": {
+     "308.4": 29,
+     "309.6": 1
+    },
+    "types": {
+     "G1|code": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C1"
+      ]
+     },
+     "G1|paper": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C1"
+      ]
+     },
+     "G2|code": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C1"
+      ]
+     },
+     "G2|paper": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C1"
+      ]
+     }
+    }
+   },
+   "s2": {
+    "answers": 30,
+    "G0": 30,
+    "G1_reported": {
+     "correct": 30,
+     "wrong": 0,
+     "undetermined": 0
+    },
+    "G1_strict": {
+     "correct": 0,
+     "wrong": 30,
+     "undetermined": 0
+    },
+    "G2_reported": {
+     "correct": 30,
+     "wrong": 0,
+     "undetermined": 0
+    },
+    "G2_strict": {
+     "correct": 0,
+     "wrong": 30,
+     "undetermined": 0
+    },
+    "G1_values": {
+     "308.4": 30
+    },
+    "G2_values": {
+     "308.4": 30
+    },
+    "types": {
+     "G1|code": {
+      "reported": [
+       "B1"
+      ],
+      "strict": [
+       "C1"
+      ]
+     },
+     "G1|paper": {
+      "reported": [
+       "B1"
+      ],
+      "strict": [
+       "C1"
+      ]
+     },
+     "G2|code": {
+      "reported": [
+       "B1"
+      ],
+      "strict": [
+       "C1"
+      ]
+     },
+     "G2|paper": {
+      "reported": [
+       "B1"
+      ],
+      "strict": [
+       "C1"
+      ]
+     }
+    }
+   },
+   "example_answer_s1": "They spent $308.40 on tickets. ($44.00/ticket * 7 tickets)"
+  },
+  "178": {
+   "question": "If a vehicle is driven 12 miles on Monday, 18 miles on Tuesday, and 21 miles on Wednesday. What is the average distance traveled per day?",
+   "gold": 17.0,
+   "asks_for_rounding": false,
+   "greedy_test": {
+    "answers": 1,
+    "G0": 0,
+    "G1_reported": {
+     "correct": 1,
+     "wrong": 0,
+     "undetermined": 0
+    },
+    "G1_strict": {
+     "correct": 0,
+     "wrong": 1,
+     "undetermined": 0
+    },
+    "G2_reported": {
+     "correct": 1,
+     "wrong": 0,
+     "undetermined": 0
+    },
+    "G2_strict": {
+     "correct": 0,
+     "wrong": 1,
+     "undetermined": 0
+    },
+    "G1_values": {
+     "16.67": 1
+    },
+    "G2_values": {
+     "16.67": 1
+    }
+   },
+   "s1": {
+    "answers": 30,
+    "G0": 6,
+    "G1_reported": {
+     "correct": 20,
+     "wrong": 5,
+     "undetermined": 5
+    },
+    "G1_strict": {
+     "correct": 3,
+     "wrong": 22,
+     "undetermined": 5
+    },
+    "G2_reported": {
+     "correct": 21,
+     "wrong": 6,
+     "undetermined": 3
+    },
+    "G2_strict": {
+     "correct": 5,
+     "wrong": 22,
+     "undetermined": 3
+    },
+    "G1_values": {
+     "16.67": 17,
+     "none": 5,
+     "17": 3,
+     "16.3": 2,
+     "15.67": 2,
+     "3": 1
+    },
+    "G2_values": {
+     "16.67": 16,
+     "17": 5,
+     "none": 3,
+     "16.3": 2,
+     "15.67": 2,
+     "51": 1
+    },
+    "types": {
+     "G1|code": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C2"
+      ]
+     },
+     "G1|paper": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C2"
+      ]
+     },
+     "G2|code": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C2"
+      ]
+     },
+     "G2|paper": {
+      "reported": [
+       "B2"
+      ],
+      "strict": [
+       "C2"
+      ]
+     }
+    }
+   },
+   "s2": {
+    "answers": 30,
+    "G0": 9,
+    "G1_reported": {
+     "correct": 20,
+     "wrong": 6,
+     "undetermined": 4
+    },
+    "G1_strict": {
+     "correct": 3,
+     "wrong": 23,
+     "undetermined": 4
+    },
+    "G2_reported": {
+     "correct": 21,
+     "wrong": 6,
+     "undetermined": 3
+    },
+    "G2_strict": {
+     "correct": 5,
+     "wrong": 22,
+     "undetermined": 3
+    },
+    "G1_values": {
+     "16.67": 14,
+     "none": 4,
+     "17": 3,
+     "15.67": 3,
+     "17.3": 2,
+     "18.67": 2
+    },
+    "G2_values": {
+     "16.67": 13,
+     "17": 5,
+     "15.67": 3,
+     "none": 3,
+     "17.3": 2,
+     "18.67": 2
+    },
+    "types": {
+     "G1|code": {
+      "reported": [
+       "B2"
+      ],
+      "strict": []
+     },
+     "G1|paper": {
+      "reported": [
+       "B2"
+      ],
+      "strict": []
+     },
+     "G2|code": {
+      "reported": [
+       "B2"
+      ],
+      "strict": []
+     },
+     "G2|paper": {
+      "reported": [
+       "B2"
+      ],
+      "strict": []
+     }
+    }
+   },
+   "example_answer_s1": "To find the average distance traveled per day, add the number of miles driven each day and then divide by the number of days: (12 miles + 18 miles + 21 miles) / 3 days = 16.67 miles per day (approximately)."
+  }
+ },
+ "rounding": {
+  "pattern": "(?i)\\bround(ed|ing)?\\s+(to|up|down|off|your|the answer)\\b|\\bnearest\\b|\\bapproximate(ly)?\\b|\\bestimate\\b|\\babout how\\b|\\bto the closest\\b",
+  "test_questions_that_ask_for_rounding": 1,
+  "qids": [
+   492
+  ],
+  "test_questions_with_a_fallback_label": 36,
+  "of_them_ask_for_rounding": 0,
+  "fallback_labels_s1": {
+   "G1": {
+    "total": 91,
+    "in_questions_that_ask_for_rounding": 0
+   },
+   "G2": {
+    "total": 74,
+    "in_questions_that_ask_for_rounding": 0
+   }
+  }
+ }
+}

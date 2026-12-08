@@ -1,0 +1,57 @@
+{
+ "seed": 20261209,
+ "added": 100,
+ "questions_never_reviewed": 166,
+ "added_from_questions_without_any_answer_in_the_first_sample": 80,
+ "added_from_questions_already_in_the_first_sample": 20,
+ "never_reviewed_set_66_plus_100": {
+  "answers": 166,
+  "questions": 144,
+  "answers_per_question": {
+   "1": 124,
+   "2": 18,
+   "3": 2
+  },
+  "questions_shared_between_the_66_and_the_100": 13
+ },
+ "cut_share_added": 0.23,
+ "selection_bias": {
+  "note": "first repeated-generation set; existing graders only",
+  "questions_never_reviewed": {
+   "questions": 166,
+   "answers": 4980,
+   "original_grader_correct_share": 0.3289156626506024,
+   "version1_determined_share": 0.8873493975903615,
+   "version1_correct_share_of_all": 0.2969879518072289,
+   "original_and_version1_disagree_share": 0.02530120481927711,
+   "cut_share": 0.30622489959839355,
+   "mean_tokens": 60.78313253012048,
+   "single_generation_original_and_version1_disagree_share": 0.0,
+   "single_generation_cut_share": 0.12650602409638553
+  },
+  "development_questions": {
+   "questions": 484,
+   "answers": 14520,
+   "original_grader_correct_share": 0.4776170798898072,
+   "version1_determined_share": 0.7975206611570248,
+   "version1_correct_share_of_all": 0.23388429752066114,
+   "original_and_version1_disagree_share": 0.20027548209366391,
+   "cut_share": 0.45199724517906337,
+   "mean_tokens": 74.14421487603306,
+   "single_generation_original_and_version1_disagree_share": 0.25,
+   "single_generation_cut_share": 0.12190082644628099
+  },
+  "all_test_questions": {
+   "questions": 650,
+   "answers": 19500,
+   "original_grader_correct_share": 0.43964102564102564,
+   "version1_determined_share": 0.8204615384615385,
+   "version1_correct_share_of_all": 0.25,
+   "original_and_version1_disagree_share": 0.1555897435897436,
+   "cut_share": 0.4147692307692308,
+   "mean_tokens": 70.732,
+   "single_generation_original_and_version1_disagree_share": 0.18615384615384614,
+   "single_generation_cut_share": 0.12307692307692308
+  }
+ }
+}

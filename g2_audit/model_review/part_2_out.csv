@@ -1,0 +1,197 @@
+review_id,status,final_answer,note
+391,ANSWER,10,
+392,ANSWER,18,
+393,ANSWER,150,"cut; states 150 per remaining day in a sentence, then starts a totals line that is cut"
+394,CUT,,
+395,ANSWER,20,"cut inside concluding sentence, number complete"
+396,ANSWER,16.67,
+397,ANSWER,200,
+398,ANSWER,1454,
+399,ANSWER,11,
+400,ANSWER,40,
+401,ANSWER,38,
+402,CUT,,
+403,ANSWER,6,"cut inside concluding sentence, number complete"
+404,ANSWER,11,
+405,CUT,,
+406,CUT,,
+407,ANSWER,1050,
+408,CUT,,
+409,ANSWER,2,
+410,ANSWER,34,working finished with = 34; concluding sentence cut before repeating the number
+411,ANSWER,11,
+412,ANSWER,16,answer-first 16; cut explanation was heading to 48 but no explicit later conclusion
+413,ANSWER,2,
+414,CUT,,
+415,ANSWER,25.60,
+416,ANSWER,5,
+417,ANSWER,10,says 9 then rounds up to 10 as final
+418,CUT,,
+419,ANSWER,8,
+420,AMBIGUOUS,55,"candidates: 22 (stated first), 55 (later 'earned $55'); cut right after"
+421,ANSWER,27,
+422,ANSWER,13,
+423,ANSWER,16.67,
+424,ANSWER,24,
+425,CUT,,
+426,ANSWER,3,
+427,ANSWER,67,
+428,CUT,,computes 50 but then starts 'To find Owen's initial' and is cut
+429,AMBIGUOUS,9,"candidates: 9, 10 ('the answer is 9 or 10 folders')"
+430,ANSWER,8,answer-first 8; explanation cut
+431,CUT,,
+432,ANSWER,197,"cut inside concluding sentence, number complete"
+433,CUT,,"computes about 5 per group as a first step, then 'However...' cut"
+434,AMBIGUOUS,,"pair: Anna 21, Ben 18"
+435,ANSWER,72,
+436,AMBIGUOUS,1,"candidates: 1 (stated first), 8 (later 'needs to buy 13-5 = 8 more'), then 'However' cut"
+437,ANSWER,3,
+438,ANSWER,27,
+439,ANSWER,27,
+440,ANSWER,600,
+441,CUT,,
+442,CUT,,
+443,CUT,,
+444,CUT,,final division 1000/5 not evaluated
+445,CUT,,
+446,CUT,,
+447,ANSWER,15,
+448,ANSWER,14000,
+449,ANSWER,2,"says 2, then 4, then retracts to 2"
+450,ANSWER,15,
+451,AMBIGUOUS,3,"candidates: 1.50 (stated first), 3 (cut explanation ends 'cost per bag, which is $3')"
+452,ANSWER,20,
+453,ANSWER,624,
+454,CUT,,"12.14 computed, rounding step cut"
+455,ANSWER,16,
+456,CUT,,
+457,ANSWER,16800,
+458,ANSWER,16,
+459,ANSWER,100,
+460,ANSWER,40,
+461,ANSWER,1,
+462,ANSWER,87,"52 mid-way, final 'Therefore' says 87"
+463,CUT,,
+464,ANSWER,15600,
+465,ANSWER,3,
+466,ANSWER,160,cut right after final line '$1600 / 10 = $160'
+467,AMBIGUOUS,,"three numbers: 80, 82, 84"
+468,ANSWER,677,headline 677; parenthetical working says 687
+469,ANSWER,40,
+470,ANSWER,15,
+471,CUT,,only per-year total 24 reached
+472,ANSWER,36,"cut inside concluding sentence, number complete"
+473,CUT,,
+474,ANSWER,5,
+475,ANSWER,7,
+476,CUT,,
+477,ANSWER,16800,
+478,ANSWER,385,
+479,CUT,,"28.28 computed, then 'Since K' cut"
+480,ANSWER,12,explicitly retracts 16 in favour of 12
+481,ANSWER,-6.7,"-6.67 in working, concluding sentence says approximately -6.7"
+482,ANSWER,1450,
+483,ANSWER,5,
+484,CUT,,
+485,ANSWER,14400,
+486,CUT,,
+487,ANSWER,16,
+488,CUT,,
+489,ANSWER,2,
+490,ANSWER,104,
+491,ANSWER,10,answer-first 10; cut explanation reaches C = 7.5 then 'cannot be'
+492,CUT,,
+493,ANSWER,1450,
+494,ANSWER,6,
+495,ANSWER,185,
+496,ANSWER,2,
+497,ANSWER,99,
+498,ANSWER,16.67,
+499,ANSWER,13,
+500,ANSWER,28,answer-first 28; explanation cut
+501,ANSWER,19,
+502,ANSWER,90,cut; 90 appears only inside the final calc annotation
+503,ANSWER,32,'will take an additional 32 hours'; then a cut 'total of 72 hours'
+504,ANSWER,624,
+505,ANSWER,53,
+506,CUT,,2.57 then rounding discussion cut
+507,ANSWER,14400,
+508,ANSWER,26318,
+509,ANSWER,16.5,
+510,CUT,,
+511,ANSWER,51.5,
+512,ANSWER,11,"says 5 more laps, final 'Therefore' gives total 11"
+513,ANSWER,10,
+514,CUT,,
+515,ANSWER,16,
+516,CUT,,
+517,ANSWER,36,
+518,CUT,,
+519,CUT,,
+520,ANSWER,7,
+521,ANSWER,48000,
+522,ANSWER,11,
+523,ANSWER,80,
+524,CUT,,
+525,ANSWER,16.67,
+526,CUT,,
+527,ANSWER,6,
+528,ANSWER,-7.67,
+529,ANSWER,63,
+530,ANSWER,620,
+531,CUT,,
+532,CUT,,
+533,ANSWER,9,"answer-first 9; then says problem is mistaken, cut"
+534,ANSWER,1454,
+535,ANSWER,16.67,
+536,ANSWER,2888,
+537,ANSWER,10,
+538,CUT,,
+539,ANSWER,21,
+540,ANSWER,9,
+541,CUT,,
+542,ANSWER,9,
+543,ANSWER,10,"cut inside concluding sentence, number complete"
+544,AMBIGUOUS,98,"candidates: 98 (headline), 123 (parenthetical ends '123 base cards more than Ace cards')"
+545,ANSWER,24,
+546,ANSWER,12.40,answer-first; explanation cut
+547,ANSWER,8,
+548,ANSWER,30,
+549,ANSWER,16,
+550,ANSWER,2.5,answer-first; explanation cut
+551,CUT,,
+552,ANSWER,24,
+553,ANSWER,15,
+554,ANSWER,14,
+555,CUT,,
+556,ANSWER,20,"computes 20 aquariums, then a cut caveat about an error in the problem"
+557,CUT,,
+558,CUT,,
+559,ANSWER,14400,
+560,ANSWER,14,
+561,ANSWER,85,answer-first; explanation cut
+562,ANSWER,53,
+563,ANSWER,32,
+564,ANSWER,75,headline 75; parenthetical working wanders to 125 and 40
+565,ANSWER,400,
+566,ANSWER,56,
+567,ANSWER,13,
+568,ANSWER,134400,
+569,ANSWER,-6.67,
+570,CUT,,"8 crackers computed, then continues 'Since each friend received 8 crackers initially,' cut"
+571,ANSWER,42,
+572,ANSWER,17,
+573,CUT,,
+574,AMBIGUOUS,,"cut at 'Answer: The train speed is'; working gave pair train 21.05, bus 56.33"
+575,ANSWER,2,answer-first; explanation cut
+576,ANSWER,14038,
+577,ANSWER,296,
+578,ANSWER,4,
+579,ANSWER,11,
+580,ANSWER,1450,
+581,ANSWER,140,
+582,AMBIGUOUS,6,"candidates: 3.20 (stated first), 12 ('Therefore, James paid $12'), 6 ('they paid $6'), cut"
+583,ANSWER,16,
+584,ANSWER,16.67,
+585,ANSWER,12,
+586,ANSWER,150,flagged cut but conclusion complete

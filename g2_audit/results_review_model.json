@@ -1,0 +1,803 @@
+{
+ "reviewer": "model",
+ "items_reviewed": 587,
+ "items_in_file": 587,
+ "status": {
+  "CUT": 119,
+  "ANSWER": 441,
+  "AMBIGUOUS": 21,
+  "NONE": 6
+ },
+ "groups": {
+  "greedy_181": {
+   "n": 181,
+   "weighted": false,
+   "strata": {
+    "agreement_sample": 60,
+    "disagreement": 121
+   },
+   "reviewer_status_weighted": {
+    "ANSWER": 0.8342541436464088,
+    "CUT": 0.12154696132596685,
+    "NONE": 0.016574585635359115,
+    "AMBIGUOUS": 0.027624309392265192
+   },
+   "extraction_agreement": {
+    "G1": {
+     "value": 0.7845303867403315,
+     "ci": [
+      0.7237569060773481,
+      0.8397790055248618
+     ],
+     "n": 181
+    },
+    "G2": {
+     "value": 0.8895027624309392,
+     "ci": [
+      0.8453038674033149,
+      0.9337016574585635
+     ],
+     "n": 181
+    }
+   },
+   "extraction_agreement_without_ambiguous": {
+    "G1": {
+     "value": 0.7954545454545454,
+     "ci": [
+      0.7341040462427746,
+      0.8563218390804598
+     ],
+     "n": 176
+    },
+    "G2": {
+     "value": 0.9034090909090909,
+     "ci": [
+      0.8596466587817859,
+      0.943502824858757
+     ],
+     "n": 176
+    }
+   },
+   "G2_extraction_agreement_by_confidence": {
+    "high": {
+     "value": 0.9259259259259259,
+     "ci": [
+      0.8805970149253731,
+      0.9647887323943662
+     ],
+     "n": 135
+    },
+    "medium": {
+     "value": 0.7647058823529411,
+     "ci": [
+      0.5294117647058824,
+      0.9473684210526315
+     ],
+     "n": 17
+    },
+    "low": {
+     "value": 0.5,
+     "ci": [
+      0.0,
+      1.0
+     ],
+     "n": 4
+    },
+    "none": {
+     "value": 0.84,
+     "ci": [
+      0.6818181818181818,
+      0.9615384615384616
+     ],
+     "n": 25
+    }
+   },
+   "G2_extraction_agreement_by_cut": {
+    "0": {
+     "value": 0.9060402684563759,
+     "ci": [
+      0.8602867647058824,
+      0.9492844854551141
+     ],
+     "n": 149
+    },
+    "1": {
+     "value": 0.8125,
+     "ci": [
+      0.6666666666666666,
+      0.9411764705882353
+     ],
+     "n": 32
+    }
+   },
+   "G2_mismatch_kinds": {
+    "different values": 10,
+    "G2 gives a value, reviewer none": 6,
+    "G2 none, reviewer gives a value": 4
+   },
+   "grade_agreement_three_way": {
+    "G0": {
+     "value": 0.3370165745856354,
+     "ci": [
+      0.30386740331491713,
+      0.3701657458563536
+     ],
+     "n": 181
+    },
+    "G1": {
+     "value": 0.8232044198895028,
+     "ci": [
+      0.7624309392265194,
+      0.8784530386740331
+     ],
+     "n": 181
+    },
+    "G2": {
+     "value": 0.9281767955801105,
+     "ci": [
+      0.8895027624309392,
+      0.9613259668508287
+     ],
+     "n": 181
+    }
+   },
+   "grade_agreement_where_both_determined": {
+    "G0": {
+     "value": 0.3961038961038961,
+     "ci": [
+      0.35947712418300654,
+      0.43710665281565153
+     ],
+     "n": 154
+    },
+    "G1": {
+     "value": 0.9675324675324676,
+     "ci": [
+      0.9362955250694104,
+      0.9935064935064936
+     ],
+     "n": 154
+    },
+    "G2": {
+     "value": 0.98,
+     "ci": [
+      0.9536346578366446,
+      1.0
+     ],
+     "n": 150
+    }
+   },
+   "G2_minus_G1_grade_agreement": {
+    "value": 0.10497237569060773,
+    "ci": [
+     0.04419889502762431,
+     0.16574585635359115
+    ]
+   },
+   "G2_minus_G0_grade_agreement": {
+    "value": 0.5911602209944752,
+    "ci": [
+     0.5414364640883977,
+     0.6408839779005525
+    ]
+   }
+  },
+  "s1_240": {
+   "n": 240,
+   "weighted": true,
+   "strata": {
+    "orig0_corr0": 40,
+    "orig0_corr1": 40,
+    "orig0_corrundetermined": 40,
+    "orig1_corr0": 40,
+    "orig1_corr1": 40,
+    "orig1_corrundetermined": 40
+   },
+   "reviewer_status_weighted": {
+    "ANSWER": 0.6244282051282052,
+    "CUT": 0.3297564102564103,
+    "NONE": 0.010517948717948717,
+    "AMBIGUOUS": 0.0352974358974359
+   },
+   "extraction_agreement": {
+    "G1": {
+     "value": 0.6797153846153846,
+     "ci": [
+      0.6078626282051284,
+      0.7482808974358975
+     ],
+     "n": 240
+    },
+    "G2": {
+     "value": 0.9138423076923077,
+     "ci": [
+      0.8656241025641027,
+      0.9540239423076922
+     ],
+     "n": 240
+    }
+   },
+   "extraction_agreement_without_ambiguous": {
+    "G1": {
+     "value": 0.7045854441650675,
+     "ci": [
+      0.6332090912921279,
+      0.7720565823638919
+     ],
+     "n": 236
+    },
+    "G2": {
+     "value": 0.9254732427159692,
+     "ci": [
+      0.8798061348432632,
+      0.9622388097242743
+     ],
+     "n": 236
+    }
+   },
+   "G2_extraction_agreement_by_confidence": {
+    "high": {
+     "value": 0.9769883819508295,
+     "ci": [
+      0.9394685079223571,
+      1.0
+     ],
+     "n": 126
+    },
+    "medium": {
+     "value": 0.455851999082639,
+     "ci": [
+      0.18248224458399245,
+      0.7798176233357641
+     ],
+     "n": 17
+    },
+    "low": {
+     "value": 0.8266560361437779,
+     "ci": [
+      0.0,
+      1.0
+     ],
+     "n": 4
+    },
+    "none": {
+     "value": 0.9098747788212876,
+     "ci": [
+      0.83560793040825,
+      0.9658365001871304
+     ],
+     "n": 93
+    }
+   },
+   "G2_extraction_agreement_by_cut": {
+    "0": {
+     "value": 0.9597459890667569,
+     "ci": [
+      0.916137598834239,
+      0.9902055658678153
+     ],
+     "n": 135
+    },
+    "1": {
+     "value": 0.8514852083887665,
+     "ci": [
+      0.7583794771400557,
+      0.9270609181185375
+     ],
+     "n": 105
+    }
+   },
+   "G2_mismatch_kinds": {
+    "different values": 8,
+    "G2 none, reviewer gives a value": 11,
+    "G2 gives a value, reviewer none": 4
+   },
+   "grade_agreement_three_way": {
+    "G0": {
+     "value": 0.5650384615384615,
+     "ci": [
+      0.49517935897435916,
+      0.6315847435897437
+     ],
+     "n": 240
+    },
+    "G1": {
+     "value": 0.7330179487179488,
+     "ci": [
+      0.663043685897436,
+      0.8000408653846155
+     ],
+     "n": 240
+    },
+    "G2": {
+     "value": 0.9457102564102563,
+     "ci": [
+      0.9106845833333332,
+      0.9731516025641024
+     ],
+     "n": 240
+    }
+   },
+   "grade_agreement_where_both_determined": {
+    "G0": {
+     "value": 0.8703508418545682,
+     "ci": [
+      0.8303867631457528,
+      0.9057878809078351
+     ],
+     "n": 154
+    },
+    "G1": {
+     "value": 0.9337879400051122,
+     "ci": [
+      0.8977191404139488,
+      0.965423319575042
+     ],
+     "n": 134
+    },
+    "G2": {
+     "value": 0.9799206494740526,
+     "ci": [
+      0.9471194614273385,
+      1.0
+     ],
+     "n": 143
+    }
+   },
+   "G2_minus_G1_grade_agreement": {
+    "value": 0.21269230769230768,
+    "ci": [
+     0.13292730769230773,
+     0.2876402884615384
+    ]
+   },
+   "G2_minus_G0_grade_agreement": {
+    "value": 0.38067179487179487,
+    "ci": [
+     0.30354576923076937,
+     0.45778352564102587
+    ]
+   }
+  },
+  "s1_713_sample": {
+   "n": 120,
+   "weighted": true,
+   "strata": {
+    "complete, G2 final answer = last number": 24,
+    "complete, G2 final answer is another number": 24,
+    "cut before any conclusion: the last number is where the text stopped": 24,
+    "cut, G2 final answer = last number": 24,
+    "cut, G2 final answer is another number": 24
+   },
+   "reviewer_status_weighted": {
+    "ANSWER": 0.8956290554042696,
+    "CUT": 0.08228143874495232,
+    "NONE": 0.0,
+    "AMBIGUOUS": 0.022089505850777954
+   },
+   "extraction_agreement": {
+    "G1": {
+     "value": 0.1773614893256542,
+     "ci": [
+      0.12540981462531797,
+      0.2381548289254742
+     ],
+     "n": 120
+    },
+    "G2": {
+     "value": 0.7310075523226394,
+     "ci": [
+      0.6641390165655164,
+      0.8016685712971348
+     ],
+     "n": 120
+    }
+   },
+   "extraction_agreement_without_ambiguous": {
+    "G1": {
+     "value": 0.16451602539923305,
+     "ci": [
+      0.110645488434028,
+      0.2263026123393618
+     ],
+     "n": 110
+    },
+    "G2": {
+     "value": 0.7376000610398519,
+     "ci": [
+      0.6700891039858209,
+      0.8063409614330236
+     ],
+     "n": 110
+    }
+   },
+   "G2_extraction_agreement_by_confidence": {
+    "high": {
+     "value": 0.9569612642134703,
+     "ci": [
+      0.8794066108090074,
+      1.0
+     ],
+     "n": 45
+    },
+    "medium": {
+     "value": 0.5788486053745349,
+     "ci": [
+      0.4451843729910369,
+      0.7099069813513355
+     ],
+     "n": 51
+    },
+    "low": null,
+    "none": {
+     "value": 0.2916666666666667,
+     "ci": [
+      0.125,
+      0.5
+     ],
+     "n": 24
+    }
+   },
+   "G2_extraction_agreement_by_cut": {
+    "0": {
+     "value": 0.9257080536912752,
+     "ci": [
+      0.8462832270693512,
+      0.9804248322147651
+     ],
+     "n": 48
+    },
+    "1": {
+     "value": 0.4038218911936578,
+     "ci": [
+      0.2734646100439399,
+      0.5510651911735072
+     ],
+     "n": 72
+    }
+   },
+   "G2_mismatch_kinds": {
+    "G2 none, reviewer gives a value": 17,
+    "different values": 21,
+    "G2 gives a value, reviewer none": 2
+   },
+   "grade_agreement_three_way": {
+    "G0": {
+     "value": 0.7403570719293935,
+     "ci": [
+      0.6659633839701364,
+      0.805291152500592
+     ],
+     "n": 120
+    },
+    "G1": {
+     "value": 0.1773614893256542,
+     "ci": [
+      0.12540981462531797,
+      0.2381548289254742
+     ],
+     "n": 120
+    },
+    "G2": {
+     "value": 0.7511105201801068,
+     "ci": [
+      0.6837236177824603,
+      0.8195478585389717
+     ],
+     "n": 120
+    }
+   },
+   "grade_agreement_where_both_determined": {
+    "G0": {
+     "value": 0.8067365128987919,
+     "ci": [
+      0.7386817453391562,
+      0.8625333354865827
+     ],
+     "n": 111
+    },
+    "G1": {
+     "value": 0.1932634871012082,
+     "ci": [
+      0.13746666451341705,
+      0.26131825466084385
+     ],
+     "n": 111
+    },
+    "G2": {
+     "value": 0.9251611802923452,
+     "ci": [
+      0.8567847853871703,
+      0.9725332404910036
+     ],
+     "n": 94
+    }
+   },
+   "G2_minus_G1_grade_agreement": {
+    "value": 0.5737490308544526,
+    "ci": [
+     0.4623505678547747,
+     0.6788215190143272
+    ]
+   },
+   "G2_minus_G0_grade_agreement": {
+    "value": 0.010753448250713336,
+    "ci": [
+     -0.08534894218675142,
+     0.11711734389042791
+    ]
+   },
+   "role_of_last_number_by_reviewer": {
+    "cut before the final answer (last number is unfinished working)": {
+     "sampled": 9,
+     "estimated_share": {
+      "value": 0.08228143874495232,
+      "ci": [
+       0.035530614901110695,
+       0.1365124953856891
+      ],
+      "n": 120
+     },
+     "estimated_count_of_713": 58.66660000000001
+    },
+    "final answer is another number (last number is working or a restatement)": {
+     "sampled": 35,
+     "estimated_share": {
+      "value": 0.16088194769362996,
+      "ci": [
+       0.10822289492049923,
+       0.22142861450615936
+      ],
+      "n": 120
+     },
+     "estimated_count_of_713": 114.7087
+    },
+    "last number is the stated final answer": {
+     "sampled": 66,
+     "estimated_share": {
+      "value": 0.7347471077106398,
+      "ci": [
+       0.6612856963934883,
+       0.7987519761593
+      ],
+      "n": 120
+     },
+     "estimated_count_of_713": 523.8741
+    },
+    "no final answer / ambiguous": {
+     "sampled": 10,
+     "estimated_share": {
+      "value": 0.022089505850777954,
+      "ci": [
+       0.00993437299789397,
+       0.035880965925347466
+      ],
+      "n": 120
+     },
+     "estimated_count_of_713": 15.7498
+    }
+   },
+   "role_rule_vs_reviewer": {
+    "complete, G2 final answer = last number -> cut before the final answer (last number is unfinished working)": 0,
+    "complete, G2 final answer = last number -> final answer is another number (last number is working or a restatement)": 1,
+    "complete, G2 final answer = last number -> last number is the stated final answer": 23,
+    "complete, G2 final answer = last number -> no final answer / ambiguous": 0,
+    "complete, G2 final answer is another number -> cut before the final answer (last number is unfinished working)": 0,
+    "complete, G2 final answer is another number -> final answer is another number (last number is working or a restatement)": 21,
+    "complete, G2 final answer is another number -> last number is the stated final answer": 2,
+    "complete, G2 final answer is another number -> no final answer / ambiguous": 1,
+    "cut before any conclusion: the last number is where the text stopped -> cut before the final answer (last number is unfinished working)": 7,
+    "cut before any conclusion: the last number is where the text stopped -> final answer is another number (last number is working or a restatement)": 3,
+    "cut before any conclusion: the last number is where the text stopped -> last number is the stated final answer": 14,
+    "cut before any conclusion: the last number is where the text stopped -> no final answer / ambiguous": 0,
+    "cut, G2 final answer = last number -> cut before the final answer (last number is unfinished working)": 0,
+    "cut, G2 final answer = last number -> final answer is another number (last number is working or a restatement)": 1,
+    "cut, G2 final answer = last number -> last number is the stated final answer": 21,
+    "cut, G2 final answer = last number -> no final answer / ambiguous": 2,
+    "cut, G2 final answer is another number -> cut before the final answer (last number is unfinished working)": 2,
+    "cut, G2 final answer is another number -> final answer is another number (last number is working or a restatement)": 9,
+    "cut, G2 final answer is another number -> last number is the stated final answer": 6,
+    "cut, G2 final answer is another number -> no final answer / ambiguous": 7
+   },
+   "reviewer_grade_weighted": {
+    "1": 0.7403570719293935,
+    "0": 0.1773614893256542,
+    "undetermined": 0.08228143874495232
+   }
+  },
+  "tok512_sample": {
+   "n": 48,
+   "weighted": true,
+   "strata": {
+    "G0=0 G2=0": 10,
+    "G0=0 G2=1": 10,
+    "G0=0 G2=undetermined": 2,
+    "G0=1 G2=0": 10,
+    "G0=1 G2=1": 10,
+    "G0=1 G2=undetermined": 6
+   },
+   "reviewer_status_weighted": {
+    "ANSWER": 0.9768,
+    "CUT": 0.0013333333333333333,
+    "NONE": 0.0212,
+    "AMBIGUOUS": 0.0006666666666666666
+   },
+   "extraction_agreement": {
+    "G1": {
+     "value": 0.5622,
+     "ci": [
+      0.3758,
+      0.7214349999999997
+     ],
+     "n": 48
+    },
+    "G2": {
+     "value": 0.9158666666666668,
+     "ci": [
+      0.8115249999999998,
+      0.9990083333333333
+     ],
+     "n": 48
+    }
+   },
+   "extraction_agreement_without_ambiguous": {
+    "G1": {
+     "value": 0.5625750500333558,
+     "ci": [
+      0.3764210988952225,
+      0.722060692887381
+     ],
+     "n": 46
+    },
+    "G2": {
+     "value": 0.9161440960640428,
+     "ci": [
+      0.8117395903797949,
+      0.9996663329996663
+     ],
+     "n": 46
+    }
+   },
+   "G2_extraction_agreement_by_confidence": {
+    "high": {
+     "value": 0.9776348695962842,
+     "ci": [
+      0.9297628842845388,
+      1.0
+     ],
+     "n": 37
+    },
+    "medium": {
+     "value": 0.07669616519174041,
+     "ci": [
+      0.0,
+      1.0
+     ],
+     "n": 2
+    },
+    "low": {
+     "value": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1
+    },
+    "none": {
+     "value": 0.75,
+     "ci": [
+      0.5,
+      1.0
+     ],
+     "n": 8
+    }
+   },
+   "G2_extraction_agreement_by_cut": {
+    "0": {
+     "value": 0.9163101604278077,
+     "ci": [
+      0.8116978609625668,
+      1.0
+     ],
+     "n": 40
+    },
+    "1": {
+     "value": 0.75,
+     "ci": [
+      0.5,
+      1.0
+     ],
+     "n": 8
+    }
+   },
+   "G2_mismatch_kinds": {
+    "G2 gives a value, reviewer none": 1,
+    "different values": 2,
+    "G2 none, reviewer gives a value": 2
+   },
+   "grade_agreement_three_way": {
+    "G0": {
+     "value": 0.772,
+     "ci": [
+      0.7713333333333333,
+      0.7726666666666666
+     ],
+     "n": 48
+    },
+    "G1": {
+     "value": 0.7712000000000001,
+     "ci": [
+      0.6233533333333334,
+      0.9049683333333332
+     ],
+     "n": 48
+    },
+    "G2": {
+     "value": 0.9784666666666667,
+     "ci": [
+      0.9363999999999999,
+      1.0
+     ],
+     "n": 48
+    }
+   },
+   "grade_agreement_where_both_determined": {
+    "G0": {
+     "value": 0.7900661799822611,
+     "ci": [
+      0.7733957219251337,
+      0.8253776004559704
+     ],
+     "n": 41
+    },
+    "G1": {
+     "value": 0.9536494845360826,
+     "ci": [
+      0.8567964340735189,
+      1.0
+     ],
+     "n": 36
+    },
+    "G2": {
+     "value": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "n": 39
+    }
+   },
+   "G2_minus_G1_grade_agreement": {
+    "value": 0.20726666666666665,
+    "ci": [
+     0.07453333333333334,
+     0.3551216666666664
+    ]
+   },
+   "G2_minus_G0_grade_agreement": {
+    "value": 0.20646666666666666,
+    "ci": [
+     0.16406666666666667,
+     0.22866666666666666
+    ]
+   }
+  }
+ },
+ "provisional_criterion": {
+  "i_extraction_agreement_at_least_090": {
+   "greedy_181": 0.8895027624309392,
+   "s1_240_weighted": 0.9138423076923077,
+   "met": false
+  },
+  "ii_grade_agreement_G2_not_below_G0_G1_on_s1": {
+   "G0": 0.5650384615384615,
+   "G1": 0.7330179487179488,
+   "G2": 0.9457102564102563,
+   "met": true
+  },
+  "met": false,
+  "reviewer": "model",
+  "note": "model review is not human validation"
+ },
+ "human_priority_rows": 101
+}

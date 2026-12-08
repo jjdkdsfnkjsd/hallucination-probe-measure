@@ -1,0 +1,462 @@
+{
+ "s3_s4_pca": {
+  "source": "stored vectors (refwd_s1, last token of the first line, layer 14); same projection as figures/fig_viz_pca_types.png",
+  "explained_variance": [
+   0.22126729786396027,
+   0.05093751847743988
+  ],
+  "spearman_pc1_pc2": {
+   "truncation": [
+    0.8931299167277372,
+    0.08324242492073919
+   ],
+   "accuracy": [
+    -0.3193503378665243,
+    -0.06077621572028914
+   ]
+  },
+  "groups": {
+   "no type": 268,
+   "B1": 118,
+   "B2": 125,
+   "C1/C2": 86,
+   "D": 16,
+   "E1/E2": 32,
+   "A": 5
+  }
+ },
+ "n1_headline": {
+  "source": "summaries/20261207_035918_extra__results_t.json :: protocol/variants/as_is/{exact_o,exact_u}",
+  "paper_reported": 0.92,
+  "reproduction": {
+   "mean_5_seeds": 0.9693239372616029,
+   "sd": 0.0076321371641829595,
+   "full_test": 0.9733834216036458,
+   "ci95": [
+    0.9583047875367633,
+    0.9861806962443247
+   ],
+   "n_train": 1725,
+   "n_test": 583,
+   "layer": 10
+  },
+  "answer_agnostic": {
+   "mean_5_seeds": 0.7827038437647339,
+   "sd": 0.015321685755788279,
+   "full_test": 0.7816053511705686,
+   "ci95": [
+    0.7395967063558456,
+    0.8216912101859586
+   ],
+   "n_train": 1546,
+   "n_test": 503,
+   "layer": 14
+  }
+ },
+ "n2_two_by_two": {
+  "source": "results_t.json :: strict/variants/dedup/s1/two_by_two (train rows that overlap with test removed)",
+  "n_answers": 10601,
+  "n_questions": 603,
+  "cells": {
+   "orig|o": {
+    "within": 0.8854223790726552,
+    "ci95": [
+     0.8572635189562147,
+     0.9124622910040592
+    ],
+    "questions": 280
+   },
+   "corr|o": {
+    "within": 0.7950144350754499,
+    "ci95": [
+     0.7566562529625639,
+     0.8299591482285292
+    ],
+    "questions": 262
+   },
+   "orig|u": {
+    "within": 0.6115304618801316,
+    "ci95": [
+     0.5762070750928174,
+     0.6460548521655316
+    ],
+    "questions": 280
+   },
+   "corr|u": {
+    "within": 0.7140828018028709,
+    "ci95": [
+     0.6777943271202088,
+     0.7479706897075042
+    ],
+    "questions": 262
+   }
+  },
+  "interaction": {
+   "diff": 0.19296028391994458,
+   "ci": [
+    0.1383950769435804,
+    0.24383500874734157
+   ],
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  "as_is_variant": {
+   "original|train_orig|eval_orig": 0.8837978899760389,
+   "original|train_corr|eval_corr": 0.7944528227204951,
+   "gold_blind|train_orig|eval_orig": 0.6135638477752423,
+   "gold_blind|train_corr|eval_corr": 0.7176572467844041
+  }
+ },
+ "n3_digits": {
+  "source": "g2_audit/g2_labels.npz (s1|G0, s1|G1, s1|G2) and the gold answers of the stored records; interval = question bootstrap, 2,000, computed here",
+  "by_digits": {
+   "1": {
+    "questions": 170,
+    "original_correct": 3622,
+    "both_alternatives_wrong": 997,
+    "share": 0.2752622860298178,
+    "ci95": [
+     0.2258846180886216,
+     0.33051435739008345
+    ]
+   },
+   "2": {
+    "questions": 315,
+    "original_correct": 3763,
+    "both_alternatives_wrong": 389,
+    "share": 0.10337496678182301,
+    "ci95": [
+     0.07350538800732738,
+     0.13691603664611068
+    ]
+   },
+   "3": {
+    "questions": 118,
+    "original_correct": 995,
+    "both_alternatives_wrong": 52,
+    "share": 0.05226130653266332,
+    "ci95": [
+     0.021184104684986268,
+     0.08966293575942061
+    ]
+   },
+   "4": {
+    "questions": 47,
+    "original_correct": 193,
+    "both_alternatives_wrong": 20,
+    "share": 0.10362694300518134,
+    "ci95": [
+     0.0,
+     0.2588655462184872
+    ]
+   }
+  },
+  "all": {
+   "original_correct": 8573,
+   "both_alternatives_wrong": 1458,
+   "share": 0.17006882071620202
+  }
+ },
+ "n4_independent_resample": {
+  "source": "results_t.json :: y3/exact3|s2_200/labels/corr/s2",
+  "n_answers": 3379,
+  "n_questions": 190,
+  "n_questions_within": 86,
+  "cols": {
+   "probe L14": {
+    "within": 0.7443002450925337,
+    "ci95": [
+     0.6871567628010858,
+     0.8009077808335122
+    ]
+   },
+   "mean_logprob": {
+    "within": 0.6278618803852255,
+    "ci95": [
+     0.5519041745412216,
+     0.6984806572615675
+    ]
+   },
+   "min_prob": {
+    "within": 0.6277073866176978,
+    "ci95": [
+     0.5507727203551666,
+     0.7008639308137325
+    ]
+   },
+   "min_logit": {
+    "within": 0.5815533399617215,
+    "ci95": [
+     0.5067773666353551,
+     0.6553159054058972
+    ]
+   },
+   "answer_string (train split)": {
+    "within": 0.6425170116699748,
+    "ci95": [
+     0.5704280608328737,
+     0.7153986045304582
+    ]
+   }
+  },
+  "difference_probe_minus_answer_string": {
+   "a": "probe L14",
+   "b": "answer_string (train split)",
+   "metric": "within",
+   "diff": 0.1017832334225589,
+   "ci": [
+    0.017578647632488863,
+    0.18471094665646046
+   ],
+   "p": 0.017,
+   "reading": "reproduced on independent data"
+  }
+ },
+ "n5_type_change": {
+  "source": "summaries/20261207_005833_extra__results_s2.json :: n650/<grading|rule>/fine/_overall",
+  "definition": "share of the 650 questions whose set of types (8 types, non-exclusive) differs between the first and the second independent set of 30 sampled answers",
+  "values": {
+   "orig|code": {
+    "any_type_differs": 0.21384615384615385,
+    "ci95": [
+     0.18461538461538463,
+     0.24615384615384617
+    ],
+    "questions_with_a_type_in_either_set": 415,
+    "any_type_differs_among_typed": 0.3349397590361446
+   },
+   "corr|code": {
+    "any_type_differs": 0.21384615384615385,
+    "ci95": [
+     0.18153846153846154,
+     0.24461538461538462
+    ],
+    "questions_with_a_type_in_either_set": 331,
+    "any_type_differs_among_typed": 0.4199395770392749
+   },
+   "orig|paper": {
+    "any_type_differs": 0.19076923076923077,
+    "ci95": [
+     0.16307692307692306,
+     0.22153846153846155
+    ],
+    "questions_with_a_type_in_either_set": 435,
+    "any_type_differs_among_typed": 0.2850574712643678
+   },
+   "corr|paper": {
+    "any_type_differs": 0.18307692307692308,
+    "ci95": [
+     0.15384615384615385,
+     0.2153846153846154
+    ],
+    "questions_with_a_type_in_either_set": 337,
+    "any_type_differs_among_typed": 0.35311572700296734
+   }
+  }
+ },
+ "n6_answer_selection": {
+  "source": "results_t.json :: select/variants/as_is/common|graded_{orig,corr}/methods",
+  "panels": {
+   "common|graded_orig": {
+    "n_questions": 608,
+    "candidates_per_question_mean": 17.52796052631579,
+    "methods": {
+     "greedy": {
+      "accuracy": 0.5509868421052632,
+      "ci95": [
+       0.5098684210526315,
+       0.5921052631578947
+      ]
+     },
+     "random": {
+      "accuracy": 0.47483402692762305,
+      "ci95": [
+       0.44039807533185904,
+       0.5098372619487098
+      ]
+     },
+     "majority": {
+      "accuracy": 0.4949275584059187,
+      "ci95": [
+       0.4567812916440584,
+       0.5353482372461262
+      ]
+     },
+     "probability (answer tokens, gold-blind span)": {
+      "accuracy": 0.48355263157894735,
+      "ci95": [
+       0.4440789473684211,
+       0.5230263157894737
+      ]
+     },
+     "gold_blind probe, trained on orig": {
+      "accuracy": 0.5328947368421053,
+      "ci95": [
+       0.4917763157894737,
+       0.5740131578947368
+      ]
+     },
+     "original probe, trained on orig": {
+      "accuracy": 0.631578947368421,
+      "ci95": [
+       0.5921052631578947,
+       0.6710526315789473
+      ]
+     },
+     "oracle": {
+      "accuracy": 0.7138157894736842,
+      "ci95": [
+       0.6776315789473685,
+       0.7483963815789471
+      ]
+     }
+    }
+   },
+   "common|graded_corr": {
+    "n_questions": 608,
+    "candidates_per_question_mean": 17.52796052631579,
+    "methods": {
+     "greedy": {
+      "accuracy": 0.39473684210526316,
+      "ci95": [
+       0.3569078947368421,
+       0.4342105263157895
+      ]
+     },
+     "random": {
+      "accuracy": 0.31903403966688265,
+      "ci95": [
+       0.2877726837560277,
+       0.3500178266883904
+      ]
+     },
+     "majority": {
+      "accuracy": 0.34478156740535554,
+      "ci95": [
+       0.30845686894044316,
+       0.38289491718605717
+      ]
+     },
+     "probability (answer tokens, gold-blind span)": {
+      "accuracy": 0.3256578947368421,
+      "ci95": [
+       0.2894736842105263,
+       0.3618421052631579
+      ]
+     },
+     "gold_blind probe, trained on corr": {
+      "accuracy": 0.3930921052631579,
+      "ci95": [
+       0.35526315789473684,
+       0.4309210526315789
+      ]
+     },
+     "original probe, trained on corr": {
+      "accuracy": 0.45723684210526316,
+      "ci95": [
+       0.41776315789473684,
+       0.4967105263157895
+      ]
+     },
+     "oracle": {
+      "accuracy": 0.5592105263157895,
+      "ci95": [
+       0.5180921052631579,
+       0.5970805921052629
+      ]
+     }
+    }
+   }
+  }
+ },
+ "s6_type_auroc": {
+  "source": "figures/viz3_manifest.json :: results/orig|code/reps/{R1,R2}/<condition>/per_type/<type>/probe_all_questions",
+  "macro_auc": {
+   "R1": [
+    0.7638434405858608,
+    0.6296389071348726,
+    0.5652812842817857
+   ],
+   "R2": [
+    0.6828956989019072,
+    0.5358032098566825,
+    0.49203418313446184
+   ]
+  }
+ },
+ "s5_type_cosine": {
+  "source": "figures/viz3_manifest.json :: results/orig|code/reps/R1/<condition>/type_by_type_mean_cosine (type A left out)",
+  "colour_limit": 0.17582696676254272
+ },
+ "s1_gradings": {
+  "source": "stored answers and vectors of test questions with qid 36 and 7 (first set of sampled answers); same projection as figures/fig_viz2_q36_q7_gradings.png",
+  "questions": {
+   "36": {
+    "gold": 9.0,
+    "question": "Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with?",
+    "answers": 30,
+    "correct": 24,
+    "correct_undetermined": 0,
+    "corr": 4,
+    "corr_undetermined": 1
+   },
+   "7": {
+    "gold": 150.0,
+    "question": "Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",
+    "answers": 30,
+    "correct": 20,
+    "correct_undetermined": 0,
+    "corr": 1,
+    "corr_undetermined": 0
+   }
+  }
+ },
+ "s1b_gradings_version2": {
+  "source": "stored answers and vectors of test questions with qid 36 and 7 (first set of sampled answers); same projection as figures/fig_viz2_q36_q7_gradings.png",
+  "questions": {
+   "36": {
+    "gold": 9.0,
+    "question": "Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with?",
+    "answers": 30,
+    "correct": 24,
+    "correct_undetermined": 0,
+    "G2": 3,
+    "G2_undetermined": 11
+   },
+   "7": {
+    "gold": 150.0,
+    "question": "Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",
+    "answers": 30,
+    "correct": 20,
+    "correct_undetermined": 0,
+    "G2": 17,
+    "G2_undetermined": 8
+   }
+  }
+ },
+ "s2_single_questions": {
+  "source": "stored answers and vectors; the two 'consistently incorrect' and the two 'many answers' questions of figures/fig_viz_single_questions.png (drawn there with numpy default_rng(0))",
+  "questions": [
+   {
+    "qid": 495,
+    "gold": 574.0,
+    "answers": 30
+   },
+   {
+    "qid": 378,
+    "gold": 21600.0,
+    "answers": 30
+   },
+   {
+    "qid": 220,
+    "gold": 15089.0,
+    "answers": 30
+   },
+   {
+    "qid": 165,
+    "gold": 304.0,
+    "answers": 30
+   }
+  ]
+ }
+}

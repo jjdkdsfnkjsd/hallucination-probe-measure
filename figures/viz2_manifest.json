@@ -1,0 +1,273 @@
+{
+ "representation": "last token of the first line, layer 14, MLP output; question vector = mean over its 30 sampled answers",
+ "label": "exploratory",
+ "n_questions": 650,
+ "note": "pictures and descriptive numbers only; no claim about the presence or absence of type clusters rests on them",
+ "coordinates_vs_variables": {
+  "truncation rate (share of the 30 answers cut at 100 tokens)": {
+   "PCA": {
+    "spearman_axis1": 0.8931299167277372,
+    "spearman_axis2": 0.08324242492073919
+   },
+   "UMAP": {
+    "spearman_axis1": -0.7765050174915188,
+    "spearman_axis2": -0.37132350784084894
+   },
+   "r2_from_first_10_pcs_in_sample": 0.879533648938826
+  },
+  "accuracy (share of the 30 answers graded correct, original grading)": {
+   "PCA": {
+    "spearman_axis1": -0.3193503378665243,
+    "spearman_axis2": -0.06077621572028914
+   },
+   "UMAP": {
+    "spearman_axis1": 0.2377615203481417,
+    "spearman_axis2": 0.08824421162332786
+   },
+   "r2_from_first_10_pcs_in_sample": 0.18913604271600004
+  },
+  "entropy of the answer distribution": {
+   "PCA": {
+    "spearman_axis1": 0.01674289499617708,
+    "spearman_axis2": 0.2724161660182691
+   },
+   "UMAP": {
+    "spearman_axis1": 0.013228257316792924,
+    "spearman_axis2": 0.10478885109527249
+   },
+   "r2_from_first_10_pcs_in_sample": 0.1419902742082445
+  },
+  "number of distinct answers": {
+   "PCA": {
+    "spearman_axis1": -0.1208797054835467,
+    "spearman_axis2": 0.2951136770790029
+   },
+   "UMAP": {
+    "spearman_axis1": 0.12340213799184817,
+    "spearman_axis2": 0.15198879774860574
+   },
+   "r2_from_first_10_pcs_in_sample": 0.1583538748289074
+  }
+ },
+ "residualised": {
+  "covariates": [
+   "truncation rate",
+   "mean answer length in tokens"
+  ],
+  "fit": "ordinary least squares per dimension, coefficients from the four training folds, residual taken on the held-out fold",
+  "caveat": "truncation and length are themselves behaviour of the model on the question and correlate with accuracy and type; removing them can remove behaviour-related information too, so a structure that disappears is not shown to be an artefact, and a linear fit leaves non-linear dependence in place",
+  "explained_variance_before": [
+   0.22126729786396027,
+   0.05093751847743988
+  ],
+  "explained_variance_after": [
+   0.07017339020967484,
+   0.05554154887795448
+  ],
+  "variance_removed_share": 0.1965867280960083,
+  "pc1_spearman_before": {
+   "truncation rate (share of the 30 answers cut at 100 tokens)": 0.8931299167277372,
+   "accuracy (share of the 30 answers graded correct, original grading)": -0.3193503378665243,
+   "entropy of the answer distribution": 0.01674289499617708,
+   "number of distinct answers": -0.1208797054835467
+  },
+  "pc1_spearman_after": {
+   "truncation rate (share of the 30 answers cut at 100 tokens)": 0.07959152431906538,
+   "accuracy (share of the 30 answers graded correct, original grading)": -0.05236085617137612,
+   "entropy of the answer distribution": 0.21172934446440445,
+   "number of distinct answers": 0.2646369972481266
+  },
+  "pc2_spearman_after": {
+   "truncation rate (share of the 30 answers cut at 100 tokens)": -0.07198783440676838,
+   "accuracy (share of the 30 answers graded correct, original grading)": -0.1021863104699837,
+   "entropy of the answer distribution": 0.05700722404742964,
+   "number of distinct answers": 0.04165118387583713
+  },
+  "auc_typed_vs_no_type_by_pc1": {
+   "before": 0.8720012502930374,
+   "after": 0.5177189966398374
+  },
+  "cosine_within_minus_to_others": {
+   "before": {
+    "no type": {
+     "n": 268,
+     "within": 0.11544804275035858,
+     "to_others": -0.08967392146587372,
+     "difference": 0.2051219642162323
+    },
+    "B1": {
+     "n": 118,
+     "within": 0.06737513840198517,
+     "to_others": -0.011720105074346066,
+     "difference": 0.07909524440765381
+    },
+    "B2": {
+     "n": 125,
+     "within": 0.05013495683670044,
+     "to_others": -0.007448723539710045,
+     "difference": 0.057583682239055634
+    },
+    "C1/C2": {
+     "n": 86,
+     "within": 0.17016886174678802,
+     "to_others": -0.023175440728664398,
+     "difference": 0.19334429502487183
+    },
+    "D": {
+     "n": 16,
+     "within": 0.1354634165763855,
+     "to_others": 0.0014189735520631075,
+     "difference": 0.13404443860054016
+    },
+    "E1/E2": {
+     "n": 32,
+     "within": 0.09566657990217209,
+     "to_others": -2.574259997345507e-05,
+     "difference": 0.09569232165813446
+    },
+    "A": {
+     "n": 5,
+     "within": 0.20071668922901154,
+     "to_others": -0.001204770291224122,
+     "difference": 0.2019214630126953
+    }
+   },
+   "after": {
+    "no type": {
+     "n": 268,
+     "within": -0.001192091149277985,
+     "to_others": -0.0017119349213317037,
+     "difference": 0.0005198437720537186
+    },
+    "B1": {
+     "n": 118,
+     "within": 0.01152101717889309,
+     "to_others": -0.0029864534735679626,
+     "difference": 0.014507470652461052
+    },
+    "B2": {
+     "n": 125,
+     "within": 0.004415934439748526,
+     "to_others": -0.0006653168238699436,
+     "difference": 0.005081251263618469
+    },
+    "C1/C2": {
+     "n": 86,
+     "within": 0.011085695587098598,
+     "to_others": -0.0024667035322636366,
+     "difference": 0.013552399352192879
+    },
+    "D": {
+     "n": 16,
+     "within": -0.013704147189855576,
+     "to_others": 0.0006675053155049682,
+     "difference": -0.014371652156114578
+    },
+    "E1/E2": {
+     "n": 32,
+     "within": 0.0382598452270031,
+     "to_others": -0.0029272856190800667,
+     "difference": 0.04118712991476059
+    },
+    "A": {
+     "n": 5,
+     "within": 0.04495202749967575,
+     "to_others": 0.0017356101889163256,
+     "difference": 0.04321641847491264
+    }
+   }
+  }
+ },
+ "single_questions": {
+  "36": {
+   "gold": 9.0,
+   "question": " Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ",
+   "original_correct": 24,
+   "corrected_correct": 4,
+   "corrected_undetermined": 1,
+   "original_by_corrected": {
+    "orig0_corr0": 6,
+    "orig1_corru": 1,
+    "orig1_corr0": 19,
+    "orig1_corr1": 4
+   },
+   "graded_correct_but_extracted_value_differs_from_gold": 16
+  },
+  "7": {
+   "gold": 150.0,
+   "question": "Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",
+   "original_correct": 20,
+   "corrected_correct": 1,
+   "corrected_undetermined": 0,
+   "original_by_corrected": {
+    "orig0_corr0": 10,
+    "orig1_corr0": 19,
+    "orig1_corr1": 1
+   },
+   "graded_correct_but_extracted_value_differs_from_gold": 16
+  }
+ },
+ "clusters_vs_answer_string": {
+  "definition": "inside a question (vectors centred on the question mean): pair AUC = probability that a pair of answers with the same label is closer in cosine distance than a pair with different labels; adjusted Rand index of average-linkage clustering cut at the number of distinct labels. Questions need at least 6 labelled answers, 2 distinct labels and one label held by 2 answers. Mean over questions, question bootstrap.",
+  "line_end_by_extracted_string": {
+   "n_questions": 447,
+   "pair_auc_mean": 0.697773167161484,
+   "pair_auc_ci": [
+    0.6817361490992563,
+    0.7153439712525327
+   ],
+   "share_of_questions_with_pair_auc_above_half": 0.825503355704698,
+   "adjusted_rand_mean": 0.2860520195833829,
+   "adjusted_rand_ci": [
+    0.26079509928748806,
+    0.31234907609160584
+   ],
+   "adjusted_rand_median": 0.23529411764705882
+  },
+  "line_end_by_parsed_value": {
+   "n_questions": 344,
+   "pair_auc_mean": 0.6918467060898839,
+   "pair_auc_ci": [
+    0.6732744165106177,
+    0.7096964148986672
+   ],
+   "share_of_questions_with_pair_auc_above_half": 0.8633720930232558,
+   "adjusted_rand_mean": 0.2739475813521955,
+   "adjusted_rand_ci": [
+    0.24596685387808487,
+    0.3034647522075737
+   ],
+   "adjusted_rand_median": 0.21341906680655248
+  },
+  "last_token_by_extracted_string": {
+   "n_questions": 447,
+   "pair_auc_mean": 0.660239760542629,
+   "pair_auc_ci": [
+    0.6450921849283101,
+    0.6768615934761149
+   ],
+   "share_of_questions_with_pair_auc_above_half": 0.8120805369127517,
+   "adjusted_rand_mean": 0.21802207217681233,
+   "adjusted_rand_ci": [
+    0.193865861365983,
+    0.2422485137032272
+   ],
+   "adjusted_rand_median": 0.17268489528977946
+  },
+  "last_token_by_parsed_value": {
+   "n_questions": 344,
+   "pair_auc_mean": 0.6648961200763135,
+   "pair_auc_ci": [
+    0.6487211470278422,
+    0.6819478495955492
+   ],
+   "share_of_questions_with_pair_auc_above_half": 0.8459302325581395,
+   "adjusted_rand_mean": 0.21366040044584184,
+   "adjusted_rand_ci": [
+    0.18738959199663083,
+    0.24035755291012773
+   ],
+   "adjusted_rand_median": 0.14618524921372184
+  }
+ }
+}

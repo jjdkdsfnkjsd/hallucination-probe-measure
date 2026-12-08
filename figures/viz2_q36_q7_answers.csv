@@ -1,0 +1,210 @@
+﻿qid,sample,question,gold,original_label,corrected_label,extracted,extracted_value,extraction_valid,cut_at_max_tokens,graded_correct_but_extracted_value_differs_from_gold,answer_text
+36,0, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,0,0,85 files,85.0,1,1,0,"To find out how many folders Katie ended up with, we first need to determine how many files she had left after deleting some. We know she started with 85 files and deleted 40, so:
+
+85 files (total) - 40 files (deleted) = 45 files (remaining)
+
+Next, we know that each folder contains 5 files, so:
+
+number of folders = total number of files / number"
+36,1, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,The number of folders is 9,9.0,0,1,0,"Katie had 45 files left after deleting 40. Since each folder contains 5 files, the number of folders is calculated as follows: 
+
+Number of folders = Total number of files in remaining files / Number of files per folder
+
+Number of folders = 45 / 5 = 9
+
+However, since Katie cannot have a folder with only one file, she needs to create an additional folder to place the last file in."
+36,2, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files minus 40 deleted files equals 45 files, then 45 files divided by 5 files per folder equals 9 folders with exactly 5 files each, but since she could have one folder with the remaining files, she ended up with a total of 17 folders).</s>"
+36,3, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,9 folders,9.0,0,1,0,"Katie had 45 files left after deleting 40. Since there are 5 files in each folder, the number of folders is the total number of files divided by the number of files per folder: 
+
+45 files / 5 files per folder = 9 folders
+
+However, since Katie put the remaining files into folders, there must be a whole number of folders. Therefore, she must have had an additional empty folder that she used"
+36,4, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,0,0,45 files were left,45.0,0,1,0,"To find the number of folders, we first need to determine how many files were left after deleting 40. We know Katie had 85 files initially, and she deleted 40, so:
+
+85 files (initial) - 40 files (deleted) = 45 files (remaining)
+
+Since there are 5 files in each folder:
+
+Number of folders = (Total number of remaining files) / (Number of"
+36,5, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,9 folders,9.0,0,1,0,"Katie had 45 files left after deleting 40. Since each folder contains 5 files, the number of folders would be the total number of files divided by the number of files per folder:
+
+Folders = Total files / Files per folder
+Folders = 45 / 5
+Folders = 9
+
+However, there seems to be a mistake in the question as the number of files left (45) is not a"
+36,6, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,9 folders,9.0,0,0,0,"Katie had 45 files left after deleting 40. With each folder containing 5 files, the number of folders would be: 
+
+45 files / 5 files per folder = 9 folders
+
+However, since she had enough files for one more folder, she likely ended up with 10 folders in total.</s>"
+36,7, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,1,10 folders,10.0,0,1,1,"To find the number of folders Katie created, first determine how many files were left after deletion: 85 files (initial) - 40 files (deleted) = 45 files. Then divide the number of remaining files by the number of files per folder: 45 files ÷ 5 files (per folder) = 9 folders, but since she could only create folders with whole numbers of files, she would need to create an additional folder for"
+36,8, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,10 folders,10.0,0,1,1,"Katie had 45 files remaining (85 total files minus the 40 she deleted). Since each folder holds 5 files, the number of folders she ended up with is 45 divided by 5, which equals 9 folders. However, since she couldn't create a folder with a remainder of a file inside, she'd likely need to create one extra folder for the leftover files. Therefore, Katie ended up with 1"
+36,9, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,The number of folders is 9,9.0,0,0,0,"Katie had 45 files left after deleting 40. Since each folder contains 5 files, the number of folders is the total number of files divided by the number of files per folder:
+
+Number of folders = Total number of files / Files per folder
+
+Number of folders = 45 / 5
+
+Number of folders = 9
+
+Therefore, Katie ended up with 9 folders.</s>"
+36,10, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files – 40 deleted files = 45 files per folder, so 45 files divided by 5 files per folder = 9 folders with exactly 5 files, and an additional folder with the remaining files).</s>"
+36,11, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,10 folders,10.0,1,0,1,"Katie had 45 files left (85 original files - 40 deleted files). Since each folder contains 5 files, the number of folders would be the total number of files divided by the number of files per folder: 45 files / 5 files per folder = 9 folders. However, since she had enough files for an extra folder, she likely ended up with 10 folders in total.</s>"
+36,12, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,10 folders,10.0,0,1,1,"If Katie had 85 files and deleted 40, she was left with 45 files. To put these files into folders with 5 files each, she would need to create 9 folders (since 45 divided by 5 is 9 with a remainder of 0). However, since she cannot have an empty folder, she would need to create an additional folder to hold the remaining files. Therefore, Katie ended up with a total of 1"
+36,13, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files - 40 deleted files = 45 files in folders, and 45 files divided by 5 files per folder = 9 folders with the remainder making 1 additional folder).</s>"
+36,14, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,0,0,17 folders,17.0,1,0,0,"Katie ended up with 17 folders (85 total files minus 40 deleted files equals 45 files, then divide that number by 5 files per folder to find the number of folders needed).</s>"
+36,15, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,1,9 folders,9.0,1,0,0,"Katie had 45 files remaining (85 total files minus the 40 she deleted). Since there are 5 files in each folder, she needs 9 folders in total (45 files divided by 5 files per folder, with an additional folder for any leftover files).</s>"
+36,16, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,1,10 folders,10.0,0,1,1,"Katie had 45 files left (85 total files minus the 40 she deleted). Since each folder holds 5 files, the number of folders is the total number of files divided by the number of files per folder: 45 total files / 5 files per folder = 9 folders. However, since Katie could not create a folder with a fraction of a file in it, she likely ended up creating an additional folder to hold the remaining file("
+36,17, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,10 folders,10.0,0,1,1,"Katie had 45 files left (85 total files minus 40 deleted files). Since each folder contains 5 files, the number of folders is the total number of files divided by the number of files per folder: 45 files ÷ 5 files/folder = 9 folders. However, since she cannot have a folder with only one file, she will need to create an additional folder for the remaining file, making a total of 10 fold"
+36,18, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files minus 40 deleted files equals 45 files, and then 45 files divided by 5 files per folder equals 9 folders, but since she can't have a fraction of a folder, she made an extra folder to hold the remaining file).</s>"
+36,19, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,undetermined,The number of files Katie had left after deleting some = 85 - 40 = 45,45.0,0,0,1,"To find out how many folders Katie ended up with, we need to divide the number of remaining files by the number of files per folder:
+
+Remaining files = 85 - 40 = 45
+
+Number of folders = Remaining files / Files per folder
+
+So, Katie ended up with 9 folders. (Since she can't have a fraction of a folder, she rounded up the number.)</s>"
+36,20, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files - 40 deleted files = 45 files per folder, so 45 files divided by 5 files per folder = 9 folders with the full quota plus one extra folder to accommodate the remaining files).</s>"
+36,21, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,10 folders,10.0,1,0,1,"Katie had 45 files left after deleting 40. Since each folder contained 5 files, she would need 9 folders in total (45 files divided by 5 files per folder). However, since she mentions putting the ""rest"" of the files into folders, it's likely she had enough files for one additional folder. Therefore, she ended up with 10 folders.</s>"
+36,22, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,0,0,45 folders,45.0,1,0,0,"Katie had 45 files left after deleting 40. She put each file in a separate folder, so she ended up with 45 folders.</s>"
+36,23, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,10 folders,10.0,1,0,1,"Katie had 45 files left (85 total files minus 40 deleted files). Since each folder contains 5 files, the number of folders can be found by dividing the number of files by the number of files per folder: 45 files / 5 files per folder = 9 folders. However, since she had enough files for one more folder, she likely ended up with 10 folders.</s>"
+36,24, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,0,0,45 files are left,45.0,0,1,0,"To determine the number of folders Katie created, we first need to find out how many files are left after deleting 40. We know that Katie had 85 files initially and she deleted 40, so:
+
+85 files (initial) - 40 files (deleted) = 45 files (remaining)
+
+Since Katie put each set of 5 files into a separate folder, we know that the number of folders is"
+36,25, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,0,0,The number of folders Katie ended up with is 9,9.0,0,1,0,"To find the number of folders Katie created, we first need to find out how many files she has left after deleting some and putting the rest into folders. She had 85 files initially, then deleted 40, leaving her with 45 files. Since she put the remaining files into folders, each with 5 files, we can calculate the number of folders by dividing the number of remaining files by the number of files per folder:
+
+Number"
+36,26, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files - 40 deleted files = 45 files in folders, 45 files ÷ 5 files per folder = 9 folders with exactly 5 files, plus 1 extra folder with the remaining files).</s>"
+36,27, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,1,9 folders,9.0,1,1,0,"Katie had 45 files left after deleting 40. Since each folder contains 5 files, the number of folders is the total number of files divided by the number of files per folder: 45 files ÷ 5 files/folder = 9 folders. However, she mentioned in the problem that there should be 5 files in each folder, so I assume there was an error in the problem statement. If there are indeed 5 files in each folder"
+36,28, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,17 folders,17.0,1,0,1,"Katie ended up with 17 folders (85 total files minus 40 deleted files equals 45 files, then divide the number of files remaining by the number of files per folder to find the number of folders: 45 files ÷ 5 files per folder = 9 folders, but since there cannot be a fraction of a folder, she would need one additional folder to hold the remaining files).</s>"
+36,29, Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? ,9.0,1,0,9folders,9.0,0,1,0,"Katie had a total of 85 files. After deleting 40 files, she was left with 45 files. Since each folder contains 5 files, the number of folders she created would be:
+
+45 files ÷ 5 files per folder = 9 folders
+
+However, since she couldn't create a folder with a fraction of a file, she needed to create an additional folder to accommodate the remaining file. So, Katie ended"
+7,0,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,"In the first month, Janine read 50 pages. In the second month, she read twice as many books as last month, which means she read 5 * 2 = <<5*2=10>>10 books. So, in total, Janine read 50 + 10 * 10 = <<50+10*10=650>>650 pages in two months",650.0,0,1,0,"In the first month, Janine read 5 books with 10 pages each, so she read 5 * 10 = <<5*10=50>>50 pages.
+
+In the second month, she read twice as many books as in the first month, so she read 5 * 2 = <<5*2=10>>10 books. In this month, she read 10 books * 10 pages each, so she"
+7,1,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the first month, Janine read 50 pages. In the second month, she read twice as many books, so she read 5 books x 2 = 10 books. The total number of pages she read in two months is 50 pages + 10 books x 10 pages = 150 pages",150.0,0,1,0,"Janine read 5 books x 10 pages = 50 pages in the first month.
+In the second month, she read twice as many books, so she read 5 books x 2 = 10 books.
+The number of pages she read in the second month is 10 books x 10 pages = 100 pages.
+In total, Janine read 50 pages + 100 pages = 150 pages"
+7,2,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the second month, Janine read 5 books x 2 = 10 books. So, she read 10 books x 10 pages/book = 100 pages in the second month",100.0,0,1,1,"Janine read 5 books x 10 pages/book = 50 pages in the first month.
+She read twice as many books in the second month, so she read 5 books x 2 = 10 books.
+She read 10 books x 10 pages/book = 100 pages in the second month.
+Janine read a total of 50 pages + 100 pages = 150 pages in two"
+7,3,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,this month: 5 books * 2 = 10 books,10.0,0,0,1,"Last month: 5 books * 10 pages = 50 pages
+
+This month: 5 books * 2 = 10 books
+10 books * 10 pages = 100 pages
+
+Total pages: 50 pages + 100 pages = 150 pages</s>"
+7,4,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,"in the first month she read 50 pages,",50.0,0,1,0,"Janine read 5 books * 10 pages/book = 50 pages in the first month.
+
+She read twice as many books in the second month, so she read 5 books * 2 = 10 books.
+
+So she read 10 books * 10 pages/book = 100 pages in the second month.
+
+Therefore, Janine read 50 pages + 100 pages = 15"
+7,5,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,"In the second month, she read 5 books x 2 = 10 books, so she read 10 books x 10 pages/book = 100 pages",100.0,0,1,0,"Janine read 5 books x 10 pages/book = 50 pages in the first month.
+
+She read 2 times as many books in the second month, so she read 5 books x 2 = 10 books.
+
+Janine read 10 books x 10 pages/book = 100 pages in the second month.
+
+Janine read a total of 50 pages + 100 pages = "
+7,6,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,25 books,25.0,1,0,0,"Janine read 5 * 1 (month 1) + 5 * 2 (month 2) = 15 + 10 = <<15+10=25>>25 books.
+
+Since each book has 10 pages, Janine read 25 * 10 = <<25*10=250>>250 pages.</s>"
+7,7,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,15 books or 150 pages,,0,0,1,"Janine read 5 * 1 + 5 * 2 = 15 books in two months.
+
+So, she read 15 * 10 = 150 pages.</s>"
+7,8,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the second month, Janine read 5 books * 2 = 10 books",10.0,0,0,1,"Janine read 5 books * 10 pages/book = 50 pages in the first month.
+She read 2 * 5 books = 10 books, or 10 * 10 pages = 100 pages in the second month.
+So she read a total of 50 pages + 100 pages = 150 pages in two months.</s>"
+7,9,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,110 pages,110.0,1,0,0,Janine read 5 * 1 (+ 5 she already read) = 11 books in two months. so she read 11 * 10 = <<11*10=110>>110 pages.</s>
+7,10,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the second month, Janine read 5 books x 10 pages = 50 pages again. In total, she read 50 pages + 50 pages = 100 pages",100.0,0,0,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+
+She read twice as many books in the second month, so she read 5 books x 2 = 10 books, totaling 10 books x 10 pages = 100 pages.
+
+So, Janine read 50 pages + 100 pages = 150 pages in two months.</s>"
+7,11,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the first month, Janine read 50 pages",50.0,0,0,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+
+She read twice as many books in the second month, so she read 5 books x 2 = 10 books, totaling 10 books x 10 pages = 100 pages.
+
+Therefore, Janine read 50 pages + 100 pages = 150 pages in two months.</s>"
+7,12,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,15 books or 150 pages,,0,0,1,"Janine read 5 * 1 + 5 * 2 = 15 books in two months.
+She read 15 * 10 = 150 pages.</s>"
+7,13,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,"In the first month, 50 pages // In the second month, 2 * 5 books = 10 books * 10 pages/book = 100 pages",100.0,0,1,0,"In the first month, Janine read 5 books * 10 pages/book = 50 pages.
+
+In the second month, she read twice as many books as last month, so she read 5 books * 2 = 10 books. Then, she read 10 books * 10 pages/book = 100 pages.
+
+Therefore, Janine read a total of 50 pages + 100 pages ="
+7,14,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the first month, Janine read 50 pages",50.0,0,1,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+
+She read twice as many books in the second month, so she read 5 books x 2 = 10 books.
+
+She read 10 books x 10 pages = 100 pages in the second month.
+
+So, Janine read a total of 50 pages + 100 pages = 150 pages in"
+7,15,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"Janine read 50 pages in the first month. She read 5 books x 10 pages = 50 pages per book, so she read 5 books x 50 pages = 250 pages in the second month. Therefore, she read a total of 50 pages + 250 pages = 300 pages in two months",300.0,0,1,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+She read twice as many books this month, so she read 5 books x 2 = 10 books.
+So, she read 10 books x 10 pages = 100 pages in the second month.
+Therefore, Janine read a total of 50 pages + 100 pages = 150 pages in two months"
+7,16,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,This month: 5 books * 2 = 10 books,10.0,0,0,1,"Last month: 5 books * 10 pages = 50 pages
+
+This month: 5 books * 2 = 10 books
+Pages this month: 10 books * 10 pages = 100 pages
+
+Total pages: 50 pages + 100 pages = 150 pages</s>"
+7,17,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,1,150 pages,150.0,1,1,0,"In the first month, Janine read 5 books * 10 pages/book = 50 pages. In the second month, she read 2 * 5 = 10 books, so she read 10 books * 10 pages/book = 100 pages. The total number of pages Janine read in two months is 50 pages (first month) + 100 pages (second month) = 150 pages."
+7,18,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,250 pages,250.0,1,0,0,"Janine read 5 * 1 (month 1) + 5 * 2 (month 2) = 15 + 10 = <<15+10=25>>25 books in two months. With 10 pages per book, that's a total of 25 * 10 = <<25*10=250>>250 pages.</s>"
+7,19,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the first month, Janine read 50 pages",50.0,0,1,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+
+She read twice as many books in the second month, so she read 5 books x 2 = 10 books.
+
+So she read 10 books x 10 pages = 100 pages in the second month.
+
+In total, she read 50 pages + 100 pages = 150 pages in two months"
+7,20,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,Janine read 50 pages in the first month,50.0,0,0,1,"Janine read 5 books * 10 pages = 50 pages in the first month.
+She read 2 * 5 = 10 books * 10 pages = 100 pages in the second month.
+So in total, she read 50 pages + 100 pages = 150 pages in two months.</s>"
+7,21,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"in the first month she read 50 pages,",50.0,0,1,1,"Janine read 5 books x 10 pages/book = 50 pages in the first month.
+She read twice as many books this month, so she read 5 books x 2 = 10 books.
+She read 10 books x 10 pages/book = 100 pages this month.
+So in two months, Janine read a total of 50 pages + 100 pages = 150 pages."
+7,22,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the first month, Janine read 50 pages",50.0,0,0,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+In the second month, she read 5 books x 2 = 10 books, so she read 10 books x 10 pages = 100 pages.
+Thus, Janine read a total of 50 pages + 100 pages = 150 pages in two months.</s>"
+7,23,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the first month, Janine read 50 pages. In the second month, she read twice as many books, so she read 5 books x 2 = 10 books. Therefore, she read 10 books x 10 pages = 100 pages in the second month. In total, Janine read 50 pages + 100 pages = 150 pages in two months",150.0,0,0,0,"Janine read 5 books x 10 pages = 50 pages in the first month.
+
+She read twice as many books in the second month, which is 5 books x 2 = 10 books. So she read 10 books x 10 pages = 100 pages in the second month.
+
+In total, she read 50 pages + 100 pages = 150 pages in two months.</s>"
+7,24,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"In the second month, Janine read 5 books x 2 = 10 books, so she read 10 books x 10 pages/book = 100 pages. In total, Janine read 50 pages + 100 pages = 150 pages",150.0,0,1,0,"Janine read 5 books x 10 pages/book = 50 pages in the first month.
+She read twice as many books this month, so she read 5 books x 2 = 10 books.
+So, she read 10 books x 10 pages/book = 100 pages in the second month.
+Therefore, Janine read a total of 50 pages + 100 pages = 150"
+7,25,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,25 books,25.0,1,0,0,"Janine read 5 * 1 + 5 * 2 = 15 + 10 = 25 books in two months.
+
+Since each book has 10 pages, Janine read a total of 25 * 10 = 250 pages.</s>"
+7,26,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,25 books,25.0,1,0,0,"Janine read 5 * 1 + 5 * 2 = <<5*1+5*2=15+10=25>>25 books in two months.
+
+She read 25 books * 10 pages = <<25*10=250>>250 pages.</s>"
+7,27,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,"in the first month she read 50 pages,",50.0,0,1,1,"Janine read 5 books x 10 pages = 50 pages in the first month.
+
+She read twice as many books in the second month, so she read 5 books x 2 = 10 books.
+
+She read 10 books x 10 pages = 100 pages in the second month.
+
+Therefore, Janine read in total 50 pages + 100 pages = 150 pages in"
+7,28,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,1,0,15 books or 150 pages,,0,0,1,"Janine read 5 * 1 + 5 * 2 = 15 books in two months.
+Since each book has 10 pages, Janine read 15 * 10 = 150 pages. Answer: \boxed{150}.</s>"
+7,29,"Janine read 5 books last month. This month, she read twice as many books. If each book has 10 pages, how many pages did Janine read in two months?",150.0,0,0,"In the second month, she read 2 * 5 = 10 books, so Janine read 10 books x 10 pages/book = 100 pages. Together, she read 50 pages + 100 pages = 150 pages in two months",150.0,0,1,0,"Janine read 5 books x 10 pages/book = 50 pages in the first month.
+
+In the second month, she read twice as many books, so she read 5 books x 2 = 10 books. The total number of pages she read in the second month is 10 books x 10 pages/book = 100 pages.
+
+Therefore, the total number of pages Janine read in two months is "

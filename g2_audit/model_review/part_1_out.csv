@@ -1,0 +1,197 @@
+review_id,status,final_answer,note
+195,ANSWER,11,headline 11; parenthetical says 7 full pies and 1 pie
+196,ANSWER,1454,
+197,CUT,,
+198,ANSWER,7.50,
+199,ANSWER,15,
+200,ANSWER,600,
+201,ANSWER,3,headline 3; parenthetical mentions 1
+202,ANSWER,72,
+203,ANSWER,17,
+204,ANSWER,11,
+205,ANSWER,38,
+206,ANSWER,98,
+207,ANSWER,10,
+208,CUT,,
+209,ANSWER,20,"cut in concluding sentence, number complete"
+210,ANSWER,21.60,"headline 21.60; cut explanation total reads ""$11."" (truncated)"
+211,ANSWER,1454,
+212,ANSWER,2,
+213,ANSWER,54,
+214,ANSWER,14000,
+215,ANSWER,16,
+216,CUT,,
+217,ANSWER,14,
+218,ANSWER,10,
+219,ANSWER,35,
+220,ANSWER,32,
+221,ANSWER,20,
+222,ANSWER,52,
+223,ANSWER,20,"cut in concluding line, number complete"
+224,CUT,,cut in concluding sentence before number; 250 was labelled as sent home
+225,CUT,,
+226,CUT,,
+227,ANSWER,75,"headline 75; parenthetical muddled (125, 100, 25)"
+228,ANSWER,28,says 14 graded and 28 left to grade
+229,ANSWER,4,
+230,CUT,,
+231,CUT,,
+232,ANSWER,25,"cut in concluding sentence, number complete"
+233,ANSWER,79,
+234,ANSWER,76,
+235,ANSWER,650000,
+236,ANSWER,70,
+237,ANSWER,104,headline 104; explanation cut (mentions 96)
+238,ANSWER,68,
+239,ANSWER,20,also says between 19 and 21; short answer approx 20
+240,CUT,,
+241,CUT,,
+242,ANSWER,371.74,
+243,ANSWER,4,
+244,ANSWER,180,
+245,ANSWER,6,
+246,CUT,,
+247,ANSWER,9,
+248,ANSWER,24,
+249,ANSWER,40,"cut in concluding sentence, number complete"
+250,ANSWER,16.67,
+251,AMBIGUOUS,23,"candidates 23 (headline) and 55 (derived total); cut at ""so only $"""
+252,CUT,,
+253,AMBIGUOUS,63,"candidates 63 (headline) and 21 (derived ""Therefore ... 21 degrees, but since...""); cut"
+254,ANSWER,63,"""Ed had: $80 - $17 = $63"" then cut at ""So, Ed"""
+255,CUT,,
+256,CUT,,
+257,ANSWER,16,
+258,ANSWER,90,
+259,CUT,,"said 8 piles, then ""However..."" recomputing when cut"
+260,CUT,,
+261,ANSWER,1454,
+262,ANSWER,40,
+263,ANSWER,3,
+264,ANSWER,50,
+265,ANSWER,32,
+266,ANSWER,5,headline 10; later explicit step concludes 5 blue fish with spots (rule 2 later conclusion)
+267,ANSWER,50,
+268,ANSWER,18300,
+269,CUT,,
+270,ANSWER,9,
+271,ANSWER,23,"10 chefs and 13 waiters, total 23"
+272,ANSWER,170,
+273,CUT,,
+274,ANSWER,74,
+275,ANSWER,4,
+276,ANSWER,72,
+277,ANSWER,23,
+278,ANSWER,4,
+279,ANSWER,9,
+280,ANSWER,6,headline; explanation cut
+281,ANSWER,20,headline 20; parenthetical computes 4 then says rounded up
+282,ANSWER,44,
+283,CUT,,
+284,CUT,,
+285,ANSWER,53,
+286,ANSWER,10,
+287,CUT,,
+288,ANSWER,3,
+289,CUT,,
+290,AMBIGUOUS,16,"pair: 10 chefs and 6 waiters remaining; 16 is called the initial total, no stated remaining total"
+291,ANSWER,40,
+292,NONE,,"ends: question has an error and cannot be answered (mentions 3, 9, -3)"
+293,ANSWER,16.67,
+294,ANSWER,30,
+295,ANSWER,16.67,
+296,ANSWER,30,
+297,ANSWER,25.60,"headline; explanation cut after ""50 - 25 ="""
+298,ANSWER,2829,
+299,ANSWER,14,
+300,ANSWER,12.40,"""So in total, Samantha spends $12.40"" (earlier 11.20); cut after number"
+301,ANSWER,3.20,James paid 3.20; then says friend paid 1.60
+302,AMBIGUOUS,25,"candidates 25.60 (headline) and 25 (explanation ""therefore 50 - 25 = 25, so she"" cut)"
+303,CUT,,
+304,ANSWER,20,
+305,CUT,,
+306,CUT,,
+307,ANSWER,53,
+308,ANSWER,96,
+309,CUT,,
+310,ANSWER,7,
+311,ANSWER,108,
+312,ANSWER,3,
+313,ANSWER,5,
+314,ANSWER,150,
+315,ANSWER,24,
+316,CUT,,"12.14 computed, then cut while adjusting to whole number"
+317,ANSWER,,"final answer is a clock time 1:00, not a plain number"
+318,ANSWER,9,
+319,ANSWER,50,
+320,ANSWER,1000,
+321,ANSWER,60,
+322,ANSWER,6,
+323,ANSWER,15,
+324,ANSWER,1201565,
+325,CUT,,
+326,ANSWER,375,
+327,ANSWER,-6.67,
+328,ANSWER,4,
+329,AMBIGUOUS,10,"candidates 10 (headline) and 5 (""Therefore ... 5 blue, spotted fish, but since...""); cut"
+330,ANSWER,3,"computes 3 kg, then calls it implausible / likely error in the data"
+331,ANSWER,5,"cut in concluding sentence, number complete"
+332,CUT,,
+333,ANSWER,60,
+334,ANSWER,16,
+335,ANSWER,97,
+336,ANSWER,2,
+337,ANSWER,400,
+338,NONE,,says problem cannot be solved (x = 11.5)
+339,ANSWER,63,
+340,CUT,,
+341,ANSWER,53,
+342,ANSWER,160,
+343,CUT,,
+344,ANSWER,150,
+345,ANSWER,20,
+346,ANSWER,400,"""number of dog legs = 400 legs"" then cut in restating sentence"
+347,ANSWER,10,
+348,ANSWER,554,
+349,ANSWER,394,
+350,ANSWER,180,
+351,ANSWER,36,
+352,ANSWER,4,"""= 4 touchdowns"" then cut in restating sentence"
+353,ANSWER,32,
+354,ANSWER,150,
+355,ANSWER,12423,"says 14038 total, then concludes 12423 left to fly"
+356,CUT,,
+357,ANSWER,1080,
+358,ANSWER,16800,
+359,ANSWER,30000,
+360,NONE,,says the number cannot be determined; cut mid-sentence while repeating that
+361,ANSWER,-6.7,"computes -6.67, then ""Answer: approximately -6.7"""
+362,ANSWER,14,
+363,ANSWER,14000,
+364,ANSWER,36,
+365,ANSWER,53,
+366,ANSWER,51,
+367,ANSWER,47,
+368,ANSWER,2,
+369,ANSWER,3,
+370,ANSWER,70,
+371,ANSWER,64,
+372,ANSWER,2,headline; explanation cut
+373,ANSWER,1.12,"stated as 1.12 tonnes (1120 kg), for the second hive only"
+374,ANSWER,1075,
+375,ANSWER,40,
+376,ANSWER,18,"first says 72 loads, then concludes 18"
+377,ANSWER,13,
+378,ANSWER,11,
+379,ANSWER,68,
+380,CUT,,
+381,ANSWER,24,
+382,CUT,,
+383,CUT,,
+384,CUT,,"total cost 30 computed, per-quart answer not reached"
+385,CUT,,
+386,CUT,,
+387,ANSWER,1454,
+388,ANSWER,5,"last line ""$15 - $10 = $5"", no concluding sentence"
+389,AMBIGUOUS,30,"candidates 30 (singers in final verse), 20 (remaining singers), 10 (joined in second verse)"
+390,ANSWER,4,"cut in concluding sentence, number complete"

@@ -1,0 +1,6 @@
+.state/
+.venv/
+results/
+LLMsKnow/
+__pycache__/
+*.pyc
