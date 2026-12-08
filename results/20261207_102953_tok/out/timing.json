@@ -1,0 +1,13 @@
+{
+  "load_s": 178.94388246536255,
+  "s1_gen_s": 263.909015417099,
+  "s1_gen_tokens": 212826.0,
+  "s1_answers": 2100.0,
+  "extract_tokens": 126734.0,
+  "extract_calls": 5430.0,
+  "s1_extract_s": 653.6978611946106,
+  "s1_locate_s": 3.242405652999878,
+  "s1_forward_s": 52.33783531188965,
+  "tok_questions": 70,
+  "tok_wall_s": 1028.471319437027
+}

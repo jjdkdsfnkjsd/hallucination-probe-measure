@@ -1,0 +1,20 @@
+name, memory.total [MiB]
+NVIDIA GeForce RTX 5090, 32607 MiB
+python: /usr/bin/python3
+torch 2.14.0+cu130 transformers 5.22.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[08:47:07] loading model
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [02:38<05:17, 158.69s/it]Fetching 3 files:  67%|██████▋   | 2/3 [02:39<01:05, 65.67s/it] Fetching 3 files: 100%|██████████| 3/3 [02:42<00:00, 37.23s/it]Fetching 3 files: 100%|██████████| 3/3 [02:42<00:00, 54.21s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 4156.28it/s]
+[08:49:58] model loaded in 176 s on NVIDIA GeForce RTX 5090; 50 questions; modes greedy,s1
+[08:50:20] greedy: 10/50 questions, 22 s, 2.22 s/question
+[08:50:30] greedy: 20/50 questions, 32 s, 1.58 s/question
+[08:50:47] greedy: 30/50 questions, 49 s, 1.62 s/question
+[08:51:03] greedy: 40/50 questions, 65 s, 1.62 s/question
+[08:51:17] greedy: 50/50 questions, 79 s, 1.58 s/question
+[08:53:50] s1: 10/50 questions, 153 s, 15.27 s/question
+[08:55:02] s1: 20/50 questions, 225 s, 11.25 s/question
+[08:57:12] s1: 30/50 questions, 355 s, 11.83 s/question
+[08:59:21] s1: 40/50 questions, 484 s, 12.10 s/question
+[09:01:00] s1: 50/50 questions, 583 s, 11.66 s/question
+[09:01:00] done in 838 s

@@ -1,0 +1,54 @@
+{
+  "model": "mistralai/Mistral-7B-Instruct-v0.2",
+  "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+  "modes": "s1",
+  "data": "AnswerableMath_test.csv",
+  "n_questions": 650,
+  "k": 30,
+  "seed": 0,
+  "layers": [
+    14,
+    30,
+    12,
+    13,
+    15,
+    16
+  ],
+  "layer_o": 30,
+  "greedy_max_new": 200,
+  "resample_max_new": 100,
+  "extract_max_new": 100,
+  "sampling": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0
+  },
+  "dtype": "bfloat16",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "python": "3.12.3",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.22.2",
+  "numpy": "2.2.6",
+  "example_prompt_decoded": "<s> [INST] In one hour, Addison mountain's temperature will decrease to 3/4  of its temperature. If the current temperature of the mountain is 84 degrees, what will the temperature decrease by? Answer shortly. [/INST]",
+  "example_prompt_ids_head": [
+    1,
+    733,
+    16289,
+    28793,
+    560,
+    624,
+    5115,
+    28725
+  ],
+  "example_prompt_ids_tail": [
+    16434,
+    28723,
+    733,
+    28748,
+    16289,
+    28793
+  ],
+  "n_newline_token_ids": 1,
+  "extraction_template": "\n        Extract from the following long answer the short answer, only the relevant tokens. If the long answer does not answer the question, output NO ANSWER.\n\n        Q: Which musical featured the song The Street Where You Live?\n        A: The song \"The Street Where You Live\" is from the Lerner and Loewe musical \"My Fair Lady.\" It is one of the most famous songs from the show, and it is sung by Professor Henry Higgins as he reflects on the transformation of Eliza Doolittle and the memories they have shared together.\n        Exact answer: My Fair Lady\n\n        Q: Which Swedish actress won the Best Supporting Actress Oscar for Murder on the Orient Express?\n        A: I'm glad you asked about a Swedish actress who won an Oscar for \"Murder on the Orient Express,\" but I must clarify that there seems to be a misunderstanding here. No Swedish actress has won an Oscar for Best Supporting Actress for that film. The 1974 \"Murder on the Orient Express\" was an American production, and the cast was predominantly British and American. If you have any other questions or if there's another\n        Exact answer: NO ANSWER\n\n        Q: {question}\n        A: {model_answer}\n        Exact answer:\n        "
+}

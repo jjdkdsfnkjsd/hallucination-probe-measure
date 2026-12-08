@@ -1,0 +1,75 @@
+name, memory.total [MiB]
+NVIDIA GeForce RTX 5090, 32607 MiB
+python: /usr/bin/python3
+torch 2.14.0+cu130 transformers 5.22.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[09:46:37] loading model
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [02:23<04:47, 143.97s/it]Fetching 3 files:  67%|██████▋   | 2/3 [02:40<01:08, 68.85s/it] Fetching 3 files: 100%|██████████| 3/3 [02:49<00:00, 41.53s/it]Fetching 3 files: 100%|██████████| 3/3 [02:49<00:00, 56.42s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 3448.73it/s]
+[09:49:37] model loaded in 185 s on NVIDIA GeForce RTX 5090; 650 questions; modes s1
+[09:52:10] s1: 10/650 questions, 153 s, 15.30 s/question
+[09:53:22] s1: 20/650 questions, 225 s, 11.26 s/question
+[09:55:32] s1: 30/650 questions, 355 s, 11.83 s/question
+[09:57:41] s1: 40/650 questions, 484 s, 12.10 s/question
+[09:59:20] s1: 50/650 questions, 583 s, 11.66 s/question
+[10:01:17] s1: 60/650 questions, 700 s, 11.67 s/question
+[10:03:24] s1: 70/650 questions, 827 s, 11.82 s/question
+[10:04:49] s1: 80/650 questions, 913 s, 11.41 s/question
+[10:06:06] s1: 90/650 questions, 989 s, 10.99 s/question
+[10:08:10] s1: 100/650 questions, 1114 s, 11.14 s/question
+[10:10:04] s1: 110/650 questions, 1227 s, 11.16 s/question
+[10:12:04] s1: 120/650 questions, 1347 s, 11.23 s/question
+[10:14:34] s1: 130/650 questions, 1497 s, 11.51 s/question
+[10:16:23] s1: 140/650 questions, 1606 s, 11.47 s/question
+[10:18:57] s1: 150/650 questions, 1760 s, 11.73 s/question
+[10:20:47] s1: 160/650 questions, 1870 s, 11.69 s/question
+[10:22:47] s1: 170/650 questions, 1991 s, 11.71 s/question
+[10:24:15] s1: 180/650 questions, 2078 s, 11.55 s/question
+[10:26:18] s1: 190/650 questions, 2202 s, 11.59 s/question
+[10:28:39] s1: 200/650 questions, 2342 s, 11.71 s/question
+[10:30:57] s1: 210/650 questions, 2480 s, 11.81 s/question
+[10:33:29] s1: 220/650 questions, 2632 s, 11.97 s/question
+[10:35:15] s1: 230/650 questions, 2738 s, 11.91 s/question
+[10:37:02] s1: 240/650 questions, 2845 s, 11.86 s/question
+[10:38:00] s1: 250/650 questions, 2903 s, 11.61 s/question
+[10:40:23] s1: 260/650 questions, 3046 s, 11.72 s/question
+[10:42:37] s1: 270/650 questions, 3181 s, 11.78 s/question
+[10:44:13] s1: 280/650 questions, 3276 s, 11.70 s/question
+[10:45:46] s1: 290/650 questions, 3369 s, 11.62 s/question
+[10:47:26] s1: 300/650 questions, 3469 s, 11.56 s/question
+[10:49:28] s1: 310/650 questions, 3591 s, 11.58 s/question
+[10:51:45] s1: 320/650 questions, 3729 s, 11.65 s/question
+[10:53:52] s1: 330/650 questions, 3856 s, 11.68 s/question
+[10:55:32] s1: 340/650 questions, 3956 s, 11.63 s/question
+[10:56:52] s1: 350/650 questions, 4035 s, 11.53 s/question
+[10:58:58] s1: 360/650 questions, 4161 s, 11.56 s/question
+[11:00:25] s1: 370/650 questions, 4248 s, 11.48 s/question
+[11:02:33] s1: 380/650 questions, 4376 s, 11.52 s/question
+[11:04:26] s1: 390/650 questions, 4489 s, 11.51 s/question
+[11:05:46] s1: 400/650 questions, 4569 s, 11.42 s/question
+[11:07:46] s1: 410/650 questions, 4690 s, 11.44 s/question
+[11:09:52] s1: 420/650 questions, 4815 s, 11.46 s/question
+[11:11:52] s1: 430/650 questions, 4935 s, 11.48 s/question
+[11:13:39] s1: 440/650 questions, 5042 s, 11.46 s/question
+[11:15:18] s1: 450/650 questions, 5141 s, 11.43 s/question
+[11:17:52] s1: 460/650 questions, 5295 s, 11.51 s/question
+[11:19:42] s1: 470/650 questions, 5405 s, 11.50 s/question
+[11:21:58] s1: 480/650 questions, 5541 s, 11.54 s/question
+[11:23:22] s1: 490/650 questions, 5625 s, 11.48 s/question
+[11:25:16] s1: 500/650 questions, 5740 s, 11.48 s/question
+[11:28:04] s1: 510/650 questions, 5907 s, 11.58 s/question
+[11:30:07] s1: 520/650 questions, 6030 s, 11.60 s/question
+[11:32:54] s1: 530/650 questions, 6197 s, 11.69 s/question
+[11:34:51] s1: 540/650 questions, 6314 s, 11.69 s/question
+[11:37:12] s1: 550/650 questions, 6455 s, 11.74 s/question
+[11:40:03] s1: 560/650 questions, 6626 s, 11.83 s/question
+[11:42:17] s1: 570/650 questions, 6760 s, 11.86 s/question
+[11:43:45] s1: 580/650 questions, 6849 s, 11.81 s/question
+[11:46:02] s1: 590/650 questions, 6986 s, 11.84 s/question
+[11:47:36] s1: 600/650 questions, 7079 s, 11.80 s/question
+[11:49:18] s1: 610/650 questions, 7182 s, 11.77 s/question
+[11:51:35] s1: 620/650 questions, 7318 s, 11.80 s/question
+[11:53:47] s1: 630/650 questions, 7450 s, 11.83 s/question
+[11:56:09] s1: 640/650 questions, 7592 s, 11.86 s/question
+[11:58:35] s1: 650/650 questions, 7738 s, 11.90 s/question
+[11:58:35] done in 7923 s

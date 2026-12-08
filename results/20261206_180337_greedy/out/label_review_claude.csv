@@ -1,0 +1,182 @@
+﻿qid,grade,final_answer,note
+374,1,23,
+116,cut,,"reaches 50 in step 5 but continues toward ""Owen's initial"" and is cut; no committed final"
+178,0,16.67,
+606,0,6,
+210,1,108,
+423,1,"80, 82, 84",lists all three numbers; gold is the first
+232,0,2900,
+36,unclear,9 or 10,"commits to ""9 or 10 folders"""
+275,0,11,
+46,1,1050,
+604,0,11,"7 appears mid-work, final stated 11"
+336,0,12,computes 16 then retracts to 12
+224,0,10,states 10 upfront; derivation gives 7.5 then cut; neither is 6
+270,0,6,
+55,0,30000,"gold looks truncated (true answer 30,000); not numerically equal to gold 30"
+129,1,58,
+354,0,19,
+87,0,32,
+22,0,13,
+141,0,231,
+24,0,70,
+130,0,6,
+495,0,573,
+529,0,30,"never says 10 joined in third verse; 10 is attributed to second verse, concludes with 30/20"
+185,cut,,"8 per person computed, then starts different formula and is cut"
+485,0,16,"9 mid-work, final 16"
+95,cut,,
+38,0,11,
+187,0,3000,
+385,0,3,states 3; parenthetical mentions 1
+371,0,8,
+197,cut,,"got -30, cut before conclusion"
+522,1,30,
+0,0,63,
+368,0,21,"states 21, parenthetical mentions 34 and 17"
+480,0,30,"27 mid-work, final 30"
+457,cut,,
+418,0,79,
+534,0,40,
+526,1,8,
+349,0,1:00,
+144,0,6,
+599,1,64,
+563,0,25,"cut mid-sentence but ""Therefore ... 25 ... left"" is stated"
+157,1,680,
+516,0,20,
+555,0,4,
+416,0,,declares unsolvable (x=11.5)
+508,0,36,
+191,0,32,
+338,1,125,
+175,0,4,
+623,0,7.50,
+149,0,800,
+624,cut,,
+310,1,1454,
+426,0,100,
+142,0,36,
+562,0,3,
+255,0,6,"5 computed, then ""would need to use 6 c[ages]"" before cut"
+200,0,67,
+585,1,1,
+379,0,7,
+171,0,7,"6 computed, final 7"
+565,0,3.20,
+494,0,6,
+530,0,1130000,
+649,0,4,cut mid-word but commits to 4 days
+250,0,3,
+319,0,6,"14 is the already-graded count, final 6"
+28,cut,,"gives 1105, then 1188, then cut at ""around""; none is 3"
+459,0,10,"9 computed, final 10"
+262,cut,,"assumes train 60, bus 120, cut mid-check; no committed final"
+259,cut,,"cut at ""= 7"""
+465,1,9,states total of 9 loads; parenthetical muddled
+483,0,15,
+205,1,48000,
+58,0,5,
+621,1,30,
+323,1,18300,
+278,0,62,
+376,1,11,
+64,0,3,
+33,0,155,
+69,1,24,
+512,cut,,
+396,0,1000,600 appears as Remi's total
+239,0,3,
+469,0,16,
+628,0,1200,400 dog legs stated mid-answer but concludes with total 1200
+209,0,72,
+607,cut,,"cut at ""1600 /"""
+375,0,4,"2 mid-work, final 4"
+564,cut,,
+451,0,75,125 mid-parenthetical; stated answer 75
+51,cut,,
+550,0,20,complete answer despite cut flag
+331,0,6,x=28 intermediate; final 6
+114,0,,says unanswerable; mentions 3 fewer / -3
+581,0,7.50,
+503,1,13,
+123,1,134400,
+287,0,6,"3 computed, final 6"
+343,1,14400,
+133,0,500,
+520,1,9,
+402,0,2,
+301,0,48,
+392,1,61,
+539,1,33,
+227,0,25.60,
+334,0,9,"8 computed, final 9"
+360,0,36,
+23,0,64,
+380,0,17,
+73,0,,no per-day answer given; mentions 150 and 250
+14,1,200,
+532,0,11,"34 mid-work, final 11"
+477,0,19,
+484,0,11,
+348,0,61,
+400,0,211,
+614,0,720,
+467,1,24,
+316,0,,says cannot be determined (98 mentioned)
+635,cut,,cut before summing 3+2
+444,0,15,
+640,0,-6.67,
+417,0,16,mentions 2 but states 16
+579,0,11,
+78,1,840,
+281,0,24,"18 mid-work, final 24"
+377,0,340,"opens with $340, cut at ""$34""; other values 85, 84.96; none is 68"
+109,0,2829,
+558,0,51,
+497,cut,,
+258,0,24,
+153,0,14,
+251,1,1075,
+415,0,4,
+181,0,20,
+170,1,23,
+193,cut,,cut right before 1000/5 result
+510,1,10,
+383,0,3,
+190,0,3.25,
+253,0,38808,
+83,0,11,"says ""5 more laps"" then concludes total 11 laps"
+313,cut,,
+598,0,101,
+603,0,55,
+386,0,14038,
+330,1,3,
+448,0,16,
+537,1,1,
+314,0,385,"R=24 appears mid-derivation, final 385"
+183,0,5,
+268,1,20,
+103,0,90,
+576,0,6,
+248,0,62,
+128,0,2,
+325,cut,,
+110,0,11,"opens with 11, derivation gives 8 then revises and is cut; none is 10"
+572,0,20,
+594,1,47,
+127,0,9,
+71,0,197,cut mid-word after stating 197
+291,0,1.5,
+122,0,4.17,boxed 4.17 hours (4 h 10 min)
+99,0,3,
+344,1,6 doctors and 16 nurses,total 22 not stated; components sum to gold
+492,1,1201565,
+138,cut,,
+167,1,60,
+112,0,280,140 is intermediate total
+89,0,10,
+513,0,1120,
+548,cut,,
+203,cut,,
+421,0,3,9 appears as pounds; final 3 points

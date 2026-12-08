@@ -1,0 +1,75 @@
+name, memory.total [MiB]
+NVIDIA GeForce RTX 5090, 32607 MiB
+python: /usr/bin/python3
+torch 2.14.0+cu130 transformers 5.22.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[09:04:35] loading model
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [02:35<05:11, 155.59s/it]Fetching 3 files:  67%|██████▋   | 2/3 [02:41<01:07, 67.30s/it] Fetching 3 files: 100%|██████████| 3/3 [02:43<00:00, 37.49s/it]Fetching 3 files: 100%|██████████| 3/3 [02:43<00:00, 54.37s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 4175.98it/s]
+[09:07:27] model loaded in 177 s on NVIDIA GeForce RTX 5090; 650 questions; modes greedy
+[09:07:49] greedy: 10/650 questions, 22 s, 2.22 s/question
+[09:07:59] greedy: 20/650 questions, 32 s, 1.58 s/question
+[09:08:16] greedy: 30/650 questions, 49 s, 1.62 s/question
+[09:08:32] greedy: 40/650 questions, 65 s, 1.61 s/question
+[09:08:46] greedy: 50/650 questions, 79 s, 1.58 s/question
+[09:09:05] greedy: 60/650 questions, 98 s, 1.63 s/question
+[09:09:17] greedy: 70/650 questions, 110 s, 1.57 s/question
+[09:09:33] greedy: 80/650 questions, 126 s, 1.57 s/question
+[09:09:42] greedy: 90/650 questions, 135 s, 1.50 s/question
+[09:09:56] greedy: 100/650 questions, 149 s, 1.49 s/question
+[09:10:12] greedy: 110/650 questions, 165 s, 1.50 s/question
+[09:10:32] greedy: 120/650 questions, 185 s, 1.54 s/question
+[09:10:48] greedy: 130/650 questions, 201 s, 1.55 s/question
+[09:11:04] greedy: 140/650 questions, 217 s, 1.55 s/question
+[09:11:25] greedy: 150/650 questions, 238 s, 1.59 s/question
+[09:11:40] greedy: 160/650 questions, 253 s, 1.58 s/question
+[09:12:01] greedy: 170/650 questions, 274 s, 1.61 s/question
+[09:12:13] greedy: 180/650 questions, 286 s, 1.59 s/question
+[09:12:30] greedy: 190/650 questions, 303 s, 1.60 s/question
+[09:12:49] greedy: 200/650 questions, 322 s, 1.61 s/question
+[09:13:10] greedy: 210/650 questions, 343 s, 1.63 s/question
+[09:13:40] greedy: 220/650 questions, 373 s, 1.69 s/question
+[09:13:55] greedy: 230/650 questions, 388 s, 1.69 s/question
+[09:14:10] greedy: 240/650 questions, 403 s, 1.68 s/question
+[09:14:17] greedy: 250/650 questions, 410 s, 1.64 s/question
+[09:14:38] greedy: 260/650 questions, 431 s, 1.66 s/question
+[09:14:56] greedy: 270/650 questions, 449 s, 1.66 s/question
+[09:15:07] greedy: 280/650 questions, 460 s, 1.64 s/question
+[09:15:20] greedy: 290/650 questions, 473 s, 1.63 s/question
+[09:15:34] greedy: 300/650 questions, 487 s, 1.62 s/question
+[09:15:48] greedy: 310/650 questions, 501 s, 1.62 s/question
+[09:16:08] greedy: 320/650 questions, 521 s, 1.63 s/question
+[09:16:23] greedy: 330/650 questions, 536 s, 1.62 s/question
+[09:16:35] greedy: 340/650 questions, 548 s, 1.61 s/question
+[09:16:45] greedy: 350/650 questions, 558 s, 1.59 s/question
+[09:17:01] greedy: 360/650 questions, 574 s, 1.59 s/question
+[09:17:14] greedy: 370/650 questions, 587 s, 1.59 s/question
+[09:17:28] greedy: 380/650 questions, 601 s, 1.58 s/question
+[09:17:43] greedy: 390/650 questions, 616 s, 1.58 s/question
+[09:17:54] greedy: 400/650 questions, 627 s, 1.57 s/question
+[09:18:09] greedy: 410/650 questions, 642 s, 1.57 s/question
+[09:18:22] greedy: 420/650 questions, 655 s, 1.56 s/question
+[09:18:38] greedy: 430/650 questions, 671 s, 1.56 s/question
+[09:18:52] greedy: 440/650 questions, 685 s, 1.56 s/question
+[09:19:02] greedy: 450/650 questions, 695 s, 1.54 s/question
+[09:19:22] greedy: 460/650 questions, 715 s, 1.56 s/question
+[09:19:41] greedy: 470/650 questions, 734 s, 1.56 s/question
+[09:20:00] greedy: 480/650 questions, 753 s, 1.57 s/question
+[09:20:10] greedy: 490/650 questions, 763 s, 1.56 s/question
+[09:20:27] greedy: 500/650 questions, 780 s, 1.56 s/question
+[09:20:43] greedy: 510/650 questions, 796 s, 1.56 s/question
+[09:21:00] greedy: 520/650 questions, 813 s, 1.56 s/question
+[09:21:22] greedy: 530/650 questions, 835 s, 1.58 s/question
+[09:21:36] greedy: 540/650 questions, 849 s, 1.57 s/question
+[09:21:55] greedy: 550/650 questions, 868 s, 1.58 s/question
+[09:22:20] greedy: 560/650 questions, 893 s, 1.59 s/question
+[09:22:42] greedy: 570/650 questions, 915 s, 1.61 s/question
+[09:22:54] greedy: 580/650 questions, 927 s, 1.60 s/question
+[09:23:08] greedy: 590/650 questions, 941 s, 1.59 s/question
+[09:23:19] greedy: 600/650 questions, 952 s, 1.59 s/question
+[09:23:34] greedy: 610/650 questions, 967 s, 1.58 s/question
+[09:23:52] greedy: 620/650 questions, 985 s, 1.59 s/question
+[09:24:13] greedy: 630/650 questions, 1006 s, 1.60 s/question
+[09:24:27] greedy: 640/650 questions, 1020 s, 1.59 s/question
+[09:24:46] greedy: 650/650 questions, 1039 s, 1.60 s/question
+[09:24:46] done in 1216 s

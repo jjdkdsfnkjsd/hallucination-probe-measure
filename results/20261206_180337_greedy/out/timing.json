@@ -1,0 +1,15 @@
+{
+  "load_s": 177.00833129882812,
+  "greedy_gen_s": 758.2910029888153,
+  "greedy_gen_tokens": 60285.0,
+  "greedy_answers": 650.0,
+  "extract_tokens": 17725.0,
+  "extract_calls": 1313.0,
+  "greedy_extract_s": 264.19729590415955,
+  "greedy_locate_s": 1.7071754932403564,
+  "greedy_forward_s": 14.442141056060791,
+  "_": 0.0,
+  "greedy_questions": 650,
+  "greedy_wall_s": 1039.17129611969,
+  "total_s": 1216.2069382667542
+}

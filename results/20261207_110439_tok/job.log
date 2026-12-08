@@ -1,0 +1,30 @@
+name, memory.total [MiB]
+NVIDIA GeForce RTX 5090, 32607 MiB
+python: /usr/bin/python3
+torch 2.14.0+cu130 transformers 5.22.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[02:16:05] loading model
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [03:47<07:35, 227.63s/it]Fetching 3 files:  67%|██████▋   | 2/3 [04:04<01:43, 103.68s/it]Fetching 3 files: 100%|██████████| 3/3 [05:31<00:00, 95.82s/it] Fetching 3 files: 100%|██████████| 3/3 [05:31<00:00, 110.34s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 4765.71it/s]
+[02:21:45] model loaded in 357 s on NVIDIA GeForce RTX 5090; steps tok
+[W1207 02:22:56.882069307 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 35651584 bytes (free: 29032448, total: 33670758400).
+[02:24:41] tok: 10/50 questions, 176 s, 17.58 s/question
+[W1207 02:26:12.585368688 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 35651584 bytes (free: 10158080, total: 33670758400).
+[W1207 02:26:21.748856814 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1967128576 bytes (free: 1396375552, total: 33670758400).
+[02:27:00] tok: 20/50 questions, 315 s, 15.75 s/question
+[W1207 02:27:32.783037353 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 3866624, total: 33670758400).
+[W1207 02:27:53.088736732 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1944059904 bytes (free: 1270546432, total: 33670758400).
+[W1207 02:28:23.053069090 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1375731712 bytes (free: 851116032, total: 33670758400).
+[W1207 02:29:27.026381709 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1778384896 bytes (free: 1310392320, total: 33670758400).
+[W1207 02:30:04.265052971 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 35651584 bytes (free: 8060928, total: 33670758400).
+[02:30:39] tok: 30/50 questions, 534 s, 17.82 s/question
+[W1207 02:31:06.207187520 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1371537408 bytes (free: 1050345472, total: 33670758400).
+[W1207 02:31:39.860983578 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 35651584 bytes (free: 26935296, total: 33670758400).
+[W1207 02:31:59.462672408 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1967128576 bytes (free: 1065025536, total: 33670758400).
+[W1207 02:33:01.883476237 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 427819008 bytes (free: 427491328, total: 33670758400).
+[W1207 02:33:12.345047222 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 22740992, total: 33670758400).
+[02:34:18] tok: 40/50 questions, 753 s, 18.83 s/question
+[W1207 02:35:20.671230195 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1314914304 bytes (free: 1029373952, total: 33670758400).
+[W1207 02:35:50.510162623 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1379926016 bytes (free: 798687232, total: 33670758400).
+[02:36:17] tok: 50/50 questions, 873 s, 17.45 s/question
+[02:36:17] done in 1230 s

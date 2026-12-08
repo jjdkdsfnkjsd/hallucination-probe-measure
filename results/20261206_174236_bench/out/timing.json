@@ -1,0 +1,23 @@
+{
+  "load_s": 175.95326018333435,
+  "greedy_gen_s": 61.946613073349,
+  "greedy_gen_tokens": 4886.0,
+  "greedy_answers": 50.0,
+  "extract_tokens": 109072.0,
+  "extract_calls": 4424.0,
+  "greedy_extract_s": 15.708347082138062,
+  "greedy_locate_s": 0.1422746181488037,
+  "greedy_forward_s": 1.136291265487671,
+  "_": 0.0,
+  "greedy_questions": 50,
+  "greedy_wall_s": 78.99281907081604,
+  "s1_gen_s": 74.75778913497925,
+  "s1_gen_tokens": 111346.0,
+  "s1_answers": 1500.0,
+  "s1_extract_s": 488.0810911655426,
+  "s1_locate_s": 1.2080495357513428,
+  "s1_forward_s": 18.685829639434814,
+  "s1_questions": 50,
+  "s1_wall_s": 582.9377646446228,
+  "total_s": 837.9117391109467
+}

@@ -1,0 +1,16 @@
+{
+  "load_s": 179.16949367523193,
+  "refwd_greedy_questions": 650,
+  "refwd_greedy_wall_s": 15.32152247428894,
+  "greedy_gen_s": 2330.9518764019012,
+  "greedy_gen_tokens": 178415.0,
+  "greedy_answers": 1950.0,
+  "extract_tokens": 54255.0,
+  "extract_calls": 3877.0,
+  "greedy_extract_s": 829.9152140617371,
+  "greedy_locate_s": 5.114947319030762,
+  "greedy_forward_s": 43.1457314491272,
+  "train_questions": 1950,
+  "train_wall_s": 3252.9128205776215,
+  "total_s": 3447.421172618866
+}
